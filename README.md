@@ -1,4 +1,4 @@
-# 🏨 Hệ Thống Đối Thoại RAG Tư Vấn & Đặt Phòng Khách Sạn (Minh Anh Concierge v2)
+# 🏨 Hệ Thống Đối Thoại RAG Tư Vấn & Đặt Phòng Khách Sạn 
 
 Hệ thống chatbot tư vấn & đặt phòng khách sạn tích hợp **Google Gemini API** (kèm dự phòng Ollama Local), **Hybrid RAG trên 724 khách sạn Việt Nam + 3 bộ dữ liệu thực từ Hugging Face**, cùng **Bộ nhớ hội thoại & Quản lý đặt phòng lưu vĩnh viễn bằng SQLite**.
 
