@@ -1,0 +1,146 @@
+[
+  {
+    "id": "GUIDE_HN",
+    "city": "Hà Nội",
+    "region": "Miền Bắc",
+    "best_season": "Mùa thu (tháng 9 - tháng 11) trời se lạnh, nắng vàng cực đẹp; mùa xuân (tháng 2 - tháng 4) mát mẻ, nhiều hoa.",
+    "area_tips": "Quận Hoàn Kiếm (Phố Cổ) lý tưởng cho khách lần đầu tới Hà Nội muốn đi bộ ăn uống, ngắm Hồ Gươm, Nhà Hát Lớn. Quận Tây Hồ yên tĩnh, thơ mộng, nhiều quán cafe đẹp và không gian thoáng đãng. Quận Ba Đình & Nam Từ Liêm (Mỹ Đình) rất hợp khách đi công tác, dự hội nghị.",
+    "must_try_food": "Phở bò, bún chả, chả cá Lã Vọng, cà phê trứng, bánh cuốn nóng, xôi xéo.",
+    "highlights": "Hồ Hoàn Kiếm, Phố Cổ 36 phố phường, Văn Miếu Quốc Tử Giám, Lăng Bác, Chùa Trấn Quốc, Nhà Hát Lớn."
+  },
+  {
+    "id": "GUIDE_SAPA",
+    "city": "Sa Pa, Lào Cai",
+    "region": "Miền Bắc",
+    "best_season": "Tháng 3 - tháng 5 (mùa hoa đỗ quyên, mận, đào), tháng 8 - tháng 9 (mùa lúa chín vàng ruộng bậc thang), tháng 12 - tháng 2 (săn mây, không khí lạnh vùng cao, có thể có băng tuyết).",
+    "area_tips": "Ở trung tâm thị xã (gần Nhà thờ Đá, đường Mường Hoa) tiện đi bộ ăn uống, đi ga tàu leo núi Fansipan. Ở khu biệt lập như Topas Ecolodge, Ville De Mont hay Silk Path trên đồi thì cực kỳ yên tĩnh và săn mây ngay tại phòng.",
+    "must_try_food": "Lẩu cá hồi, cá tầm nướng, thắng cố, thịt lợn cắp nách nướng, cơm lam, đồ nướng Sa Pa.",
+    "highlights": "Đỉnh Fansipan, Bản Cát Cát, Thung lũng Mường Hoa, Cầu Kính Rồng Mây, Đèo Ô Quy Hồ."
+  },
+  {
+    "id": "GUIDE_HL",
+    "city": "Hạ Long, Quảng Ninh",
+    "region": "Miền Bắc",
+    "best_season": "Tháng 4 - tháng 6 và tháng 9 - tháng 10 trời trong xanh, nắng đẹp, ít bão, rất thích hợp đi du thuyền và tắm biển.",
+    "area_tips": "Khu Bãi Cháy sôi động, gần Sun World Hạ Long, bãi tắm và chợ đêm, cực hợp gia đình. Khu Đảo Rều (Vinpearl) biệt lập sang trọng. Khu Hòn Gai (Hồng Hải/Hồng Hà) gần Bảo tàng Quảng Ninh và nhiều quán hải sản địa phương ngon bổ rẻ.",
+    "must_try_food": "Chả mực giã tay, sam biển, ngán, bún bề bề, sữa chua trân châu Hạ Long.",
+    "highlights": "Vịnh Hạ Long, Hang Sửng Sốt, Đảo Ti Tốp, Công viên Sun World, Bảo tàng Quảng Ninh, Suối khoáng nóng Quang Hanh."
+  },
+  {
+    "id": "GUIDE_NB",
+    "city": "Ninh Bình",
+    "region": "Miền Bắc",
+    "best_season": "Tháng 1 - tháng 3 (du xuân lễ chùa), tháng 5 - tháng 6 (mùa lúa chín vàng Tam Cốc cực kỳ ấn tượng).",
+    "area_tips": "Khu Tam Cốc - Hoa Lư gần các điểm tham quan chính và có cảnh núi đá vôi, đồng lúa bao quanh đẹp nhất. Khu Gia Viễn (Vân Long) yên bình, hợp nghỉ dưỡng gia đình cuối tuần từ Hà Nội (chỉ 1.5 - 2 tiếng lái xe).",
+    "must_try_food": "Thịt dê núi tái chanh, cơm cháy Ninh Bình, miến lươn, ốc núi.",
+    "highlights": "Quần thể danh thắng Tràng An, Tam Cốc - Bích Động, Hang Múa, Chùa Bái Đính, Đầm Vân Long."
+  },
+  {
+    "id": "GUIDE_HUE",
+    "city": "Huế, Thừa Thiên Huế",
+    "region": "Miền Trung",
+    "best_season": "Tháng 2 - tháng 5 và tháng 6 - tháng 8 trời nắng đẹp, ít mưa. Tháng 10 - tháng 12 thường có mưa dầm đặc trưng xứ Huế.",
+    "area_tips": "Đường Lê Lợi & Hùng Vương (trung tâm TP Huế) sát bờ sông Hương, cực tiện tham quan Đại Nội, Cầu Trường Tiền và phố đi bộ. Khu Thủy Xuân yên tĩnh gần các lăng tẩm. Khu Lăng Cô (Phú Lộc) có vịnh biển tuyệt đẹp cho nghỉ dưỡng cao cấp.",
+    "must_try_food": "Bún bò Huế, cơm hến, bánh bèo - nậm - lọc, chè Huế, nem lụi.",
+    "highlights": "Đại Nội Kinh Thành Huế, Chùa Thiên Mụ, Lăng Tự Đức, Lăng Khải Định, Đồi Vọng Cảnh, Vịnh Lăng Cô."
+  },
+  {
+    "id": "GUIDE_DN",
+    "city": "Đà Nẵng",
+    "region": "Miền Trung",
+    "best_season": "Tháng 3 - tháng 8 là mùa khô, biển xanh nắng đẹp nhất trong năm. Đặc biệt tháng 6 - tháng 7 thường có Lễ hội Pháo hoa Quốc tế (DIFF).",
+    "area_tips": "Trục đường biển Võ Nguyên Giáp (Sơn Trà / Ngũ Hành Sơn) sát biển Mỹ Khê, tiện tắm biển và ăn hải sản. Khu đường Trường Sa (Non Nước) tập trung các resort 5 sao sát biển rộng rãi cho gia đình. Quận Hải Châu (đường Bạch Đằng) nhìn ra sông Hàn và Cầu Rồng, tiện đi công tác & dạo phố đêm. Bán đảo Sơn Trà (InterContinental) dành cho nghỉ dưỡng siêu sang biệt lập.",
+    "must_try_food": "Mì Quảng, bánh tráng cuốn thịt heo, bún chả cá, hải sản tươi sống ven biển, bánh xèo nem lụi.",
+    "highlights": "Bãi biển Mỹ Khê, Bà Nà Hills - Cầu Vàng, Bán đảo Sơn Trà & Chùa Linh Ứng, Ngũ Hành Sơn, Cầu Rồng phun lửa cuối tuần."
+  },
+  {
+    "id": "GUIDE_HA",
+    "city": "Hội An, Quảng Nam",
+    "region": "Miền Trung",
+    "best_season": "Tháng 2 - tháng 8 nắng ráo, trời trong. Nếu đi vào rằm âm lịch hàng tháng sẽ có đêm hoa đăng phố cổ rất lung linh.",
+    "area_tips": "Phường Minh An / Cẩm Châu nằm sát Phố Cổ, chỉ đi bộ hoặc đạp xe vài phút ra ngắm đèn lồng. Khu biển An Bàng / Hà My / Cửa Đại thích hợp nghỉ dưỡng biển kết hợp xe shuttle bus vào phố cổ buổi tối.",
+    "must_try_food": "Cao lầu, cơm gà Hội An, bánh mì Phượng/Madam Khánh, hoành thánh chiên, nước Mót.",
+    "highlights": "Phố cổ Hội An, Chùa Cầu, Rừng dừa Bảy Mẫu, Biển An Bàng, Cù Lao Chàm, Show Ký ức Hội An."
+  },
+  {
+    "id": "GUIDE_QN",
+    "city": "Quy Nhơn, Bình Định",
+    "region": "Miền Trung",
+    "best_season": "Tháng 3 - tháng 9 là thời điểm biển Quy Nhơn đẹp nhất, nước trong vắt màu ngọc bích, nắng chan hòa.",
+    "area_tips": "Trục An Dương Vương / Nguyễn Huệ ngay trung tâm thành phố, đối diện bãi biển và gần phố ẩm thực Ngô Văn Sở. Khu Ghềnh Ráng / Bãi Dài / Bãi Xép yên bình, sang trọng. Khu Nhơn Lý / Cát Tiến (Phù Cát) sát Eo Gió và Kỳ Co.",
+    "must_try_food": "Bánh xèo tôm nhảy, bún chả cá Quy Nhơn, bánh hỏi cháo lòng, gỏi cá mai, hải sản Nhơn Lý.",
+    "highlights": "Eo Gió, Bãi Kỳ Co, Ghềnh Ráng Tiên Sa, Tháp Đôi, Đồi cát Phương Mai, Cù Lao Xanh."
+  },
+  {
+    "id": "GUIDE_NT",
+    "city": "Nha Trang, Khánh Hòa",
+    "region": "Miền Trung",
+    "best_season": "Tháng 2 - tháng 9 nắng đẹp quanh năm, biển êm, lý tưởng cho lặn ngắm san hô và vui chơi trên đảo.",
+    "area_tips": "Đường Trần Phú (Lộc Thọ) là trung tâm sầm uất nhất, sát biển, tiện ăn uống và đi chợ đêm. Đảo Hòn Tre (Vinpearl) cực hợp gia đình đi VinWonders. Khu Bãi Dài Cam Ranh (gần sân bay) tập trung hàng loạt resort 5 sao mới đẹp, bãi cát dài hoang sơ. Vịnh Ninh Vân (Six Senses, L'Alya, An Lam) dành cho nghỉ dưỡng biệt lập siêu sang.",
+    "must_try_food": "Bún sứa, bún chả cá Nha Trang, nem nướng Ninh Hòa, bánh căn hải sản, tôm hùm Bình Ba.",
+    "highlights": "VinWonders Nha Trang, Tour 3-4 đảo lặn san hô, Tháp Bà Ponagar, Tắm bùn khoáng, Hòn Chồng, Vịnh Ninh Vân."
+  },
+  {
+    "id": "GUIDE_DL",
+    "city": "Đà Lạt, Lâm Đồng",
+    "region": "Tây Nguyên",
+    "best_season": "Đẹp quanh năm nhờ khí hậu mát mẻ! Tháng 11 - tháng 4 là mùa khô, trời trong, nhiều hoa (dã quỳ, mai anh đào, phượng tím). Tháng 6 - tháng 9 hay có mưa nhẹ buổi chiều rất lãng mạn.",
+    "area_tips": "Phường 1, 2, 3 ngay trung tâm gần Chợ Đêm và Hồ Xuân Hương, cực tiện đi ăn vặt và cafe. Khu Hồ Tuyền Lâm (Phường 3, 4) bao quanh bởi rừng thông và mặt hồ tĩnh lặng, rất hợp nghỉ dưỡng chữa lành, yên tĩnh.",
+    "must_try_food": "Lẩu gà lá é, lẩu bò Ba Toa, bánh tráng nướng, bánh ướt lòng gà, bánh căn, sữa đậu nành nóng.",
+    "highlights": "Hồ Xuân Hương, Hồ Tuyền Lâm, Thiền viện Trúc Lâm, Thác Datanla, Đồi chè Cầu Đất, săn mây sáng sớm."
+  },
+  {
+    "id": "GUIDE_PT",
+    "city": "Phan Thiết, Bình Thuận",
+    "region": "Miền Nam",
+    "best_season": "Tháng 11 - tháng 4 trời khô ráo, nắng đẹp, ít gió lớn; từ TP.HCM đi cao tốc Dầu Giây - Phan Thiết hiện chỉ mất khoảng 2.5 giờ lái xe.",
+    "area_tips": "Đường Nguyễn Đình Chiểu (Hàm Tiến - Mũi Né) là thủ phủ resort sát biển, nhiều quán hải sản bờ kè. Khu Tiến Thành (NovaWorld) hiện đại, nhiều khu vui chơi cho gia đình. Khu Kê Gà (Hàm Thuận Nam) hoang sơ, tĩnh lặng.",
+    "must_try_food": "Lẩu thả Mũi Né, bánh căn Phan Thiết, gỏi cá mai, răng mực nướng, hải sản bờ kè.",
+    "highlights": "Đồi Cát Bay, Bàu Trắng, Suối Tiên, Tháp Chăm Poshanu, Hải đăng Kê Gà, NovaWorld Phan Thiết."
+  },
+  {
+    "id": "GUIDE_VT",
+    "city": "Vũng Tàu & Hồ Tràm, Bà Rịa - Vũng Tàu",
+    "region": "Miền Nam",
+    "best_season": "Đẹp quanh năm, đặc biệt mùa khô từ tháng 11 - tháng 4; chỉ cách TP.HCM khoảng 2 giờ lái xe nên rất chuộng đi nghỉ cuối tuần.",
+    "area_tips": "Đường Thùy Vân (Bãi Sau) tập trung nhiều khách sạn sát biển sôi động tại TP Vũng Tàu. Khu Hồ Tràm - Bình Châu (Xuyên Mộc) là thiên đường resort 5 sao sang trọng, bãi biển sạch vắng và có suối khoáng nóng Bình Châu.",
+    "must_try_food": "Bánh khọt Gốc Vú Sữa, lẩu cá đuối, hải sản tươi sống, bánh bông lan trứng muối.",
+    "highlights": "Bãi Sau Thùy Vân, Tượng Chúa Kitô Vua, Ngọn Hải Đăng, Biển Hồ Tràm, Suối khoáng nóng Minera Bình Châu."
+  },
+  {
+    "id": "GUIDE_HCM",
+    "city": "TP. Hồ Chí Minh",
+    "region": "Miền Nam",
+    "best_season": "Mùa khô từ tháng 12 - tháng 4 nắng đẹp, thuận tiện tham quan. Mùa mưa tháng 5 - tháng 11 thường có mưa rào nhanh tạnh vào buổi chiều.",
+    "area_tips": "Quận 1 (Nguyễn Huệ, Đồng Khởi, Bến Thành) là trung tâm sôi động và sang trọng nhất, tiện đi bộ tham quan và mua sắm. Quận 3 nhiều cây xanh, kiến trúc cổ và gần trung tâm. Quận Tân Bình / Phú Nhuận rất gần sân bay Tân Sơn Nhất. Quận 7 (Phú Mỹ Hưng) và Thảo Điền (Thủ Đức) yên tĩnh, hiện đại, nhiều nhà hàng Âu.",
+    "must_try_food": "Cơm tấm sườn bì chả, bánh mì Sài Gòn, hủ tiếu Nam Vang, ốc Sài Gòn, cà phê sữa đá.",
+    "highlights": "Phố đi bộ Nguyễn Huệ, Chợ Bến Thành, Nhà thờ Đức Bà, Dinh Độc Lập, Landmark 81, Bến Bạch Đằng."
+  },
+  {
+    "id": "GUIDE_PQ",
+    "city": "Phú Quốc, Kiên Giang",
+    "region": "Miền Nam",
+    "best_season": "Mùa khô từ tháng 11 - tháng 4 là đẹp nhất năm (biển lặng, nước trong xanh, hoàng hôn rực rỡ). Tháng 5 - tháng 10 giá phòng rẻ hơn nhiều nhưng có thể có mưa rào.",
+    "area_tips": "Bắc đảo (Gành Dầu - Bãi Dài) gần VinWonders, Safari, Grand World — cực kỳ hợp gia đình có trẻ em. Trung tâm (Dương Đông - Bãi Trường) gần sân bay, Chợ Đêm và nhiều resort ngắm hoàng hôn đẹp nhất đảo. Nam đảo (An Thới - Bãi Khem - Mũi Ông Đội) có bãi cát trắng mịn nhất, gần Thị trấn Hoàng Hôn (Sunset Town), Cầu Hôn và Cáp treo Hòn Thơm.",
+    "must_try_food": "Bún quậy Kiến Xây, gỏi cá trích, ghẹ Hàm Ninh, nhum biển nướng mỡ hành, hải sản Chợ Đêm.",
+    "highlights": "Cáp treo Hòn Thơm, Thị trấn Hoàng Hôn & Cầu Hôn, VinWonders & Vinpearl Safari, Bãi Sao, Bãi Khem, Tour lặn ngắm san hô 4 đảo."
+  },
+  {
+    "id": "GUIDE_CD",
+    "city": "Côn Đảo, Bà Rịa - Vũng Tàu",
+    "region": "Miền Nam",
+    "best_season": "Tháng 3 - tháng 9 biển êm, nắng đẹp, đặc biệt tháng 5 - tháng 9 là mùa rùa biển lên bãi đẻ trứng rất độc đáo.",
+    "area_tips": "Đường Tôn Đức Thắng ở trung tâm tiện đi bộ ra biển An Hải, Nghĩa trang Hàng Dương và các di tích lịch sử. Khu Bãi Đất Dốc (Six Senses) và Bãi Vông (Poulo Condor) biệt lập, sang trọng, thiên nhiên nguyên sơ.",
+    "must_try_food": "Ốc vú nàng, cua mặt trăng, mứt hạt bàng, gỏi cá mập, hải sản tươi sống.",
+    "highlights": "Nghĩa trang Hàng Dương, Bảo tàng & Nhà tù Côn Đảo, Bãi Đầm Trầu, Hòn Bảy Cạnh xem rùa đẻ trứng."
+  },
+  {
+    "id": "GUIDE_CT",
+    "city": "Cần Thơ",
+    "region": "Miền Nam",
+    "best_season": "Đẹp quanh năm; đặc biệt tháng 5 - tháng 8 là mùa trái cây miệt vườn sum suê, tháng 9 - tháng 11 là mùa nước nổi miền Tây.",
+    "area_tips": "Quận Ninh Kiều sát Bến Ninh Kiều và chợ đêm, tiện ăn uống và bắt thuyền đi Chợ nổi Cái Răng sáng sớm (5h-6h sáng). Cồn Ấu (Azerai / Legacy Mekong) biệt lập sang trọng giữa sông Hậu.",
+    "must_try_food": "Lẩu mắm, lẩu vịt nấu chao, bánh xèo miền Tây, nem nướng Cái Răng, bánh cống.",
+    "highlights": "Chợ nổi Cái Răng, Bến Ninh Kiều, Nhà cổ Bình Thủy, Vườn trái cây Phong Điền."
+  }
+]

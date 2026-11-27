@@ -1,0 +1,800 @@
+[
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "invoices",
+    "category": "BILLING",
+    "customer_query": "wanna check my invocies where could i do it",
+    "playbook_response": "To review your invoices online, please adhere to the following steps:\n\n1. Navigate to [thông tin khách sạn] and log into your account by entering your username and password.\n2. Locate the [thông tin khách sạn] which houses all your billing documents.\n3. Choose the particular invoice or date range you wish to examine.\n4. Save or print the invoice as required.\n\nShould you require additional assistance or encounter any difficulties, do not hesitate to contact customer support via the available channels on our website."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "invoices",
+    "category": "BILLING",
+    "customer_query": "I'd like to see my invoices how cn i do it",
+    "playbook_response": "To view your invoices conveniently on our platform, please adhere to the following steps: \n\n1. Go to [thông tin khách sạn] and log into your account by entering your username and password. \n2. Locate the [thông tin khách sạn] which houses all your billing documents. \n3. Choose the particular invoice or date range you wish to examine. \n4. Save or print the invoice as required. \n\nIf you require any further assistance or encounter any concerns, please feel free to contact customer support via the communication methods available on our site."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "invoices",
+    "category": "BILLING",
+    "customer_query": "I can't find my bills, can I get them?",
+    "playbook_response": "To retrieve your invoices online, please follow these instructions: \n\n1. Access [thông tin khách sạn] and enter your account credentials to log in. \n2. Go to the [thông tin khách sạn], which contains all your payment documents. \n3. Choose the invoice by specifying the relevant date range or invoice reference. \n4. Save or print the invoice as you require. \n\nShould you need any assistance or encounter any difficulties, please feel free to reach out to customer support via the contact methods available on our site."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "invoices",
+    "category": "BILLING",
+    "customer_query": "I'm tryng to find my bills, help me",
+    "playbook_response": "To retrieve your invoices online, please follow these instructions: \n\n1. Access [thông tin khách sạn] and log in to your account using your username and password. \n2. Go to the [thông tin khách sạn] where you can find all relevant invoices. \n3. Specify the invoice number or select the desired date range to filter your search. \n4. Choose the option to download or print the invoice as required. \n\nShould you need further assistance or face any difficulties, do not hesitate to contact customer support via the available channels on our website."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "invoices",
+    "category": "BILLING",
+    "customer_query": "I have lost my bills, could you get them?",
+    "playbook_response": "To retrieve your invoices through our online portal, please follow these steps:\n\n1. Access [thông tin khách sạn] and enter your login details to access your account.\n2. Go to the [thông tin khách sạn] which contains your billing history.\n3. Choose the relevant invoice number or specify the timeframe you wish to review.\n4. Proceed to download or print the invoice as required.\n\nShould you have any additional inquiries or require assistance, please contact our customer support team via the options provided on our website."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "invoices",
+    "category": "BILLING",
+    "customer_query": "I'd like to know about my invoices can ufind some information",
+    "playbook_response": "To view your invoices conveniently on our platform, please adhere to the following steps: \n\n1. Go to [thông tin khách sạn] and log into your account by entering your username and password. \n2. Locate the [thông tin khách sạn] which houses all your billing documents. \n3. Choose the particular invoice or date range you wish to examine. \n4. Save or print the invoice as required. \n\nIf you require any additional assistance or encounter any concerns, please feel free to contact customer support via the communication methods available on our site."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "cancellation_fees",
+    "category": "CANCELLATION_FEES",
+    "customer_query": "id like to know about ther cancellation charges how do i find more information",
+    "playbook_response": "To find details regarding the [thông tin khách sạn] charges, please adhere to the following steps: \n\n1. Access our official website at [thông tin khách sạn]. \n2. Sign into your account using your login details. \n3. Locate the [thông tin khách sạn] within your account settings. \n4. Choose the relevant reservation or service for which you seek information. \n5. Refer to the [thông tin khách sạn], where you will find comprehensive information about any fees, including [thông tin khách sạn] charges. \n\nShould you need additional assistance, please do not hesitate to reach out to our customer service representatives."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "cancellation_fees",
+    "category": "CANCELLATION_FEES",
+    "customer_query": "I'd like to see the cancellation fees, where to do it?",
+    "playbook_response": "To access the [thông tin khách sạn] fees information, please adhere to the following steps: \n\n1. Go to our official website at [thông tin khách sạn]. \n2. Sign in to your account with your login details. \n3. Find the [thông tin khách sạn] within your account settings. \n4. Choose the booking or service for which you would like to see the details. \n5. Review the [thông tin khách sạn], which contains information regarding applicable fees, including [thông tin khách sạn] fees. \n\nShould you need additional help, do not hesitate to reach out to our customer service department."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "cancellation_fees",
+    "category": "CANCELLATION_FEES",
+    "customer_query": "I'd like to know more about the cancellation fees, can you give me some information ?",
+    "playbook_response": "To review the [thông tin khách sạn] fees, please adhere to the following steps: \n\n1. Access our official website at [thông tin khách sạn]. \n2. Sign in with your username and password. \n3. Locate the [thông tin khách sạn] within your account settings. \n4. Choose the booking or service for which you seek details. \n5. Find the [thông tin khách sạn], where you will discover insights regarding applicable fees, including [thông tin khách sạn] fees. \n\nIf you need additional support, please do not hesitate to get in touch with our customer service representatives."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "cancellation_fees",
+    "category": "CANCELLATION_FEES",
+    "customer_query": "i have to check the cancellation fees could i get some help",
+    "playbook_response": "To verify the [thông tin khách sạn] fees, please adhere to the following procedure:\n\n1. Access our official website at [thông tin khách sạn].\n2. Sign in to your account using your registered credentials.\n3. Locate the [thông tin khách sạn] within your account portal.\n4. Choose the relevant booking or service you wish to inquire about.\n5. Refer to the [thông tin khách sạn], which contains comprehensive information regarding fees applicable, including [thông tin khách sạn] fees.\n\nIf you need additional support, do not hesitate to reach out to our customer service department."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "cancellation_fees",
+    "category": "CANCELLATION_FEES",
+    "customer_query": "I'd like to see the early termination charges , how can I do it?",
+    "playbook_response": "To review the [thông tin khách sạn] fees, please proceed with the following steps:\n\n1. Access our official website at [thông tin khách sạn].\n2. Sign into your account using your login details.\n3. Locate the [thông tin khách sạn] within your account settings.\n4. Choose the relevant booking or service for which you seek fee information.\n5. Review the [thông tin khách sạn], where you will find details regarding applicable charges, including [thông tin khách sạn] fees.\n\nIf you need additional help, please do not hesitate to reach out to our customer service team."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "cancellation_fees",
+    "category": "CANCELLATION_FEES",
+    "customer_query": "I need information about the cancellation charges, where could I find it?",
+    "playbook_response": "To access the [thông tin khách sạn] fees information, please adhere to the following steps: \n\n1. Go to our official website at [thông tin khách sạn]. \n2. Sign in to your account with your login details. \n3. Find the [thông tin khách sạn] within your account settings. \n4. Choose the booking or service for which you require fee details. \n5. Consult the [thông tin khách sạn], which contains information regarding fees applicable, including [thông tin khách sạn] fees. \n\nShould you need additional help, do not hesitate to reach out to our customer support team."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "check_in",
+    "category": "CHECK_IN",
+    "customer_query": "I would like to check in",
+    "playbook_response": "I am available to assist you with your inquiry regarding an early check-in.\n\n1. Please visit our official website [thông tin khách sạn].\n2. Proceed to the [thông tin khách sạn].\n3. Input your booking information and choose your reservation.\n4. Find the {{REQUEST_EARLY_CHECK-IN_OPTION}} and submit your request for approval.\n5. You will receive a confirmation email concerning the status of your request.\n\nIf you require any additional assistance, please feel free to contact us."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "check_in",
+    "category": "CHECK_IN",
+    "customer_query": "I am lookinmg for information about the check-in, how could I find it?",
+    "playbook_response": "I am here to provide guidance on how to request an early check-in for your stay.\n\n1. Please access our official website at [thông tin khách sạn].\n2. Locate the section titled [thông tin khách sạn].\n3. Input your booking information and select the corresponding reservation.\n4. Search for the {{REQUEST_EARLY_CHECK-IN_OPTION}} and proceed with your request.\n5. Expect to receive a confirmation email regarding the status of your request.\n\nIf you require any additional support, please feel free to contact us."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "check_in",
+    "category": "CHECK_IN",
+    "customer_query": "I'd like to know more about the check-in could ugive me some iknformation",
+    "playbook_response": "I am able to provide you with the necessary information regarding your early check-in request.\n\n1. Please access our website at [thông tin khách sạn].\n2. Proceed to the [thông tin khách sạn].\n3. Input your reservation details to locate your booking.\n4. Identify the {{REQUEST_EARLY_CHECK-IN_OPTION}} and proceed with your request.\n5. Expect a confirmation email to verify the status of your request.\n\nIf you require any further assistance, feel free to contact us."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "check_in",
+    "category": "CHECK_IN",
+    "customer_query": "wanna check in howdo i do it",
+    "playbook_response": "I can guide you through the process for securing an early check-in.\n\n1. Please visit our official website [thông tin khách sạn].\n2. Proceed to the [thông tin khách sạn].\n3. Input your reservation details and select the corresponding booking.\n4. Find the {{REQUEST_EARLY_CHECK-IN_OPTION}} and submit your request accordingly.\n5. Wait for a confirmation email regarding the status of your request.\n\nIf you require any additional support, feel free to reach out to us."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "check_in",
+    "category": "CHECK_IN",
+    "customer_query": "I want to check in, could you help me?",
+    "playbook_response": "I can certainly guide you through the process of requesting an early check-in.\n\n1. Navigate to our official website [thông tin khách sạn].\n2. Proceed to the [thông tin khách sạn] section.\n3. Input your booking credentials and access your reservation.\n4. Locate the {{REQUEST_EARLY_CHECK-IN_OPTION}} and complete the submission of your request.\n5. Wait for a confirmation email indicating the outcome of your request.\n\nIf you require any further information or assistance, please feel free to contact us."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "check_in",
+    "category": "CHECK_IN",
+    "customer_query": "i got to ask for a fukcing early check-in where do i do it",
+    "playbook_response": "I appreciate your inquiry regarding the process for early check-in.\n\n1. Navigate to our official website [thông tin khách sạn].\n2. Proceed to the [thông tin khách sạn].\n3. Input your reservation details to locate your booking.\n4. Find the option for {{REQUEST_EARLY_CHECK-IN_OPTION}} and complete your request.\n5. Please wait for a confirmation email that will inform you of the status of your request.\n\nIf you require any additional support, please feel free to contact us."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "check_out",
+    "category": "CHECK_OUT",
+    "customer_query": "i want inforation about the check-out how could i get it",
+    "playbook_response": "To inquire about a late check-out, please adhere to the following steps:  \n\n1. Access your account on [thông tin khách sạn].  \n2. Proceed to the section dedicated to reservations where your booking information is available.  \n3. Find the option regarding the modification or extension of your visit, typically labeled as [thông tin khách sạn].  \n4. Choose the late check-out request and indicate your desired departure time.  \n5. Send your request and await a confirmation notice, which will be sent through email or a notification in the app.  \n\nShould you face any difficulties or require urgent assistance, do not hesitate to get in touch with the front desk or the customer service team for additional support."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "check_out",
+    "category": "CHECK_OUT",
+    "customer_query": "I would like to know about the check-out, could you fine some information?",
+    "playbook_response": "If you wish to request a late check-out, please adhere to the following procedure: \n\n1. Access your account at [thông tin khách sạn]. \n2. Go to the reservation area where your booking information is available. \n3. Locate the option to adjust your stay, commonly listed under [thông tin khách sạn]. \n4. Choose the late check-out request and indicate your desired time. \n5. Complete the submission of your request and await confirmation, which will be sent through email or an app notification. \n\nShould you experience any difficulties or require prompt assistance, do not hesitate to reach out to the front desk or the customer service team for further support."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "check_out",
+    "category": "CHECK_OUT",
+    "customer_query": "wanna hceck out will ya help me",
+    "playbook_response": "To request a late check-out, please follow these procedures: \n\n1. Access your account through [thông tin khách sạn]. \n2. Go to the section where your reservations and bookings are displayed. \n3. Find the link or button related to modifying your reservation, commonly located under [thông tin khách sạn]. \n4. Choose the option for a late check-out and indicate your desired time. \n5. Submit your request, and you will receive a confirmation via email or notification in the app. \n\nShould you experience any difficulties or require prompt assistance, do not hesitate to reach out to the front desk or the customer service team for immediate support."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "check_out",
+    "category": "CHECK_OUT",
+    "customer_query": "I have to check out, how can I do it?",
+    "playbook_response": "To arrange for a late check-out, please follow these procedures: \n\n1. Access your account on [thông tin khách sạn]. \n2. Go to the section that displays your reservation details. \n3. Find the option available for modifying your booking under [thông tin khách sạn]. \n4. Choose the late check-out request and indicate your desired time for departure. \n5. Complete your request and anticipate a confirmation which will be sent via email or through app notifications. \n\nShould you require further assistance or experience any difficulties, we recommend reaching out directly to the front desk or the customer service department for prompt support."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "check_out",
+    "category": "CHECK_OUT",
+    "customer_query": "wanna ask for a late check-out help me",
+    "playbook_response": "To request a late check-out, please follow these instructions: \n\n1. Sign in to your account on [thông tin khách sạn]. \n2. Access the section containing your reservation details. \n3. Find the option related to modifying your stay, typically located under [thông tin khách sạn]. \n4. Choose the late check-out option and indicate your desired time. \n5. Submit your request and await confirmation, which will be sent to you via email or app notification. \n\nShould you require further assistance or experience any difficulties, we recommend reaching out directly to the front desk or the customer service department."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "check_out",
+    "category": "CHECK_OUT",
+    "customer_query": "could I ask for a late check-out?",
+    "playbook_response": "If you would like to request a late check-out, please follow these instructions: \n\n1. Sign in to your account on [thông tin khách sạn]. \n2. Access the section containing your reservation details. \n3. Find the option related to modifying your stay, typically located under [thông tin khách sạn]. \n4. Choose the late check-out option and indicate your desired time. \n5. Submit your request and await confirmation, which will be sent to you via email or app notification. \n\nShould you require further assistance or experience any difficulties, we recommend reaching out directly to the front desk or the customer service department."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "human_agent",
+    "category": "CONTACT",
+    "customer_query": "i dont understand ya help me talking to an agenr",
+    "playbook_response": "To initiate communication with a human agent for your inquiries, please adhere to the following steps:\n\n1. Access our official website at [thông tin khách sạn].\n2. Locate the [thông tin khách sạn] on the homepage.\n3. Choose the option to [thông tin khách sạn] for direct assistance.\n4. Complete the necessary details and submit your request for support.\n\nShould you require further assistance, do not hesitate to utilize the other contact methods available."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "human_agent",
+    "category": "CONTACT",
+    "customer_query": "i need help speaking with an agen",
+    "playbook_response": "To connect with a human agent for your queries, please adhere to the following steps: \n\n1. Navigate to our official website at [thông tin khách sạn]. \n2. Go to the [thông tin khách sạn]. \n3. Choose the option that allows you to [thông tin khách sạn]. \n4. Provide any necessary details and submit your inquiry. \n\nIf further assistance is required, do not hesitate to reach out through the established contact methods."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "human_agent",
+    "category": "CONTACT",
+    "customer_query": "I want to speak with a humaan, will you help me?",
+    "playbook_response": "To connect with a human agent for support, please adhere to the following procedure:\n\n1. Access our website by visiting [thông tin khách sạn].\n2. Go to the [thông tin khách sạn] on the homepage.\n3. Choose the option to [thông tin khách sạn] from the listed choices.\n4. Complete the necessary fields and submit your inquiry.\n\nShould you require further assistance, do not hesitate to utilize the alternative contact options made available."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "human_agent",
+    "category": "CONTACT",
+    "customer_query": "need to speak with somebody wherw could i do it",
+    "playbook_response": "To connect with a human agent for assistance, please follow these outlined steps:\n\n1. Access our official website at [thông tin khách sạn].\n2. Locate the [thông tin khách sạn] on the site.\n3. Choose the option to [thông tin khách sạn].\n4. Complete any necessary fields and submit your inquiry.\n\nShould you require further support, please do not hesitate to reach out using the contact information provided."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "human_agent",
+    "category": "CONTACT",
+    "customer_query": "I would like to talk to an agent, how to do it?",
+    "playbook_response": "To connect with a human agent for support, please adhere to the following steps:\n\n1. Go to our official website at [thông tin khách sạn].\n2. Locate the [thông tin khách sạn] on the site.\n3. Click on the option to [thông tin khách sạn].\n4. Complete the necessary details and submit your request.\n\nShould you require any further assistance, please do not hesitate to utilize the contact methods provided."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "human_agent",
+    "category": "CONTACT",
+    "customer_query": "i got to speak with a human agent help me",
+    "playbook_response": "To connect with a human agent for your inquiry, please adhere to the following steps: \n\n1. Access our official website at [thông tin khách sạn]. \n2. Go to the [thông tin khách sạn]. \n3. Choose the option to [thông tin khách sạn]. \n4. Complete the required fields and submit your request. \n\nIf further assistance is required, please do not hesitate to utilize the available contact methods."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "host_event",
+    "category": "EVENT",
+    "customer_query": "I would like information about a party at the hotel, how could I get it?",
+    "playbook_response": "To arrange a gathering at our hotel, please follow the steps outlined below:\n\n1. Visit our official website at [thông tin khách sạn].\n2. Navigate to the [thông tin khách sạn].\n3. Complete the event inquiry form, ensuring to include your specific requirements and contact information.\n4. Submit the form, after which our dedicated events team will contact you to discuss the details further.\n\nIf you have any urgent inquiries, do not hesitate to reach out to our customer service team at [thông tin khách sạn]."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "host_event",
+    "category": "EVENT",
+    "customer_query": "im looking for information about a party where could i fidn it",
+    "playbook_response": "To arrange a gathering at our venue, please adhere to the following procedure:\n\n1. Navigate to our official website at [thông tin khách sạn].\n2. Select the [thông tin khách sạn] tab.\n3. Complete the event request form detailing your needs and personal information.\n4. Submit the completed form, after which our dedicated events team will contact you to discuss the next steps.\n\nIf you require any immediate assistance, do not hesitate to reach out to our customer service at [thông tin khách sạn]."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "host_event",
+    "category": "EVENT",
+    "customer_query": "I have to host an event, can you help me?",
+    "playbook_response": "To arrange an event at our hotel, please adhere to the following procedure:\n\n1. Navigate to our website at [thông tin khách sạn].\n2. Access the [thông tin khách sạn].\n3. Complete the event inquiry form with your specifications and contact information.\n4. Submit the form, and our dedicated events team will contact you to discuss the details.\n\nIf you require any immediate assistance, do not hesitate to reach out to our customer service at [thông tin khách sạn]."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "host_event",
+    "category": "EVENT",
+    "customer_query": "i have to organize a party where could i do it",
+    "playbook_response": "To arrange an event at our venue, please adhere to the following steps: \n\n1. Navigate to our website at [thông tin khách sạn]. \n2. Select the [thông tin khách sạn] option. \n3. Complete the event inquiry form, providing your specifications and contact information. \n4. Submit the completed form, after which our dedicated events team will contact you to discuss the details. \n\nIf you require any immediate assistance, do not hesitate to reach out to our customer service at [thông tin khách sạn]."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "host_event",
+    "category": "EVENT",
+    "customer_query": "wanna organize a meeting could i getg some help",
+    "playbook_response": "To arrange a meeting at our venue, please adhere to the following steps: \n\n1. Access our official website at [thông tin khách sạn]. \n2. Navigate to the [thông tin khách sạn]. \n3. Complete the event request form detailing your needs and contact information. \n4. Submit the form, after which our dedicated events team will contact you to discuss the specifics. \n\nIf you require any immediate assistance, do not hesitate to reach out to our customer service at [thông tin khách sạn]."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "host_event",
+    "category": "EVENT",
+    "customer_query": "wanna host a meeting at the hotel how do i do it",
+    "playbook_response": "To arrange a meeting at our hotel, please adhere to the following steps: \n\n1. Access our official website at [thông tin khách sạn]. \n2. Navigate to the [thông tin khách sạn]. \n3. Complete the meeting request form detailing your specifications and contact information. \n4. Submit the form, after which our dedicated events team will contact you to discuss the next steps. \n\nIf you require immediate assistance, do not hesitate to reach out to our customer service at [thông tin khách sạn]."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "file_complaint",
+    "category": "FEEDBACK",
+    "customer_query": "i have to file an complaint letter against the hotel can uhelp me",
+    "playbook_response": "We recognize the difficulties you have encountered and are committed to assisting you with the complaint process.\n\n1. Please visit the official website of the hotel at [thông tin khách sạn].\n2. Go to the [thông tin khách sạn] on the homepage.\n3. Find the section for the complaint form and complete it with necessary information, such as your name, reservation number, and a comprehensive explanation of the issue.\n4. Include any pertinent documents or images that may support your complaint.\n5. After submitting the form, ensure you receive a reference number to facilitate future communications.\n\nThank you for your input; please be assured that hotel management will address the issue in a timely manner."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "file_complaint",
+    "category": "FEEDBACK",
+    "customer_query": "I'm not happy witj the room i want help to file a consumer complaint",
+    "playbook_response": "We recognize the challenges you are facing and are committed to assisting you with your complaint. \n\n1. Access the hotel's official website at [thông tin khách sạn].  \n2. Go to the [thông tin khách sạn].  \n3. Find the complaint form and complete it with the necessary information, including your name, reservation number, and a comprehensive account of your concerns.  \n4. If applicable, include any supporting documents or images to reinforce your complaint.  \n5. Submit your completed form and retain the reference number for any future inquiries.  \n\nYour input is valuable to us, and we assure you that the management will address this issue with urgency."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "file_complaint",
+    "category": "FEEDBACK",
+    "customer_query": "I'm not happy with the hotel, I got to submit a complaint",
+    "playbook_response": "We acknowledge the challenges you have faced during your stay and wish to facilitate the process of filing a complaint.\n\n1. Access the hotel's official website at [thông tin khách sạn].\n2. Proceed to the [thông tin khách sạn].\n3. Find the complaint submission form and enter the necessary information, including your name, reservation number, and a comprehensive account of the issue.\n4. If possible, attach any relevant documents or photographs that support your claim.\n5. Complete the submission of the form and remember to take note of the reference number for any follow-up inquiries.\n\nYour feedback is important to us, and we assure you that hotel management will investigate your concerns with urgency."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "file_complaint",
+    "category": "FEEDBACK",
+    "customer_query": "i had an horrible experience during my  stay help me submit a consumer complaint",
+    "playbook_response": "We recognize the difficulties you have faced during your stay and are dedicated to helping you submit your complaint.\n\n1. Access the hotel's official website at [thông tin khách sạn].\n2. Proceed to the [thông tin khách sạn].\n3. Find the complaint submission form and complete the necessary fields, including your name, reservation number, and a comprehensive explanation of your experience.\n4. Include any pertinent documentation or images, if applicable.\n5. Send the form and retain the reference number for any future inquiries.\n\nThank you for bringing this matter to our attention. Please be assured that the management will investigate your complaint with urgency."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "file_complaint",
+    "category": "FEEDBACK",
+    "customer_query": "I'd like to make a complaint against the hoteli need help",
+    "playbook_response": "We acknowledge the issues you have encountered and are committed to helping you file a formal complaint.\n\n1. Access the official website of the hotel at [thông tin khách sạn].\n2. Go to the [thông tin khách sạn] link.\n3. Find the complaint submission form and enter the necessary information, including your name, reservation details, and a comprehensive explanation of the concern.\n4. If available, include relevant documents or images to support your claim.\n5. Send in the form and remember to keep a record of the reference number for any future inquiries.\n\nYour concerns are important to us, and we guarantee that the hotel management will investigate your complaint with urgency."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "file_complaint",
+    "category": "FEEDBACK",
+    "customer_query": "id an horrible experience during my tsay i need assistance to submit a consumer complaint",
+    "playbook_response": "We recognize the trouble you have faced and are dedicated to helping you submit your complaint.\n\n1. Access the hotel's official website at [thông tin khách sạn].\n2. Proceed to the [thông tin khách sạn].\n3. Find the complaint submission form and complete the necessary fields, including your name, reservation number, and a comprehensive explanation of your concern.\n4. Include any pertinent documentation or images, if applicable.\n5. Send the form and retain the reference number for any future inquiries.\n\nWe value your input and guarantee that the management team will address your issue swiftly."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "leave_review",
+    "category": "FEEDBACK",
+    "customer_query": "I would like to elave an opinion about the accommodation, how can I do it?",
+    "playbook_response": "We sincerely thank you for your willingness to provide feedback regarding your recent accommodation experience. Your insights are invaluable to us.\n\n1. Please visit our official website at [thông tin khách sạn].\n2. Proceed to the [thông tin khách sạn].\n3. Find the option labeled [thông tin khách sạn].\n4. Complete the necessary information along with your review.\n5. Submit your review for our team’s evaluation.\n\nYour feedback is essential in enabling us to enhance our services and ensure a more enjoyable stay for our future guests. We appreciate your effort in sharing your reflections."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "leave_review",
+    "category": "FEEDBACK",
+    "customer_query": "I'd like to leave a comment about the accommodation, I need help",
+    "playbook_response": "We appreciate your willingness to provide feedback regarding your recent accommodation. Your insights are invaluable to us.\n\n1. Please access our official website at [thông tin khách sạn].\n2. Proceed to the [thông tin khách sạn].\n3. Find the option labeled [thông tin khách sạn].\n4. Complete the required fields along with your review comments.\n5. Submit your feedback for our team to review.\n\nYour contributions play a vital role in enhancing our services and ensuring an exceptional experience for future guests. We thank you for dedicating your time to express your views."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "leave_review",
+    "category": "FEEDBACK",
+    "customer_query": "i had a great experience during my stay can ya help me writing a review",
+    "playbook_response": "We appreciate your willingness to provide a review of your recent experience with us. Your insights are invaluable to our commitment to excellence.\n\n1. Please visit our official website at [thông tin khách sạn].\n2. Proceed to the [thông tin khách sạn] on the site.\n3. Find the [thông tin khách sạn] specific to your stay.\n4. Complete the necessary information and your review in the provided fields.\n5. Submit your review so our team can review and utilize your feedback.\n\nYour review plays a crucial role in enhancing our services and ensuring that we meet the expectations of all our guests. Thank you for dedicating your time to share your experiences."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "leave_review",
+    "category": "FEEDBACK",
+    "customer_query": "I want tro write a review about the accommodation, where can I do it?",
+    "playbook_response": "We appreciate your willingness to provide a review of your recent experience with us. Your insights are invaluable to our commitment to excellence.\n\n1. Please visit our official website at [thông tin khách sạn].\n2. Proceed to the [thông tin khách sạn] on the site.\n3. Find the [thông tin khách sạn] specific to your stay.\n4. Complete the necessary information and your review in the provided fields.\n5. Submit your review so our team can review and utilize your feedback.\n\nYour review plays a crucial role in enhancing our services and ensuring that we meet the expectations of all our guests. Thank you for dedicating your time to share your experiences."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "leave_review",
+    "category": "FEEDBACK",
+    "customer_query": "wanna leave a comment about the hoetl will uhelp me",
+    "playbook_response": "We appreciate your willingness to provide feedback on your recent experience with us. Your insights are crucial in enhancing our offerings.\n\n1. Please visit our website at [thông tin khách sạn].\n2. Go to the [thông tin khách sạn].\n3. Find the [thông tin khách sạn].\n4. Enter the necessary information along with your review.\n5. Submit your review for our management team to review.\n\nYour feedback is essential for our continuous improvement and allows us to serve our guests better in the future. Thank you for taking the time to express your views."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "leave_review",
+    "category": "FEEDBACK",
+    "customer_query": "I'm happy with the room, how can I write a review?",
+    "playbook_response": "We are grateful for your willingness to provide a review regarding your recent experience with us. Your input is invaluable to our ongoing efforts to enhance our services.\n\n1. Please visit our website at [thông tin khách sạn].\n2. Proceed to the [thông tin khách sạn].\n3. Find the [thông tin khách sạn].\n4. Complete the necessary information along with your review.\n5. Submit your review for our team to review and act upon.\n\nYour feedback significantly contributes to our mission of delivering exceptional service to all esteemed guests. We thank you for taking the time to express your views."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "cancel_hotel_reservation",
+    "category": "HOTEL",
+    "customer_query": "i cant travel i nede assistance to cancel my hotel reservation",
+    "playbook_response": "To proceed with the cancellation of your hotel reservation, please adhere to the following steps: \n\n1. Access your account on [thông tin khách sạn].  \n2. Go to the [thông tin khách sạn].  \n3. Identify and select the reservation that you would like to cancel.  \n4. Click on the [thông tin khách sạn] option.  \n5. Follow the on-screen prompts to confirm the cancellation. \n\nShould you face any difficulties, we encourage you to reach out to our customer support for assistance."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "cancel_hotel_reservation",
+    "category": "HOTEL",
+    "customer_query": "my dates have changed, where to cancel my room in Madrid?",
+    "playbook_response": "To proceed with the cancellation of your hotel reservation, please follow the steps outlined below:\n\n1. Access your account at [thông tin khách sạn].\n2. Go to the [thông tin khách sạn].\n3. Locate and select the booking you intend to cancel.\n4. Click on the [thông tin khách sạn] button.\n5. Confirm your cancellation by following the instructions displayed on the screen.\n\nShould you require any assistance during the process, do not hesitate to reach out to our customer support team."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "cancel_hotel_reservation",
+    "category": "HOTEL",
+    "customer_query": "I can't travel, could you help me cancellimg my hotel reservation?",
+    "playbook_response": "To proceed with the cancellation of your hotel reservation, please adhere to the following steps:  \n\n1. Access your account on [thông tin khách sạn].  \n2. Go to the [thông tin khách sạn].  \n3. Identify and select the reservation you wish to cancel.  \n4. Click on the [thông tin khách sạn] option.  \n5. Follow the on-screen prompts to confirm the cancellation.  \n\nShould you experience any difficulties, we encourage you to reach out to our customer support for further assistance."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "cancel_hotel_reservation",
+    "category": "HOTEL",
+    "customer_query": "I don't want my hotel reservation in Madrid , I need help to cancel it",
+    "playbook_response": "To proceed with the cancellation of your hotel reservation, please adhere to the following steps: \n\n1. Access your account on [thông tin khách sạn]. \n2. Go to the [thông tin khách sạn]. \n3. Identify and select the reservation you wish to cancel. \n4. Click on the [thông tin khách sạn]. \n5. Complete the cancellation by following any instructions presented on the screen. \n\nShould you face any difficulties, do not hesitate to reach out to our customer support team for assistance."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "cancel_hotel_reservation",
+    "category": "HOTEL",
+    "customer_query": "my dates changed, is it possible tocancel my accommodation in Madrid?",
+    "playbook_response": "To proceed with the cancellation of your hotel reservation, kindly adhere to the following instructions:\n\n1. Access your account through [thông tin khách sạn].\n2. Go to the [thông tin khách sạn] section.\n3. Identify the reservation you intend to cancel.\n4. Select the [thông tin khách sạn] option available.\n5. Follow the on-screen prompts to finalize your cancellation.\n\nShould you experience any difficulties, do not hesitate to reach out to our customer support for assistance."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "cancel_hotel_reservation",
+    "category": "HOTEL",
+    "customer_query": "I need to cancel my hotel reservation, canyou help me?",
+    "playbook_response": "To proceed with the cancellation of your hotel reservation, please follow the steps outlined below:\n\n1. Access your account at [thông tin khách sạn].\n2. Go to the [thông tin khách sạn].\n3. Choose the reservation you intend to cancel.\n4. Click on the [thông tin khách sạn].\n5. Confirm the cancellation by adhering to the instructions provided on the screen.\n\nShould you experience any difficulties, do not hesitate to reach out to our customer support for assistance."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "change_hotel_reservation",
+    "category": "HOTEL",
+    "customer_query": "need to change my room in madrid where can i do it",
+    "playbook_response": "To facilitate the modification of your hotel reservation in [thông tin khách sạn], please adhere to the following guidelines. \n\n1. Access the hotel's reservation management portal available on their website, [thông tin khách sạn]. \n2. Sign in to your account with the necessary reservation information. \n3. Proceed to the [thông tin khách sạn] of the website. \n4. Locate and select the booking you intend to alter. \n5. Opt for the [thông tin khách sạn] to revise your accommodation details as needed. \n6. Finalize the changes by confirming and saving your updates. \n\nShould you face any challenges throughout this procedure, do not hesitate to reach out to the hotel's customer support for additional help."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "change_hotel_reservation",
+    "category": "HOTEL",
+    "customer_query": "I need to change my reservation, how do I do it?",
+    "playbook_response": "To assist you in modifying your hotel reservation in [thông tin khách sạn], please adhere to the following outlined steps. \n\n1. Access the reservation management area on the hotel's official website, [thông tin khách sạn]. \n2. Sign in to your account using your reservation confirmation information. \n3. Locate the [thông tin khách sạn]. \n4. Identify and select the reservation that you wish to alter. \n5. Opt for the [thông tin khách sạn] and revise your booking details as necessary. \n6. Validate and preserve the modifications made. \n\nShould you encounter any challenges during this procedure, do not hesitate to reach out to the hotel's customer support team for additional help."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "change_hotel_reservation",
+    "category": "HOTEL",
+    "customer_query": "can you help me modify my accommodation in Madrid?",
+    "playbook_response": "To assist you in modifying your hotel reservation in [thông tin khách sạn], please adhere to the following instructions. \n\n1. Go to the hotel's reservation management portal available at [thông tin khách sạn]. \n2. Sign in to your account using the details from your reservation. \n3. Locate the [thông tin khách sạn] option. \n4. Identify the reservation that you wish to modify. \n5. Select the [thông tin khách sạn] to adjust your stay details accordingly. \n6. Verify and save your changes. \n\nShould you experience any challenges throughout this process, please do not hesitate to reach out to the hotel's customer support for additional assistance."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "change_hotel_reservation",
+    "category": "HOTEL",
+    "customer_query": "i got to change my hotel reservation can uhlp me",
+    "playbook_response": "To assist you in modifying your hotel reservation in [thông tin khách sạn], please adhere to the following steps outlined below.\n\n1. Access the reservation management area on the hotel's official website, [thông tin khách sạn].\n2. Sign in to your account using the details specific to your reservation.\n3. Locate the [thông tin khách sạn] within your account.\n4. Identify and select the reservation you intend to modify.\n5. Opt for the [thông tin khách sạn] and revise your booking details as necessary.\n6. Verify and save your updated reservation.\n\nShould you experience any difficulties during this procedure, please do not hesitate to reach out to the hotel's customer support for further assistance."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "change_hotel_reservation",
+    "category": "HOTEL",
+    "customer_query": "i got to modify my reeservation how to do it",
+    "playbook_response": "To help you modify your hotel reservation in [thông tin khách sạn], please adhere to the following steps outlined below.\n\n1. Access the reservation management page on the hotel's official website, [thông tin khách sạn].\n2. Sign in to your account with your reservation information.\n3. Locate the [thông tin khách sạn].\n4. Identify the reservation you wish to modify.\n5. Select the [thông tin khách sạn] to update your accommodation details as necessary.\n6. Verify and apply the changes.\n\nIn case you face any difficulties during this process, we recommend reaching out to the hotel's customer service for additional support."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "change_hotel_reservation",
+    "category": "HOTEL",
+    "customer_query": "I do not want my room in Madrid, can you help me to modify it?",
+    "playbook_response": "To facilitate the modification of your hotel reservation in [thông tin khách sạn], please adhere to the following steps outlined below. \n\n1. Access the reservation management area on the hotel’s official site, [thông tin khách sạn]. \n2. Input your reservation credentials to log into your account. \n3. Proceed to the [thông tin khách sạn]. \n4. Identify the reservation you wish to amend. \n5. Select the [thông tin khách sạn] to alter your stay information as needed. \n6. Review and confirm the changes to ensure your updates are saved. \n\nShould you face any difficulties during this procedure, do not hesitate to reach out to the hotel’s customer support for additional help."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "check_hotel_facilities",
+    "category": "HOTEL",
+    "customer_query": "id like to know more about the facilities of my room in madrdi find some information",
+    "playbook_response": "To gather details regarding the amenities available at your lodging in [thông tin khách sạn], please adhere to the following steps:  \n\n1. Access the official website of the hotel at [thông tin khách sạn].  \n2. Look for the [thông tin khách sạn], which generally outlines the amenities and services provided.  \n3. Additionally, if provided, consult the [thông tin khách sạn] for further insights into available services.  \n\nShould you require further assistance, it is advisable to reach out to the hotel’s customer service for tailored support."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "check_hotel_facilities",
+    "category": "HOTEL",
+    "customer_query": "i have to see my hotel amenities will ya help em",
+    "playbook_response": "To retrieve details regarding the facilities available at your hotel in [thông tin khách sạn], please take the following steps:\n\n1. Access the official website of the hotel through this link: [thông tin khách sạn].\n2. Look for the section titled [thông tin khách sạn], which generally outlines the amenities and services offered.\n3. Additionally, if applicable, refer to the [thông tin khách sạn] for extra information on available services.\n\nShould you require further assistance, do not hesitate to reach out to the hotel's customer support for tailored guidance."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "check_hotel_facilities",
+    "category": "HOTEL",
+    "customer_query": "I am looking for the services of my hotel, can you help me find them?",
+    "playbook_response": "To obtain detailed information regarding the services offered at your hotel in [thông tin khách sạn], please proceed with the following instructions:\n\n1. Go to the hotel’s official website by visiting [thông tin khách sạn].\n2. Access the [thông tin khách sạn], which generally outlines the amenities and services provided.\n3. Additionally, consider reviewing the [thông tin khách sạn] for more comprehensive insights about available services.\n\nShould you require further assistance, do not hesitate to reach out to the hotel’s customer service for tailored support."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "check_hotel_facilities",
+    "category": "HOTEL",
+    "customer_query": "I want to see the service of my accommodation, I need assistanec",
+    "playbook_response": "To obtain details regarding the services available at your lodging in [thông tin khách sạn], please adhere to the following instructions:\n\n1. Access the official website of the hotel through [thông tin khách sạn].\n2. Look for the [thông tin khách sạn], which usually contains comprehensive information about amenities and services offered.\n3. Additionally, review the [thông tin khách sạn] if it exists, for more specific data regarding hotel services.\n\nShould you require further assistance, do not hesitate to reach out to the hotel’s customer service for specialized support."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "check_hotel_facilities",
+    "category": "HOTEL",
+    "customer_query": "id like to check the facilities of my accommodation in madrid",
+    "playbook_response": "To obtain details about the facilities offered by your lodging in [thông tin khách sạn], please adhere to the following steps: \n\n1. Access the official website of the hotel at [thông tin khách sạn]. \n2. Look for the section labeled [thông tin khách sạn], where you will typically find information regarding available amenities and services. \n3. Additionally, if provided, review the [thông tin khách sạn] for further insights into the services available. \n\nShould you require further assistance, do not hesitate to reach out to the hotel’s customer service for tailored support."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "check_hotel_facilities",
+    "category": "HOTEL",
+    "customer_query": "I'd like to check hte amenities of my hotel in Madrid, where do I do it?",
+    "playbook_response": "To acquire details regarding the facilities available at your hotel in [thông tin khách sạn], please adhere to the following guidelines:\n\n1. Access the main page of the hotel’s website at [thông tin khách sạn].\n2. Locate the [thông tin khách sạn], which generally outlines the amenities and services provided.\n3. Additionally, review the [thông tin khách sạn] for further information regarding the services available.\n\nShould you require further assistance, do not hesitate to reach out to the hotel’s customer service for more tailored support."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "check_hotel_offers",
+    "category": "HOTEL",
+    "customer_query": "I cannot find the room offers , can you help me to see them?",
+    "playbook_response": "To guide you in checking our available hotel room offers, please adhere to the following steps:\n\n1. Access our main website at [thông tin khách sạn].\n2. Locate the [thông tin khách sạn] on the homepage.\n3. Fill in your travel specifics, including your intended check-in and check-out dates.\n4. Explore the list of available offers and choose one that aligns with your preferences.\n\nShould you require any additional assistance, do not hesitate to inform me, and I would be pleased to assist you further."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "check_hotel_offers",
+    "category": "HOTEL",
+    "customer_query": "I want to know about hotel offers, how could I find more information?",
+    "playbook_response": "To provide you with the necessary information regarding our hotel room offers, please adhere to the following steps: \n\n1. Access our website at [thông tin khách sạn]. \n2. Locate the [thông tin khách sạn]. \n3. Fill in your travel information, including your check-in and check-out dates. \n4. Review the available offers and choose the one that meets your requirements. \n\nIf you require any further assistance, do not hesitate to contact me, and I will be glad to assist you."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "check_hotel_offers",
+    "category": "HOTEL",
+    "customer_query": "how could i ifnd information about accommodation offers",
+    "playbook_response": "To facilitate your search for hotel room offers, please adhere to the following guidelines:\n\n1. Access our official website at [thông tin khách sạn].\n2. Locate the [thông tin khách sạn] on the homepage.\n3. Input your travel specifics, including check-in and check-out dates.\n4. Explore the various offers available and choose the one that accommodates your needs best.\n\nShould you require any further assistance, please feel free to reach out, and I will be glad to assist you."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "check_hotel_offers",
+    "category": "HOTEL",
+    "customer_query": "find information about room offers",
+    "playbook_response": "To assist you in exploring the available hotel room offers, please adhere to the following steps:\n\n1. Access our website at [thông tin khách sạn].\n2. Go to the [thông tin khách sạn] page.\n3. Input your travel specifics, including check-in and check-out dates.\n4. Review the listed offers and choose the one that meets your requirements.\n\nShould you require any additional support, please do not hesitate to reach out, and I will be glad to assist you."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "check_hotel_offers",
+    "category": "HOTEL",
+    "customer_query": "I would like information about hotel offers, how can I get it ?",
+    "playbook_response": "To help you access the latest hotel room offers, please follow these steps: \n\n1. Go to our website at [thông tin khách sạn]. \n2. Select the [thông tin khách sạn] option. \n3. Input your travel details, including both check-in and check-out dates. \n4. Review the available offers and choose the one that fits your needs best. \n\nIf you require any additional assistance, please do not hesitate to reach out, and I will gladly assist you."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "check_hotel_offers",
+    "category": "HOTEL",
+    "customer_query": "i got to check the room offers will ya help me",
+    "playbook_response": "To facilitate your inquiry regarding hotel room offers, please adhere to the following steps:\n\n1. Visit our official website at [thông tin khách sạn].\n2. Locate the section titled [thông tin khách sạn].\n3. Input your travel specifications, including check-in and check-out dates.\n4. Review the displayed offers and choose the option that best meets your requirements.\n\nShould you require any additional assistance, please do not hesitate to inform me, and I will be glad to assist you."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "check_hotel_reservation",
+    "category": "HOTEL",
+    "customer_query": "I can't find my room, could I see it?",
+    "playbook_response": "To verify your hotel reservation, please adhere to the following steps:\n\n1. Navigate to [thông tin khách sạn].\n2. Find and select the [thông tin khách sạn] option.\n3. Input your reservation information, including your reservation number, last name, and any additional requested details.\n4. Press the [thông tin khách sạn] and examine your reservation information.\n\nShould you encounter any issues, do not hesitate to reach out to our customer support for assistance."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "check_hotel_reservation",
+    "category": "HOTEL",
+    "customer_query": "i have to see my accommodation in madrid can i get some help",
+    "playbook_response": "To verify your hotel reservation, please adhere to the following instructions:\n\n1. Navigate to [thông tin khách sạn].\n2. Find and select the [thông tin khách sạn] option.\n3. Input your reservation credentials, including your reservation number, surname, and any other specified details.\n4. Press the [thông tin khách sạn] to access and examine your reservation information.\n\nShould you encounter any issues, we encourage you to reach out to our customer service team for additional support."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "check_hotel_reservation",
+    "category": "HOTEL",
+    "customer_query": "i cannot find my room in madrid  how do i see it",
+    "playbook_response": "To verify your hotel reservation, please adhere to the following steps:\n\n1. Access [thông tin khách sạn].\n2. Navigate to the [thông tin khách sạn] section on the homepage.\n3. Fill in your reservation information, including your reservation number, surname, and any other necessary details.\n4. Press the [thông tin khách sạn] to access and confirm your reservation information.\n\nShould you encounter any issues, do not hesitate to reach out to our customer support team for assistance."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "check_hotel_reservation",
+    "category": "HOTEL",
+    "customer_query": "I can't find my hotel reservation , would it be possible to check it?",
+    "playbook_response": "To verify your hotel reservation, please adhere to the following steps:\n\n1. Access [thông tin khách sạn].\n2. Navigate to the [thông tin khách sạn] section on the homepage.\n3. Fill in your reservation information, including your reservation number, surname, and any other necessary details.\n4. Press the [thông tin khách sạn] to view your reservation information.\n\nShould you encounter any challenges, do not hesitate to reach out to our customer support for additional help."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "check_hotel_reservation",
+    "category": "HOTEL",
+    "customer_query": "I cannot find my hotel reservation in Madrid, can you help me to see it?",
+    "playbook_response": "To verify your hotel reservation, please adhere to the following steps:\n\n1. Navigate to [thông tin khách sạn].\n2. Find and select the [thông tin khách sạn].\n3. Provide your reservation information, including your reservation number, surname, and any other necessary details.\n4. Press the [thông tin khách sạn] and examine your reservation information.\n\nShould you encounter any challenges, do not hesitate to reach out to our customer support for additional help."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "check_hotel_reservation",
+    "category": "HOTEL",
+    "customer_query": "I need my room, can you see it?",
+    "playbook_response": "To verify your hotel reservation, please adhere to the following instructions:\n\n1. Navigate to [thông tin khách sạn].\n2. Find and select the [thông tin khách sạn].\n3. Input your reservation information, including your reservation number, last name, and any other necessary details.\n4. Press the [thông tin khách sạn] to view your reservation information.\n\nShould you encounter any issues, do not hesitate to reach out to our customer support for assistance."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "search_hotel",
+    "category": "HOTEL",
+    "customer_query": "I'm lioking for a hotel, help me finding it",
+    "playbook_response": "To assist you in locating a hotel in [thông tin khách sạn], please adhere to the following guidelines:\n\n1. Navigate to our official website at [thông tin khách sạn].\n2. Input [thông tin khách sạn] in the destination search field.\n3. Indicate your desired check-in and check-out dates.\n4. Press the [thông tin khách sạn] to explore the available accommodations.\n5. Review the results and choose a hotel that aligns with your requirements.\n\nShould you require any further guidance, do not hesitate to inform me of your needs."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "search_hotel",
+    "category": "HOTEL",
+    "customer_query": "I want a room, can you help me to look for it?",
+    "playbook_response": "To assist you in locating a hotel in [thông tin khách sạn], please follow these steps: \n\n1. Navigate to our website at [thông tin khách sạn]. \n2. Input [thông tin khách sạn] as your preferred location in the search field. \n3. Indicate your intended check-in and check-out dates. \n4. Press the [thông tin khách sạn] to view the available options. \n5. Review the displayed results and choose a hotel that aligns with your requirements. \n\nShould you require any additional support, please inform me of your needs."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "search_hotel",
+    "category": "HOTEL",
+    "customer_query": "id like information about an accommodation in madrid where can i find it",
+    "playbook_response": "To find a suitable hotel in [thông tin khách sạn], please follow these steps:\n\n1. Navigate to our official website at [thông tin khách sạn].\n2. Input [thông tin khách sạn] in the destination field provided in the search interface.\n3. Indicate your desired check-in and check-out dates to refine your search.\n4. Press the [thông tin khách sạn] to see the listings of available accommodations.\n5. Review the options presented and choose the hotel that best fits your requirements.\n\nShould you require any additional guidance, do not hesitate to inform me how I may assist you further."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "search_hotel",
+    "category": "HOTEL",
+    "customer_query": "i need an accommodation where can i lookfor it",
+    "playbook_response": "To find a suitable hotel in [thông tin khách sạn], please follow the steps outlined below:\n\n1. Navigate to our official website at [thông tin khách sạn].\n2. Input [thông tin khách sạn] into the destination field in the search interface.\n3. Select your desired check-in and check-out dates for your stay.\n4. Press the [thông tin khách sạn] to access the list of available hotels.\n5. Review the results and choose a hotel that aligns with your needs and preferences.\n\nShould you require any further help, please do not hesitate to ask."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "search_hotel",
+    "category": "HOTEL",
+    "customer_query": "need to look for a room in madrd how can i do it",
+    "playbook_response": "To search for a hotel in [thông tin khách sạn], please follow these steps:\n\n1. Access our website at [thông tin khách sạn].\n2. Type [thông tin khách sạn] into the destination field on the homepage.\n3. Indicate your desired check-in and check-out dates.\n4. Press the [thông tin khách sạn] to explore the available accommodations.\n5. Review the list of hotels and choose one that aligns with your needs.\n\nShould you require additional guidance, do not hesitate to inform me how I may assist you."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "search_hotel",
+    "category": "HOTEL",
+    "customer_query": "I would like to seartch for a hotel, help me",
+    "playbook_response": "To find a suitable hotel in [thông tin khách sạn], please follow these instructions: \n\n1. Navigate to our website at [thông tin khách sạn]. \n2. Input [thông tin khách sạn] as your preferred location in the search field. \n3. Indicate your intended check-in and check-out dates. \n4. Press the [thông tin khách sạn] to view the available hotels. \n5. Review the options listed and choose a hotel that aligns with your requirements. \n\nShould you require any additional support, please inform me of your needs."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "store_luggage",
+    "category": "LUGGAGE",
+    "customer_query": "i need help storing my luggage after the check-out",
+    "playbook_response": "To arrange for the storage of your luggage following check-out, please adhere to the procedure outlined below:\n\n1. Proceed to the front desk and communicate your request for luggage storage to the personnel on duty.\n2. Present your reservation information along with a valid form of identification.\n3. The personnel will direct you to the appropriate luggage storage facility.\n4. It may be necessary to complete a luggage storage form and obtain a receipt for the claim.\n\nWe trust this information will aid you in managing your belongings efficiently and contribute to a satisfactory experience during your visit."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "store_luggage",
+    "category": "LUGGAGE",
+    "customer_query": "I got to store my baggae, how can I do it?",
+    "playbook_response": "To facilitate the storage of your luggage after check-out, please adhere to the following steps:\n\n1. Approach the front desk and communicate your request to store your luggage.\n2. Present your booking information along with a valid identification document.\n3. The staff will direct you to the appropriate luggage storage section.\n4. You might be required to complete a storage agreement and obtain a claim ticket.\n\nWe trust that this information will aid you in managing your belongings efficiently and contribute to a favorable experience during your visit."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "store_luggage",
+    "category": "LUGGAGE",
+    "customer_query": "I have to store my baggage after the check-out, can I get some help?",
+    "playbook_response": "To securely store your luggage following check-out, please adhere to the following procedure:\n\n1. Approach the front desk and communicate your requirement to store your luggage.\n2. Present your reservation details along with a valid form of identification.\n3. The staff will assist you in locating the appropriate luggage storage facility.\n4. You might be asked to complete a luggage storage form and will receive a claim ticket for your belongings.\n\nWe trust this information will be beneficial to you and contribute to a satisfactory experience during your stay."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "store_luggage",
+    "category": "LUGGAGE",
+    "customer_query": "i got to leave my  bags could uhelp me",
+    "playbook_response": "To arrange for your luggage to be stored after check-out, please adhere to the following procedure:\n\n1. Proceed to the front desk and notify the personnel of your requirement to store your luggage.\n2. Present your reservation details along with a valid form of identification.\n3. The personnel will escort you to the appropriate luggage storage facility.\n4. You may be required to complete a luggage storage form and will receive a ticket for your belongings.\n\nWe trust this information will be helpful and contribute to a satisfactory experience during your visit."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "store_luggage",
+    "category": "LUGGAGE",
+    "customer_query": "i got to leave my baggage how to do it",
+    "playbook_response": "To arrange for the storage of your luggage following check-out, please adhere to the following procedure:\n\n1. Approach the front desk and alert the staff of your requirement to store your luggage.\n2. Present your reservation information along with a valid form of identification.\n3. The personnel will escort you to the specified luggage storage location.\n4. You may be required to complete a storage agreement and obtain a collection receipt.\n\nWe trust this information will be helpful and contribute to a satisfactory experience during your visit."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "store_luggage",
+    "category": "LUGGAGE",
+    "customer_query": "I'd like to leave my bags beofre the check-in could ya help me",
+    "playbook_response": "To arrange for your luggage to be stored prior to check-in, please adhere to the following steps: \n\n1. Proceed to the reception area and notify the staff about your luggage storage request. \n2. Present your reservation confirmation as well as a valid identification document. \n3. Staff will direct you to the appropriate luggage storage facility. \n4. You may be required to complete a storage form and obtain a claim ticket for your belongings. We trust this information will help facilitate a seamless experience during your visit."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "book_parking_space",
+    "category": "PARKING_SPACE",
+    "customer_query": "I got to reserve a parking spcae at the hotel, I need assistance",
+    "playbook_response": "To book a parking space at our hotel, please adhere to the following procedures: \n\n1. Access our website at [thông tin khách sạn]. \n2. Locate the [thông tin khách sạn]. \n3. Fill in your reservation information, including the dates of your stay and your vehicle details. \n4. Verify the availability of a parking spot. \n5. Finalize the payment to ensure your reservation is confirmed. \n\nFor any additional inquiries, please feel free to reach out to our support team using the contact details available on our website."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "book_parking_space",
+    "category": "PARKING_SPACE",
+    "customer_query": "need to reserve a parking spot will uhelp me",
+    "playbook_response": "To secure a parking spot at our hotel, please adhere to the following procedure:\n\n1. Access our official website at [thông tin khách sạn].\n2. Locate the [thông tin khách sạn] on the homepage.\n3. Input the necessary reservation information, including your check-in and check-out dates along with the vehicle details.\n4. Verify the availability of a parking space for the specified dates.\n5. Finalize the reservation by completing the payment process.\n\nShould you require additional assistance, kindly reach out to our customer support team using the contact details available on our website."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "book_parking_space",
+    "category": "PARKING_SPACE",
+    "customer_query": "I'd like to know about a parking space, could you give me some information?",
+    "playbook_response": "To secure a parking space at our establishment, please adhere to the following instructions:\n\n1. Access our official website at [thông tin khách sạn].\n2. Proceed to the [thông tin khách sạn].\n3. Fill in the necessary reservation details, which include the dates of your stay and specific vehicle information.\n4. Verify the availability of the parking space as per your provided details.\n5. Finalize the reservation by completing the payment process.\n\nShould you require additional assistance, please feel free to reach out to our dedicated support team using the contact details available on our website."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "book_parking_space",
+    "category": "PARKING_SPACE",
+    "customer_query": "id like to make a booking for a parking space where do i do it",
+    "playbook_response": "To secure a parking space at our establishment, kindly adhere to the following procedures:\n\n1. Access our official website at [thông tin khách sạn].\n2. Locate the [thông tin khách sạn].\n3. Input the necessary reservation information, which includes your dates of stay and vehicle specifications.\n4. Verify the availability of a parking spot.\n5. Proceed with the payment steps to finalize your reservation.\n\nShould you require additional support, please feel free to reach out to our customer service team via the contact details available on our website."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "book_parking_space",
+    "category": "PARKING_SPACE",
+    "customer_query": "could I make a booking for a parking spot at the hotel ?",
+    "playbook_response": "To arrange a parking spot at our hotel, kindly adhere to the following steps:\n\n1. Access our official website at [thông tin khách sạn].\n2. Select the [thông tin khách sạn].\n3. Provide the necessary reservation details, encompassing your intended stay dates and vehicle specifications.\n4. Verify the availability of a parking slot.\n5. Finalize the payment to confirm your reservation.\n\nShould you require any additional assistance, please feel free to reach out to our support team using the contact information available on our website."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "book_parking_space",
+    "category": "PARKING_SPACE",
+    "customer_query": "id like to know about a parking spot where can i get more information",
+    "playbook_response": "To secure a parking space at our establishment, please adhere to the following instructions:\n\n1. Access our official website at [thông tin khách sạn].\n2. Proceed to the [thông tin khách sạn].\n3. Fill in the necessary reservation details, which include the dates of your stay and specific vehicle information.\n4. Verify the availability of the parking space as per your provided details.\n5. Finalize the reservation by completing the payment process.\n\nShould you require additional assistance, please feel free to reach out to our dedicated support team using the contact details available on our website."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "bring_pets",
+    "category": "PETS",
+    "customer_query": "wanna know about animals in the accommodation where could i find more information",
+    "playbook_response": "In response to your inquiry regarding the policies for pets at our accommodation, please find the pertinent information outlined below.\n\n1. Visit our official website at [thông tin khách sạn] for detailed information on our pet policy or reach out to our customer support at [thông tin khách sạn].\n2. Identify which varieties of pets are permitted and any specific restrictions or guidelines concerning breeds.\n3. Be aware of any additional charges or deposits that may be applicable for accommodating pets.\n4. Make sure to possess all relevant documentation, including vaccination certificates.\n\nShould you require further clarification or have more questions, please do not hesitate to contact us."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "bring_pets",
+    "category": "PETS",
+    "customer_query": "I need informatiopn about animals, where can I find it?",
+    "playbook_response": "In response to your inquiry regarding the policies for pets at our establishment, please find the pertinent details outlined below.\n\n1. Visit our official website at [thông tin khách sạn] for a comprehensive overview of our pet policy, or feel free to contact our support team at [thông tin khách sạn] for direct assistance.\n2. Ascertain the specific types of pets permitted and any applicable restrictions or stipulations concerning certain breeds.\n3. Be aware of any charges or deposits that may be applicable for accommodating pets during your stay.\n4. Please have all required documentation handy, including vaccination records for your pets.\n\nIf there are any further questions or if you require additional information, do not hesitate to reach out."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "bring_pets",
+    "category": "PETS",
+    "customer_query": "I want to know about pet in the hotel, can you find some information?",
+    "playbook_response": "In response to your inquiry regarding the policies for pets at our establishment, we would like to provide you with the following information:\n\n1. Please review the pet guidelines available on our website at [thông tin khách sạn], or you may contact our support team at [thông tin khách sạn] for further clarification.\n2. Identify the specific species and breeds of pets that are permitted, along with any applicable restrictions.\n3. Assess any additional charges or deposits that may apply for accommodating pets during your stay.\n4. Ensure you possess all required paperwork, including proof of vaccinations and health records.\n\nShould you have any further inquiries or require additional support, please do not hesitate to contact us."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "bring_pets",
+    "category": "PETS",
+    "customer_query": "I'd like to bring animals to the hotel, where do I do it?",
+    "playbook_response": "In response to your inquiry regarding the possibility of bringing pets to our accommodation, please find the following information outlined for your convenience.\n\n1. Please review the pet policy available on our website at [thông tin khách sạn], or you may contact our support team at [thông tin khách sạn] for further clarification.\n2. Identify the specific types of pets that we accommodate, along with any applicable restrictions or breed limitations.\n3. Take note of any additional charges or deposits associated with pet stays.\n4. Ensure you have all requisite documentation, such as current vaccination records, when traveling with your pet.\n\nShould you have any further inquiries or require additional assistance, do not hesitate to reach out."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "bring_pets",
+    "category": "PETS",
+    "customer_query": "I want to know about pet in the hotel, how do I find more information ?",
+    "playbook_response": "In response to your request regarding the policy for bringing pets to our property, we would like to provide you with the following details. \n\n1. For comprehensive information, please review our pet policy available at [thông tin khách sạn] or feel free to reach out directly at [thông tin khách sạn]. \n2. Check which specific pets are permitted and any applicable restrictions or stipulations concerning certain breeds. \n3. Familiarize yourself with any associated fees or required deposits for accommodating pets during your stay. \n4. Ensure that you possess all relevant documentation, including vaccination certificates. \n\nIf there are any further inquiries or if you require additional support, do not hesitate to contact us."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "bring_pets",
+    "category": "PETS",
+    "customer_query": "where can i find information about doggs",
+    "playbook_response": "In relation to your request concerning pet accommodations at our facility, please consider the following steps for comprehensive information:\n\n1. Visit our website at [thông tin khách sạn] to review our pet policy or get in touch with us directly via [thông tin khách sạn].\n2. Identify the specific types of pets that are permitted, along with any applicable restrictions or guidelines regarding breeds.\n3. Check for any extra charges or security deposits associated with bringing pets to your accommodation.\n4. Make certain that you have all relevant paperwork, including vaccination certificates and health records.\n\nShould you have further inquiries or require additional clarification, please do not hesitate to contact us."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "redeem_points",
+    "category": "POINTS",
+    "customer_query": "I'd like to use my reward points,  how could I do it?",
+    "playbook_response": "To initiate the redemption of your [thông tin khách sạn], please proceed with the following steps: \n\n1. Access your account by logging in at [thông tin khách sạn]. \n2. Go to the [thông tin khách sạn] designated for managing and redeeming your points. \n3. Opt for the redeem points feature. \n4. Identify and select the reward or service you intend to redeem your points against. \n5. Validate your choice and follow the instructions provided to finalize the redemption. \n\nFor any complications that may arise, we encourage you to reach out to our customer service team for prompt assistance."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "redeem_points",
+    "category": "POINTS",
+    "customer_query": "need to redeem my points how could i do it",
+    "playbook_response": "To utilize your [thông tin khách sạn], please adhere to the following steps:\n\n1. Sign into your account at [thông tin khách sạn].\n2. Proceed to the [thông tin khách sạn] designated for points management.\n3. Opt for the redeem points feature.\n4. Identify and select the reward or service you desire to redeem your points for.\n5. Validate your selection and follow the prompts to finalize the redemption procedure.\n\nShould you face any difficulties, do not hesitate to reach out to our customer service for further support."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "redeem_points",
+    "category": "POINTS",
+    "customer_query": "wanna use my hotel points how could i do it",
+    "playbook_response": "To redeem your [thông tin khách sạn], please follow the steps below:\n\n1. Visit your account on [thông tin khách sạn].\n2. Proceed to the [thông tin khách sạn] designated for points management.\n3. Opt for the redeem points feature.\n4. Select the desired reward or service corresponding to your points.\n5. Validate your choice and finalize the redemption process as instructed.\n\nShould you experience any difficulties, do not hesitate to reach out to our customer service for further support."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "redeem_points",
+    "category": "POINTS",
+    "customer_query": "i have to use my loyalty points could uhelp mw",
+    "playbook_response": "To redeem your [thông tin khách sạn], please follow the steps outlined below:\n\n1. Access your account by visiting [thông tin khách sạn].\n2. Go to the [thông tin khách sạn] dedicated to managing your loyalty points.\n3. Select the option to proceed with point redemption.\n4. Identify and select the reward or service for which you wish to apply your points.\n5. Review your selection and finalize the redemption as instructed.\n\nShould you experience any difficulties, we encourage you to reach out to our customer service for further support."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "redeem_points",
+    "category": "POINTS",
+    "customer_query": "I would like to use my points, where to do it?",
+    "playbook_response": "To redeem your [thông tin khách sạn], please follow the steps below:\n\n1. Log in to your account on [thông tin khách sạn].\n2. Navigate to the [thông tin khách sạn] dedicated to managing your points.\n3. Select the option to initiate the redemption of points.\n4. Choose the specific reward or service you would like to redeem your points for.\n5. Confirm your selection and follow the instructions to complete the redemption process.\n\nShould you experience any difficulties, please reach out to our customer service for assistance."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "redeem_points",
+    "category": "POINTS",
+    "customer_query": "I have to use my points, how could I do it?",
+    "playbook_response": "To utilize your [thông tin khách sạn], please adhere to the following steps:\n\n1. Access your account on [thông tin khách sạn].\n2. Go to the [thông tin khách sạn] designated for point management.\n3. Indicate your intention to redeem points.\n4. Select the particular reward or service available for point redemption.\n5. Verify your selection and follow the prompts to finalize the redemption procedure.\n\nShould you face any difficulties, do not hesitate to reach out to our customer service for further support."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "get_refund",
+    "category": "REFUND",
+    "customer_query": "my trip was delayed i need assistance receiving an refund",
+    "playbook_response": "We recognize that dealing with delays can be inconvenient, and we are committed to helping you initiate a refund for your journey.\n\n1. Access our website at [thông tin khách sạn] and sign into your account.\n2. Go to the [thông tin khách sạn].\n3. Find your recent travel details and click on the [thông tin khách sạn].\n4. Complete the necessary information and submit your refund request.\n\nShould you face any difficulties, please do not hesitate to contact our support team via the contact form available on our website."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "get_refund",
+    "category": "REFUND",
+    "customer_query": "my trip has been delayed would it be possigle to request a reimbursement",
+    "playbook_response": "We acknowledge the inconvenience that delays can bring, and we are committed to helping you secure a refund for your travel expenses.\n\n1. Please visit our website at [thông tin khách sạn] and sign into your account.\n2. Proceed to the [thông tin khách sạn].\n3. Find your recent booking and click on the [thông tin khách sạn].\n4. Complete the necessary information and submit your refund request.\n\nShould you face any difficulties, do not hesitate to contact our support team via the contact form available on our website."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "get_refund",
+    "category": "REFUND",
+    "customer_query": "I want a reimbursement, where could I get ti?",
+    "playbook_response": "We recognize that looking for a refund can be an overwhelming task, and our team is ready to support you through this process.\n\n1. Please access our website at [thông tin khách sạn] and sign into your account.\n2. Go to the [thông tin khách sạn].\n3. Find the trip in question and click on the [thông tin khách sạn].\n4. Complete the necessary information and submit your request for processing.\n\nShould you face any difficulties, do not hesitate to contact our support team via the contact form available on our site."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "get_refund",
+    "category": "REFUND",
+    "customer_query": "my trip was cancelled, I need help getting a reimbursement",
+    "playbook_response": "We recognize that a trip cancellation can be disappointing, and we are dedicated to helping you process your refund request effectively.\n\n1. Please visit our website at [thông tin khách sạn] and log in to your account.\n2. Proceed to the [thông tin khách sạn].\n3. Find your cancelled trip and click on the [thông tin khách sạn].\n4. Complete the necessary information and submit your refund request.\n\nShould you experience any difficulties, do not hesitate to contact our support team via the contact form available on our website."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "get_refund",
+    "category": "REFUND",
+    "customer_query": "my trip was delayed, can you help me receiving a refund?",
+    "playbook_response": "We recognize that delays can lead to significant inconvenience, and we are committed to helping you secure a refund for your journey.\n\n1. Go to our official website at [thông tin khách sạn] and sign into your account.\n2. Proceed to the [thông tin khách sạn].\n3. Find your latest trip and click on the [thông tin khách sạn].\n4. Provide the necessary information and submit your refund request.\n\nShould you face any difficulties, do not hesitate to contact our support team via the contact form available on our website."
+  },
+  {
+    "source": "huggingface:bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+    "intent": "get_refund",
+    "category": "REFUND",
+    "customer_query": "could ya help me to get a refund",
+    "playbook_response": "We recognize that issues with reservations can lead to dissatisfaction, and we are committed to helping you secure a refund for your experience.\n\n1. Please visit our website at [thông tin khách sạn] and sign into your account.\n2. Proceed to the [thông tin khách sạn].\n3. Find your recent reservation and choose the [thông tin khách sạn].\n4. Complete the necessary information and submit your refund request.\n\nShould you face any difficulties, do not hesitate to reach out to our customer service team through the contact form available on our website."
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "synced_at": "2026-11-21T14:00:21.676165+00:00",
+  "datasets": [
+    {
+      "id": "5CD-AI/travel-multi-turn-chat-gemini",
+      "file": "hf_vietnam_dialogues.json",
+      "records": 351,
+      "purpose": "Hội thoại du lịch & khách sạn tiếng Việt đa lượt (giúp bot nói chuyện tự nhiên, đồng cảm theo ngữ cảnh)"
+    },
+    {
+      "id": "bitext/Bitext-hospitality-llm-chatbot-training-dataset",
+      "file": "hf_hospitality_playbooks.json",
+      "records": 114,
+      "purpose": "Kịch bản nghiệp vụ chăm sóc khách hàng khách sạn (đặt/sửa/hủy phòng, check-in/out, hoàn tiền, hóa đơn, hành lý, thú cưng)"
+    },
+    {
+      "id": "hienbm/tripadvisor_vietnam",
+      "file": "hf_tripadvisor_vn.json",
+      "records": 250,
+      "purpose": "Đánh giá thực tế của du khách tại Việt Nam từ TripAdvisor"
+    }
+  ]
+}

@@ -1,0 +1,2810 @@
+[
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Gate43 Garden Villa",
+    "category": "khach-san\\Bangkok",
+    "emotion": "Lo lắng",
+    "user_question": "Tôi muốn hỏi về dịch vụ và điều kiện hủy tour của Gate43 Garden Villa.",
+    "concierge_answer": "Xin chào, cảm ơn bạn đã liên hệ với chúng tôi. Tôi sẽ cung cấp thông tin về dịch vụ và điều kiện hủy tour cho bạn."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Gate43 Garden Villa",
+    "category": "khach-san\\Bangkok",
+    "emotion": "Sợ hãi",
+    "user_question": "Vậy dịch vụ của Gate43 Garden Villa bao gồm những gì?",
+    "concierge_answer": "Dịch vụ của Gate43 Garden Villa bao gồm: đưa/đón khách sân bay, lễ tân 24h, điều hòa nhiệt độ."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Holiday Inn Bangkok",
+    "category": "khach-san\\Bangkok",
+    "emotion": "Sợ hãi",
+    "user_question": "Mình muốn đi du lịch ở Holiday Inn Bangkok, mình có cần chuẩn bị gì không?",
+    "concierge_answer": "Để có một chuyến đi du lịch tuyệt vời tại Holiday Inn Bangkok, bạn cần chuẩn bị một số giấy tờ và hồ sơ cần thiết. Bạn có thể tham khảo thông tin chi tiết sau đây."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Holiday Inn Bangkok",
+    "category": "khach-san\\Bangkok",
+    "emotion": "Vui vẻ",
+    "user_question": "Ồ, cảm ơn bạn rất nhiều! Vậy mình cần chuẩn bị những gì?",
+    "concierge_answer": "Để chuẩn bị cho chuyến đi của mình, bạn cần mang theo các giấy tờ sau đây:\\\\n- Hộ chiếu còn hiệu lực ít nhất 6 tháng\\\\n- Visa (nếu cần)\\\\n- Vé máy bay khứ hồi\\\\n- Đặt phòng khách sạn\\\\n- Bảo hiểm du lịch\\\\n- Tiền mặt hoặc thẻ tín dụng"
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Tam Coc Vu Thanh Friendly Hotel",
+    "category": "Tour_Hotel_TrongNuoc_NinhBinh",
+    "emotion": "Không chấp nhận",
+    "user_question": "Tôi muốn biết lịch khởi hành của Tam Coc Vu Thanh Friendly Hotel.",
+    "concierge_answer": "Tam Coc Vu Thanh Friendly Hotel không phải là phương tiện giao thông nên không có lịch khởi hành."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Tam Coc Vu Thanh Friendly Hotel",
+    "category": "Tour_Hotel_TrongNuoc_NinhBinh",
+    "emotion": "Không chấp nhận",
+    "user_question": "Tôi muốn biết các hoạt động giải trí và mua sắm ở Tam Coc Vu Thanh Friendly Hotel.",
+    "concierge_answer": "Tam Coc Vu Thanh Friendly Hotel không cung cấp các hoạt động giải trí và mua sắm."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Smile Hotel Nha Trang",
+    "category": "Tour_Hotel_TrongNuoc_NhaTrang",
+    "emotion": "Vui vẻ",
+    "user_question": "Tôi muốn đi du lịch Nha Trang vào tháng tới.",
+    "concierge_answer": "Xin chào, cảm ơn bạn đã quan tâm đến dịch vụ du lịch của chúng tôi. Bạn có thể vui lòng cho tôi biết cụ thể thời gian khởi hành và loại hình du lịch bạn mong muốn không?"
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Smile Hotel Nha Trang",
+    "category": "Tour_Hotel_TrongNuoc_NhaTrang",
+    "emotion": "Dũng cảm",
+    "user_question": "Tôi muốn đi vào ngày 15 tháng 3 và tôi muốn đi du lịch nghỉ dưỡng.",
+    "concierge_answer": "Cảm ơn bạn đã cung cấp thông tin. Vậy bạn có muốn tôi giới thiệu cho bạn một số tour du lịch nghỉ dưỡng tại Nha Trang khởi hành vào ngày 15 tháng 3 không?"
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Seaview Patong Hotel (SHA Plus+)",
+    "category": "khach-san\\Phuket",
+    "emotion": "Không chấp nhận",
+    "user_question": "Cái gì thế này? Tôi không hiểu loại chỗ ở của khách sạn Seaview Patong Hotel (SHA Plus+) là gì vậy?",
+    "concierge_answer": "Xin lỗi vì sự nhầm lẫn. Seaview Patong Hotel (SHA Plus+) là một khách sạn 4 sao sang trọng nằm ở trung tâm thành phố Patong, cách bãi biển Patong nổi tiếng chỉ vài bước chân. Khách sạn cung cấp nhiều loại phòng, từ phòng Superior cho đến phòng Suite, tất cả đều được trang bị đầy đủ tiện nghi hiện đại."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Seaview Patong Hotel (SHA Plus+)",
+    "category": "khach-san\\Phuket",
+    "emotion": "Ngạc nhiên",
+    "user_question": "Ồ, vậy lịch trình điểm đến của nó thế nào?",
+    "concierge_answer": "Lịch trình điểm đến của Seaview Patong Hotel (SHA Plus+) rất đa dạng, bao gồm nhiều điểm tham quan nổi tiếng của Phuket như: bãi biển Patong, phố đi bộ Bangla Road, đền Chalong, tượng Phật lớn, đảo Phi Phi, vịnh Phang Nga, và nhiều hơn nữa. Khách sạn còn cung cấp dịch vụ đưa đón sân bay và tour du lịch trọn gói để giúp du khách khám phá Phuket một cách thuận tiện nhất."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Ancient Terracotta Villa",
+    "category": "Tour_Hotel_TrongNuoc_HoiAn",
+    "emotion": "Vui vẻ",
+    "user_question": "Xin chào! Tôi đang lên kế hoạch cho một chuyến đi đến Ancient Terracotta Villa và tôi muốn biết thời gian di chuyển từ sân bay đến khu nghỉ dưỡng là bao lâu?",
+    "concierge_answer": "Chào bạn! Cảm ơn bạn đã liên hệ với chúng tôi. Thời gian di chuyển từ sân bay đến Ancient Terracotta Villa khoảng 30 phút bằng ô tô. Bạn có muốn biết thêm thông tin gì không?"
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Ancient Terracotta Villa",
+    "category": "Tour_Hotel_TrongNuoc_HoiAn",
+    "emotion": "Chán nản",
+    "user_question": "Ồ, vậy còn các hoạt động giải trí và mua sắm gần khu nghỉ dưỡng thì sao?",
+    "concierge_answer": "Ancient Terracotta Villa nằm gần nhiều điểm tham quan và mua sắm hấp dẫn. Bạn có thể ghé thăm Phố cổ Hội An, Bảo tàng Văn hóa Sa Huỳnh, Chợ đêm Hội An,... Ngoài ra, bạn cũng có thể mua sắm tại các cửa hàng lưu niệm và cửa hàng thủ công mỹ nghệ địa phương."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Liên tuyến Đông Tây Hoa Kỳ: New York - Philadelphia - Washington DC - Las Vegas - Grand Canyon - Los Angeles - San Jose - San Francisco. ( Tặng vé vọng cảnh Skywalk, khách sạn 3 sao)",
+    "category": "Tour_NuocNgoai_TourChauMy",
+    "emotion": "Dũng cảm",
+    "user_question": "Xin chào, tôi muốn biết thông tin về lịch khởi hành của tour du lịch Liên tuyến Đông Tây Hoa Kỳ: New York - Philadelphia - Washington DC - Las Vegas - Grand Canyon - Los Angeles - San Jose - San Francisco. ( Tặng vé vọng cảnh Skywalk, khách sạn 3 sao) được đăng trên trang web của công ty.",
+    "concierge_answer": "Chào bạn, cảm ơn bạn đã quan tâm đến tour du lịch Liên tuyến Đông Tây Hoa Kỳ: New York - Philadelphia - Washington DC - Las Vegas - Grand Canyon - Los Angeles - San Jose - San Francisco. ( Tặng vé vọng cảnh Skywalk, khách sạn 3 sao) của công ty chúng tôi. Vui lòng cho tôi biết bạn muốn biết thông tin về lịch khởi hành cụ thể của tour du lịch này vào thời điểm nào?"
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Liên tuyến Đông Tây Hoa Kỳ: New York - Philadelphia - Washington DC - Las Vegas - Grand Canyon - Los Angeles - San Jose - San Francisco. ( Tặng vé vọng cảnh Skywalk, khách sạn 3 sao)",
+    "category": "Tour_NuocNgoai_TourChauMy",
+    "emotion": "Hạnh phúc",
+    "user_question": "Tôi muốn biết lịch khởi hành của tour du lịch này trong tháng 10 tới.",
+    "concierge_answer": "Cảm ơn bạn đã cung cấp thông tin. Tour du lịch Liên tuyến Đông Tây Hoa Kỳ: New York - Philadelphia - Washington DC - Las Vegas - Grand Canyon - Los Angeles - San Jose - San Francisco. ( Tặng vé vọng cảnh Skywalk, khách sạn 3 sao) sẽ khởi hành vào các ngày sau trong tháng 10 tới:"
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Madelise Adora Hotel & Travel",
+    "category": "Tour_Hotel_TrongNuoc_HaNoi",
+    "emotion": "Không chấp nhận",
+    "user_question": "Tôi muốn biết có thời gian tự do tham quan không?",
+    "concierge_answer": "Rất tiếc, tôi không có thông tin về thời gian tự do tham quan của sản phẩm du lịch này."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Madelise Adora Hotel & Travel",
+    "category": "Tour_Hotel_TrongNuoc_HaNoi",
+    "emotion": "Mất kiên nhẫn",
+    "user_question": "Vậy hồ sơ và giấy tờ cần thiết để đặt tour là gì?",
+    "concierge_answer": "Tôi không có thông tin về hồ sơ và giấy tờ cần thiết để đặt tour của sản phẩm du lịch này."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Walking City Tour - Ký Ức Sài Gòn Xưa",
+    "category": "Tour_TrongNuoc_TourDongNamBo",
+    "emotion": "Vui vẻ",
+    "user_question": "Xin chào, tôi muốn tìm hiểu thêm về tour du lịch Walking City Tour - Ký Ức Sài Gòn Xưa. Thời gian di chuyển của tour này là bao lâu?",
+    "concierge_answer": "Chào bạn, cảm ơn bạn đã quan tâm đến tour du lịch Walking City Tour - Ký Ức Sài Gòn Xưa của chúng tôi. Tour này có thời gian di chuyển là 1 ngày."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Walking City Tour - Ký Ức Sài Gòn Xưa",
+    "category": "Tour_TrongNuoc_TourDongNamBo",
+    "emotion": "Vui vẻ",
+    "user_question": "Nghe cũng khá hợp lý. Vậy hướng dẫn viên của tour này nói tiếng gì?",
+    "concierge_answer": "Hướng dẫn viên của tour Walking City Tour - Ký Ức Sài Gòn Xưa nói tiếng Việt."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Kiree Thara Boutique Resort",
+    "category": "Tour_Hotel_NuocNgoai_ChiangMai",
+    "emotion": "Bình thường",
+    "user_question": "Thời gian nhận phòng của Kiree Thara Boutique Resort là khi nào?",
+    "concierge_answer": "Kiree Thara Boutique Resort có thời gian nhận phòng từ 14:00 và trả phòng trước 12:00."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Kiree Thara Boutique Resort",
+    "category": "Tour_Hotel_NuocNgoai_ChiangMai",
+    "emotion": "Chấp nhận",
+    "user_question": "Có phụ phí khi nhận phòng sớm không?",
+    "concierge_answer": "Có, Kiree Thara Boutique Resort có phụ thu 50% giá phòng nếu nhận phòng sớm trước 08:00."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Anh Quốc: Dịch vụ vé máy bay khứ hồi và phòng khách sạn 4 sao ở Anh - Đồng hành giải bóng đá Ngoại Hạng Anh",
+    "category": "Tour_NuocNgoai_TourChauAu",
+    "emotion": "Chì chiết",
+    "user_question": "Phụ phí cho tour du lịch Anh Quốc là bao nhiêu?",
+    "concierge_answer": "Tour du lịch Anh Quốc không có phụ phí."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Anh Quốc: Dịch vụ vé máy bay khứ hồi và phòng khách sạn 4 sao ở Anh - Đồng hành giải bóng đá Ngoại Hạng Anh",
+    "category": "Tour_NuocNgoai_TourChauAu",
+    "emotion": "Cam chịu",
+    "user_question": "Điện áp và ổ cắm tại Anh là bao nhiêu?",
+    "concierge_answer": "Điện áp tại Anh là 230V và tần số là 50Hz. Ổ cắm tại Anh là loại ổ cắm 3 chấu, loại G."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Dusit Thani Laguna Singapore",
+    "category": "tour-nuoc-ngoai/khach-san-singapore",
+    "emotion": "Chán nản",
+    "user_question": "Tôi muốn biết thêm về Dusit Thani Laguna Singapore, liệu khách sạn này có phù hợp cho trẻ em không?",
+    "concierge_answer": "Dusit Thani Laguna Singapore là khách sạn 4.5 sao, có nhiều tiện ích và dịch vụ phù hợp cho trẻ em, bao gồm bể bơi dành cho trẻ em, dịch vụ trông trẻ và các hoạt động vui chơi giải trí cho trẻ em."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Dusit Thani Laguna Singapore",
+    "category": "tour-nuoc-ngoai/khach-san-singapore",
+    "emotion": "Chán nản",
+    "user_question": "Hình thức thanh toán nào được chấp nhận tại khách sạn?",
+    "concierge_answer": "Dusit Thani Laguna Singapore chấp nhận thanh toán bằng tiền mặt, thẻ tín dụng và thẻ ghi nợ. Khách sạn cũng cung cấp dịch vụ thanh toán trực tuyến."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Tour 5N4Đ: THAM QUAN SINGAPORE VÀ MALAYSIA TỪ HÀ NỘI (TASM1)",
+    "category": "tour",
+    "emotion": "vui vẻ",
+    "user_question": "Tôi muốn biết thông tin về hướng dẫn viên của tour du lịch này",
+    "concierge_answer": "Chào bạn, rất vui được hỗ trợ bạn. Bạn có thể cho tôi biết bạn muốn tìm hiểu thông tin gì về hướng dẫn viên của tour du lịch này không?"
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Tour 5N4Đ: THAM QUAN SINGAPORE VÀ MALAYSIA TỪ HÀ NỘI (TASM1)",
+    "category": "tour",
+    "emotion": "vui vẻ",
+    "user_question": "Tôi muốn biết thông tin về phụ phí của tour du lịch này",
+    "concierge_answer": "Tôi hiểu rồi. Bạn có thể cho tôi biết bạn muốn tìm hiểu thông tin gì về phụ phí của tour du lịch này không?"
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Tuyến HCM - Củ Chi",
+    "category": "thue-xe-du-lich",
+    "emotion": "Mất lòng tin",
+    "user_question": "Tôi muốn biết lịch trình chi tiết của Tuyến HCM - Củ Chi.",
+    "concierge_answer": "Lịch trình chi tiết của Tuyến HCM - Củ Chi như sau:\\\\n- Ngày 1: Xuất phát từ TP.HCM đến Củ Chi.\\\\n- Tham quan địa đạo Củ Chi.\\\\n- Tham quan bảo tàng chiến tranh Củ Chi.\\\\n- Trở về TP.HCM."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Tuyến HCM - Củ Chi",
+    "category": "thue-xe-du-lich",
+    "emotion": "Cam chịu",
+    "user_question": "Tôi không thấy có thông tin về quà lưu niệm.",
+    "concierge_answer": "Tuyến HCM - Củ Chi không có thông tin về quà lưu niệm."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "",
+    "category": "khach-san\\Singapore",
+    "emotion": "Mất kiên nhẫn",
+    "user_question": "Nói cho tôi biết các thông tin về loại chỗ ở và phụ phí của Resorts World Sentosa Hotel Ora đi!",
+    "concierge_answer": "Loại chỗ ở và phụ phí của Resorts World Sentosa Hotel Ora gồm những gì?"
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "",
+    "category": "khach-san\\Singapore",
+    "emotion": "Mất kiên nhẫn",
+    "user_question": "Tôi cần biết loại chỗ ở gồm những gì và phụ phí gồm những gì nữa!",
+    "concierge_answer": "Loại chỗ ở tại Resorts World Sentosa Hotel Ora bao gồm:"
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Hotel Focus SFO",
+    "category": "tour-nuoc-ngoai/khach-san-san-francisco",
+    "emotion": "Kiên nhẫn",
+    "user_question": "Xin chào, tôi muốn biết thêm thông tin về lịch trình chi tiết của tour Hotel Focus SFO.",
+    "concierge_answer": "Chào bạn, cảm ơn bạn đã quan tâm đến tour Hotel Focus SFO. Bạn muốn biết thông tin cụ thể về ngày nào?"
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Hotel Focus SFO",
+    "category": "tour-nuoc-ngoai/khach-san-san-francisco",
+    "emotion": "Ngạc nhiên",
+    "user_question": "Ồ, tuyệt quá! Vậy thì ngày 04/10/2023, lịch trình cụ thể sẽ như thế nào?",
+    "concierge_answer": "Vâng, lịch trình cụ thể cho ngày 04/10/2023 như sau:\\\\n- 06:00 - 09:00: Ăn sáng miễn phí tại khách sạn\\\\n- 09:00 - 12:00: Tham quan Trung tâm hội nghị Nam San Francisco\\\\n- 12:00 - 14:00: Ăn trưa tại nhà hàng địa phương\\\\n- 14:00 - 17:00: Tham quan Cung điện Cow\\\\n- 17:00 - 19:00: Trở về khách sạn, nghỉ ngơi"
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Du lịch Miền Bắc - Du lịch Sapa - Fansipan 5 ngày tết nguyên đán Mậu Tuất 2018",
+    "category": "tour-trong-nuoc",
+    "emotion": "Sợ hãi",
+    "user_question": "Tôi có thể mang những gì trong chuyến đi này?",
+    "concierge_answer": "Xin chào! Rất vui khi được hỗ trợ bạn. Bạn có thể mang theo hành lý xách tay 7kg theo quy định của hãng hàng không. Ngoài ra, bạn nên mang theo quần áo ấm, kem chống nắng, thuốc men cá nhân và các vật dụng cần thiết khác."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Du lịch Miền Bắc - Du lịch Sapa - Fansipan 5 ngày tết nguyên đán Mậu Tuất 2018",
+    "category": "tour-trong-nuoc",
+    "emotion": "Sợ hãi",
+    "user_question": "Ồ không, tôi sợ rằng tôi sẽ bị lạc ở một nơi xa lạ.",
+    "concierge_answer": "Bạn không cần phải lo lắng về điều đó. Chúng tôi sẽ có hướng dẫn viên chuyên nghiệp và giàu kinh nghiệm đồng hành cùng bạn trong suốt chuyến đi. Họ sẽ giúp bạn khám phá những địa điểm tuyệt vời và đảm bảo rằng bạn có một chuyến đi an toàn và thú vị."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Hotel Olympic Malaysia Kuala Lumpur",
+    "category": "tour-nuoc-ngoai/khach-san-kuala-lumpur",
+    "emotion": "Giận dữ",
+    "user_question": "Tôi muốn biết chính sách hủy tour và hoàn tiền của Hotel Olympic Malaysia Kuala Lumpur.",
+    "concierge_answer": "Chào bạn, cảm ơn bạn đã liên hệ với dịch vụ chăm sóc khách hàng của chúng tôi. Tôi xin cung cấp thông tin về chính sách hủy tour và hoàn tiền của Hotel Olympic Malaysia Kuala Lumpur như sau:"
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Hotel Olympic Malaysia Kuala Lumpur",
+    "category": "tour-nuoc-ngoai/khach-san-kuala-lumpur",
+    "emotion": "Vui vẻ",
+    "user_question": "Tôi muốn biết thêm về thông tin ngôn ngữ chính thức và giao tiếp của Hotel Olympic Malaysia Kuala Lumpur.",
+    "concierge_answer": "Hotel Olympic Malaysia Kuala Lumpur sử dụng tiếng Anh làm ngôn ngữ chính thức. Nhân viên của khách sạn cũng có thể giao tiếp bằng tiếng Malaysia, tiếng Trung và tiếng Tamil."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Ganga Hotel & Apartment",
+    "category": "Tour_Hotel_NuocNgoai_Bali",
+    "emotion": "Lo lắng",
+    "user_question": "Ôi trời ơi, mình vừa mới đặt phòng ở Ganga Hotel & Apartment, nhưng mình quên mất là điện áp và ổ cắm ở Indonesia như thế nào rồi. Bạn có thể giúp mình tìm thông tin về vấn đề này không?",
+    "concierge_answer": "Không sao đâu bạn, mình sẽ giúp bạn tìm thông tin về điện áp và ổ cắm ở Indonesia ngay đây."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Ganga Hotel & Apartment",
+    "category": "Tour_Hotel_NuocNgoai_Bali",
+    "emotion": "Vui vẻ",
+    "user_question": "Tuyệt quá, cảm ơn bạn rất nhiều! Mình cũng muốn biết thêm về các loại phụ phí khác mà mình có thể phải trả khi lưu trú tại Ganga Hotel & Apartment nữa.",
+    "concierge_answer": "Được thôi, mình sẽ cung cấp cho bạn thông tin về các loại phụ phí có thể phát sinh khi lưu trú tại Ganga Hotel & Apartment."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "ibis Ambassador Seoul Insadong",
+    "category": "Tour_Hotel_NuocNgoai_Seoul",
+    "emotion": "Yên tâm",
+    "user_question": "Xin chào, tôi muốn biết thời tiết tại ibis Ambassador Seoul Insadong như thế nào?",
+    "concierge_answer": "Xin chào, cảm ơn bạn đã quan tâm đến ibis Ambassador Seoul Insadong. Thời tiết tại đây thường ôn hòa, với nhiệt độ trung bình dao động từ 10 đến 25 độ C. Tuy nhiên, thời tiết có thể thay đổi tùy theo mùa. Bạn có muốn biết thêm thông tin về thời tiết tại đây không?"
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "ibis Ambassador Seoul Insadong",
+    "category": "Tour_Hotel_NuocNgoai_Seoul",
+    "emotion": "Bình thường",
+    "user_question": "Vâng, tôi muốn biết thêm về thời tiết tại đây vào tháng 8.",
+    "concierge_answer": "Tháng 8 là tháng nóng nhất trong năm tại ibis Ambassador Seoul Insadong, với nhiệt độ trung bình khoảng 25 độ C. Tuy nhiên, độ ẩm có thể khá cao, vì vậy bạn nên chuẩn bị quần áo thoáng mát và thoải mái. Bạn có muốn biết thêm thông tin về thời tiết tại đây vào tháng 8 không?"
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Kisetsu no ie",
+    "category": "tour-nuoc-ngoai/khach-san-kuala-lumpur",
+    "emotion": "Yên tâm",
+    "user_question": "Chào bạn, mình muốn tìm hiểu thông tin về tour du lịch nước ngoài tại Kisetsu no ie.",
+    "concierge_answer": "Chào bạn, cảm ơn bạn đã quan tâm đến tour du lịch nước ngoài tại Kisetsu no ie. Bạn muốn tìm hiểu thông tin gì về tour này ạ?"
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Kisetsu no ie",
+    "category": "tour-nuoc-ngoai/khach-san-kuala-lumpur",
+    "emotion": "Yên tâm",
+    "user_question": "Mình muốn biết thời tiết ở Kisetsu no ie như thế nào?",
+    "concierge_answer": "Thời tiết ở Kisetsu no ie thường ấm áp quanh năm, với nhiệt độ trung bình từ 20 đến 28 độ C. Tuy nhiên, vào mùa mưa từ tháng 4 đến tháng 10, thời tiết có thể có mưa lớn và gió mạnh."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Khách sạn Diamond Sea",
+    "category": "Tour_Hotel_TrongNuoc_DaNang",
+    "emotion": "Bình thường",
+    "user_question": "Xin chào, tôi muốn biết lịch trình chi tiết của tour Khách sạn Diamond Sea.",
+    "concierge_answer": "Lịch trình chi tiết của tour Khách sạn Diamond Sea như sau:\\\\n- Ngày 1: Đến Đà Nẵng, nhận phòng khách sạn, tham quan thành phố.\\\\n- Ngày 2: Tham quan Bà Nà Hills, cầu Vàng, làng Pháp.\\\\n- Ngày 3: Tham quan bán đảo Sơn Trà, chùa Linh Ứng, bãi biển Mỹ Khê.\\\\n- Ngày 4: Trả phòng khách sạn, khởi hành về."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Khách sạn Diamond Sea",
+    "category": "Tour_Hotel_TrongNuoc_DaNang",
+    "emotion": "Bình thường",
+    "user_question": "Tôi có thể mang theo bao nhiêu hành lý trong chuyến đi này?",
+    "concierge_answer": "Bạn được phép mang theo 20kg hành lý ký gửi và 7kg hành lý xách tay."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "",
+    "category": "khach-san\\Kuala Lumpur",
+    "emotion": "thất vọng",
+    "user_question": "Glorious Service Suite at Times Square có những quà lưu niệm nào?",
+    "concierge_answer": "Xin lỗi, thông tin về quà lưu niệm của Glorious Service Suite at Times Square hiện tại chưa có trên hệ thống của chúng tôi. Bạn có muốn tìm hiểu về thông tin khác của sản phẩm du lịch này không?"
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "",
+    "category": "khach-san\\Kuala Lumpur",
+    "emotion": "hài lòng",
+    "user_question": "Được, vậy hãy cho tôi biết loại hình du lịch của Glorious Service Suite at Times Square là gì?",
+    "concierge_answer": "Glorious Service Suite at Times Square là khách sạn."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Somerset Pattaya (SHA Certified)",
+    "category": "khach-san\\Pattaya",
+    "emotion": "Lo lắng",
+    "user_question": "Tôi có phải trả thêm phụ phí nếu mang theo vật nuôi khi lưu trú tại Somerset Pattaya (SHA Certified)?",
+    "concierge_answer": "Somerset Pattaya (SHA Certified) cho phép mang vật nuôi, nhưng bạn sẽ phải trả thêm một khoản phụ phí. Bạn có muốn biết thêm thông tin về chính sách mang vật nuôi tại đây không?"
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Somerset Pattaya (SHA Certified)",
+    "category": "khach-san\\Pattaya",
+    "emotion": "Lo lắng",
+    "user_question": "Tôi muốn biết thêm thông tin về thời gian nhận và trả phòng tại Somerset Pattaya (SHA Certified).",
+    "concierge_answer": "Somerset Pattaya (SHA Certified) có thời gian nhận phòng từ 14:00 và thời gian trả phòng trước 12:00. Bạn có muốn biết thêm thông tin về chính sách nhận và trả phòng tại đây không?"
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Sóc Nhím Homestay",
+    "category": "tour-trong-nuoc/khach-san-phu-quoc",
+    "emotion": "Mất kiên nhẫn",
+    "user_question": "Có bao nhiêu hướng dẫn viên trong tour Sóc Nhím Homestay?",
+    "concierge_answer": "Rất tiếc, thông tin về hướng dẫn viên không được cung cấp trong mô tả sản phẩm. Bạn có muốn biết thông tin nào khác về Sóc Nhím Homestay không?"
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Sóc Nhím Homestay",
+    "category": "tour-trong-nuoc/khach-san-phu-quoc",
+    "emotion": "Hạnh phúc",
+    "user_question": "Vậy số lượng người tham gia tối đa trong tour này là bao nhiêu?",
+    "concierge_answer": "Sóc Nhím Homestay không giới hạn số lượng người tham gia. Tuy nhiên, bạn nên liên hệ trực tiếp với khách sạn để biết thêm thông tin chi tiết."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Miền Trung: Ninh Thuận - An Yên Giữa Chốn Thiên Đường Hạ Giới (Trải Nghiệm Hạng Thương Gia, Amanoi Resort - Đẳng Cấp Thượng Lưu)",
+    "category": "Tour_TrongNuoc_TourMienTrung",
+    "emotion": "Sợ hãi",
+    "user_question": "Tôi đang có ý định đặt tour du lịch Miền Trung: Ninh Thuận - An Yên Giữa Chốn Thiên Đường Hạ Giới (Trải Nghiệm Hạng Thương Gia, Amanoi Resort - Đẳng Cấp Thượng Lưu), nhưng tôi muốn biết chính sách hủy tour và hoàn tiền của bên bạn như thế nào?",
+    "concierge_answer": "Cảm ơn bạn đã quan tâm đến tour du lịch Miền Trung: Ninh Thuận - An Yên Giữa Chốn Thiên Đường Hạ Giới (Trải Nghiệm Hạng Thương Gia, Amanoi Resort - Đẳng Cấp Thượng Lưu) của chúng tôi! Về chính sách hủy tour và hoàn tiền, chúng tôi có những quy định cụ thể như sau:"
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Miền Trung: Ninh Thuận - An Yên Giữa Chốn Thiên Đường Hạ Giới (Trải Nghiệm Hạng Thương Gia, Amanoi Resort - Đẳng Cấp Thượng Lưu)",
+    "category": "Tour_TrongNuoc_TourMienTrung",
+    "emotion": "Chì chiết",
+    "user_question": "Tôi muốn biết chi tiết hơn về mức độ phù hợp của tour này với trẻ em. Con tôi năm nay 10 tuổi, không biết cháu có thể tham gia được không?",
+    "concierge_answer": "Cảm ơn câu hỏi của bạn! Tour Miền Trung: Ninh Thuận - An Yên Giữa Chốn Thiên Đường Hạ Giới (Trải Nghiệm Hạng Thương Gia, Amanoi Resort - Đẳng Cấp Thượng Lưu) phù hợp với mọi lứa tuổi, kể cả trẻ em. Tuy nhiên, một số hoạt động trong tour có thể không phù hợp với trẻ em dưới 12 tuổi, chẳng hạn như đi bộ đường dài hoặc lặn biển. Nếu bạn có bất kỳ lo lắng nào về sự phù hợp của tour đối với con bạn, vui lòng liên hệ với chúng tôi để được tư vấn thêm."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Vũng Tàu - Sắc Màu Biển Xanh - Mùng 5 Tết",
+    "category": "Tour_TrongNuoc_TourDongNamBo",
+    "emotion": "Không chấp nhận",
+    "user_question": "Tôi muốn biết thông tin về điện áp và ổ cắm của sản phẩm du lịch Vũng Tàu - Sắc Màu Biển Xanh - Mùng 5 Tết.",
+    "concierge_answer": "Tôi xin lỗi, thông tin về điện áp và ổ cắm không được cung cấp trong sản phẩm du lịch này."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Vũng Tàu - Sắc Màu Biển Xanh - Mùng 5 Tết",
+    "category": "Tour_TrongNuoc_TourDongNamBo",
+    "emotion": "Chấp nhận",
+    "user_question": "Lịch trình này có vẻ thú vị. Tôi muốn biết thêm thông tin về thời gian lý tưởng để đi du lịch Vũng Tàu.",
+    "concierge_answer": "Thời gian lý tưởng để đi du lịch Vũng Tàu là quanh năm."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Backpackers' Inn Chinatown",
+    "category": "tour-nuoc-ngoai/khach-san-singapore",
+    "emotion": "Kiên nhẫn",
+    "user_question": "Tôi muốn khởi hành vào ngày 04 tháng 10 năm 2023.",
+    "concierge_answer": "Cảm ơn bạn đã cung cấp thông tin. Vui lòng cho tôi biết thêm về thông tin về sức khỏe và y tế cần thiết cho chuyến đi này."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Sillim Bom Branch no1",
+    "category": "Tour_Hotel_NuocNgoai_Seoul",
+    "emotion": "Dũng cảm",
+    "user_question": "Tôi muốn biết mức độ an toàn của Sillim Bom Branch no1 như thế nào?",
+    "concierge_answer": "Sillim Bom Branch no1 nằm trong khu vực an ninh tại Gwanak."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Sillim Bom Branch no1",
+    "category": "Tour_Hotel_NuocNgoai_Seoul",
+    "emotion": "Mất lòng tin",
+    "user_question": "Tôi không tin tưởng vào thông tin này.",
+    "concierge_answer": "Tôi hiểu sự lo lắng của bạn. Tuy nhiên, thông tin về mức độ an toàn của Sillim Bom Branch no1 là chính xác."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Hotel Route-Inn Grand Tokyo Asakusabashi",
+    "category": "khach-san\\Tokyo",
+    "emotion": "Chì chiết",
+    "user_question": "Có những hoạt động giải trí nào phù hợp cho trẻ em ở gần Hotel Route-Inn Grand Tokyo Asakusabashi?",
+    "concierge_answer": "Hotel Route-Inn Grand Tokyo Asakusabashi tọa lạc tại Taito, Tokyo. Gần khách sạn có các hoạt động giải trí phù hợp cho trẻ em như Công viên Giải trí Hanayashiki, Đền Asakusa, Đền Senso-ji, Công viên Ueno và Sở thú Ueno."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Hotel Route-Inn Grand Tokyo Asakusabashi",
+    "category": "khach-san\\Tokyo",
+    "emotion": "Chì chiết",
+    "user_question": "Có những hoạt động mua sắm nào gần Hotel Route-Inn Grand Tokyo Asakusabashi?",
+    "concierge_answer": "Gần Hotel Route-Inn Grand Tokyo Asakusabashi có các địa điểm mua sắm như Phố Điện tử Akihabara, Chợ Ameya-Yokocho, Khu mua sắm Phố Hoppy, Trung tâm Thương mại và Giải trí Solamachi Tokyo và Cổng Kaminarimon."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Những điều nên làm và không nên làm khi đi du lịch Thái Lan",
+    "category": "CamNangDuLich",
+    "emotion": "Mất lòng tin",
+    "user_question": "Tôi không biết gì về đất nước Thái Lan cả.",
+    "concierge_answer": "Bạn có thể cho tôi biết bạn muốn tìm hiểu về điều gì không?"
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Những điều nên làm và không nên làm khi đi du lịch Thái Lan",
+    "category": "CamNangDuLich",
+    "emotion": "Chấp nhận",
+    "user_question": "Tôi muốn biết về phong tục tập quán của người dân Thái Lan.",
+    "concierge_answer": "Phong tục tập quán của người dân Thái Lan rất đa dạng và phong phú. Một số phong tục tập quán tiêu biểu của người dân Thái Lan bao gồm: chào hỏi bằng cách chắp tay, không chạm vào đầu người khác, không đi giày dép vào nhà, không nói lớn tiếng ở nơi công cộng, không chỉ trỏ vào người khác, không cười to ở nơi công cộng, không mặc quần áo quá hở hang ở nơi công cộng."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Du Lịch Trung Quốc [THƯỢNG HẢI - HÀNG CHÂU - Ô TRẤN - TÔ CHÂU]",
+    "category": "tour-nuoc-ngoai",
+    "emotion": "Yên tâm",
+    "user_question": "Chào bạn, mình muốn biết thêm thông tin về Phụ phí và Quà lưu niệm của tour du lịch Trung Quốc [THƯỢNG HẢI - HÀNG CHÂU - Ô TRẤN - TÔ CHÂU].",
+    "concierge_answer": "Rất vui được hỗ trợ bạn. Cho mình xin xác nhận lại là bạn muốn biết thông tin về Phụ phí và Quà lưu niệm của tour du lịch Trung Quốc [THƯỢNG HẢI - HÀNG CHÂU - Ô TRẤN - TÔ CHÂU], đúng không?"
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Du Lịch Trung Quốc [THƯỢNG HẢI - HÀNG CHÂU - Ô TRẤN - TÔ CHÂU]",
+    "category": "tour-nuoc-ngoai",
+    "emotion": "Hạnh phúc",
+    "user_question": "Đúng rồi bạn, mình muốn biết chi tiết hơn về các loại Phụ phí và Quà lưu niệm của tour này.",
+    "concierge_answer": "Cảm ơn bạn đã xác nhận. Về Phụ phí, tour không bao gồm các chi phí như Lệ phí làm hộ chiếu, Chi phí chênh lệch phòng đơn, Visa nhập lại Việt Nam cho khách mang quốc tịch nước ngoài, Nước uống (Bia, nước ngọt…trong bữa ăn), điện thoại, giặt ủi, hành lý quá cước theo quy định của hàng không. Về Quà lưu niệm, tour có tặng Quà tặng của Lữ hành Saigontourist: túi du lịch, nón."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Singapore - Indonesia - Malaysia",
+    "category": "Tour_NuocNgoai_TourChauA",
+    "emotion": "Chấp nhận",
+    "user_question": "Mình muốn biết thêm về tour du lịch Singapore - Indonesia - Malaysia, bạn có thể cho mình biết thêm thông tin không?",
+    "concierge_answer": "Vâng, rất vui được cung cấp thông tin cho bạn. Tour du lịch Singapore - Indonesia - Malaysia là một hành trình 6 ngày 5 đêm với giá 12.990.000 đồng/ khách. Chuyến đi bao gồm tham quan các địa điểm nổi tiếng như Singapore, Malaysia, Indonesia, Johor Bahru, Kuala Lumpur, Malacca và Batam."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Singapore - Indonesia - Malaysia",
+    "category": "Tour_NuocNgoai_TourChauA",
+    "emotion": "Vui vẻ",
+    "user_question": "Wow, nghe hấp dẫn quá! Mình muốn biết thêm về những địa điểm tham quan trong tour này.",
+    "concierge_answer": "Rất vui vì bạn thấy hứng thú với tour du lịch này. Trong hành trình, bạn sẽ được tham quan nhiều địa điểm nổi tiếng như Tòa nhà quốc hội, Công viên Sư Tử Biển, Nhà hát Victoria, Nhà hát Esplanade, khu vườn sinh thái đặc biệt mang tên Bay South Garden, Đền Cheng Hood, Con đường cổ Antique Street, Bukit China, Quảng trường nhà đỏ - Red House Square, Nhà thờ Thánh Saint Paul, Cung điện Hoàng Gia Malaysia (King Palace), Quảng trường Độc lập Merdeka (Independence Square), Chùa Thiên Hậu, Động Batu, Cao nguyên Genting, đền thờ hồi giáo màu hồng, cầu Putrajaya, Toà Nhà Chính Phủ."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Ari Heaven",
+    "category": "tour-nuoc-ngoai/khach-san-maldives-maldives",
+    "emotion": "Chán nản",
+    "user_question": "Tôi muốn đặt phòng nghỉ ở Ari Heaven.",
+    "concierge_answer": "Vâng, tôi có thể giúp bạn đặt phòng tại Ari Heaven. Bạn muốn đặt phòng cho ngày nào?"
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Ari Heaven",
+    "category": "tour-nuoc-ngoai/khach-san-maldives-maldives",
+    "emotion": "Ngạc nhiên",
+    "user_question": "Tôi muốn đặt phòng cho ngày 4 tháng 10 đến ngày 5 tháng 10.",
+    "concierge_answer": "Vâng, tôi đã kiểm tra và thấy rằng còn phòng trống vào những ngày đó. Bạn muốn đặt loại phòng nào?"
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "LYURO Tokyo Kiyosumi by THE SHARE HOTELS - Hostel",
+    "category": "khach-san\\Tokyo",
+    "emotion": "vui vẻ",
+    "user_question": "Xin chào, mình muốn tìm hiểu về ngôn ngữ giao tiếp và loại hình du lịch của sản phẩm LYURO Tokyo Kiyosumi by THE SHARE HOTELS - Hostel.",
+    "concierge_answer": "Chào bạn, mình rất vui được hỗ trợ bạn! LYURO Tokyo Kiyosumi by THE SHARE HOTELS - Hostel có ngôn ngữ giao tiếp chính là tiếng Nhật. Loại hình du lịch của sản phẩm này là du lịch nghỉ dưỡng."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "LYURO Tokyo Kiyosumi by THE SHARE HOTELS - Hostel",
+    "category": "khach-san\\Tokyo",
+    "emotion": "hào hứng",
+    "user_question": "Nghe có vẻ tuyệt vời! Mình có thể biết thêm thông tin về các tiện nghi và dịch vụ tại LYURO Tokyo Kiyosumi by THE SHARE HOTELS - Hostel không?",
+    "concierge_answer": "Tất nhiên rồi! LYURO Tokyo Kiyosumi by THE SHARE HOTELS - Hostel cung cấp nhiều tiện nghi và dịch vụ tuyệt vời cho du khách, bao gồm: truy cập Internet không dây miễn phí, máy bán hàng tự động, dịch vụ giặt là, dịch vụ trông giữ/bảo quản hành lý và trả phòng nhanh."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Cho thuê xe Volkswagen 4 chỗ đi Biên Hòa",
+    "category": "xe-du-lich",
+    "emotion": "Dũng cảm",
+    "user_question": "Cho tôi biết lịch trình chi tiết của xe Volkswagen 4 chỗ đi Biên Hòa?",
+    "concierge_answer": "Lịch trình chi tiết sẽ được cung cấp cho bạn khi bạn đặt xe. Tuy nhiên, thông thường lịch trình sẽ bắt đầu từ điểm đón của bạn ở TP. Hồ Chí Minh và kết thúc tại Biên Hòa. Trên đường đi, bạn có thể yêu cầu tài xế dừng lại ở các điểm tham quan hoặc nhà hàng mà bạn muốn."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Cho thuê xe Volkswagen 4 chỗ đi Biên Hòa",
+    "category": "xe-du-lich",
+    "emotion": "Sợ hãi",
+    "user_question": "Tôi muốn biết thêm thông tin về quà lưu niệm của xe Volkswagen 4 chỗ đi Biên Hòa?",
+    "concierge_answer": "Rất tiếc, chúng tôi không cung cấp quà lưu niệm cho dịch vụ cho thuê xe Volkswagen 4 chỗ đi Biên Hòa. Tuy nhiên, bạn có thể tìm mua quà lưu niệm tại các điểm tham quan hoặc cửa hàng lưu niệm ở Biên Hòa."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Melina Turtle Lake Saigon Center",
+    "category": "Tour_Hotel_TrongNuoc_TPHCM",
+    "emotion": "Chấp nhận",
+    "user_question": "Tôi muốn tìm hiểu về tour du lịch Melina Turtle Lake Saigon Center.",
+    "concierge_answer": "Vâng, tôi sẽ cung cấp cho bạn thông tin về tour du lịch Melina Turtle Lake Saigon Center."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Melina Turtle Lake Saigon Center",
+    "category": "Tour_Hotel_TrongNuoc_TPHCM",
+    "emotion": "Sợ hãi",
+    "user_question": "Tôi muốn biết các thông tin về sức khỏe và y tế khi tham gia tour du lịch này.",
+    "concierge_answer": "Tôi hiểu lo lắng của bạn. Về thông tin sức khỏe và y tế khi tham gia tour du lịch Melina Turtle Lake Saigon Center, bạn có thể yên tâm vì chúng tôi có đội ngũ y tế túc trực 24/7 để hỗ trợ bạn trong suốt chuyến đi."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Marriott's Mai Khao Beach - Phuket",
+    "category": "Tour_Hotel_NuocNgoai_Phuket",
+    "emotion": "chấp nhận",
+    "user_question": "Cho tôi biết lịch trình điểm đến của Marriott's Mai Khao Beach - Phuket",
+    "concierge_answer": "Marriott's Mai Khao Beach - Phuket tọa lạc tại 234 Thepsasatri Road, Talang, Mai Khao, Thalang District, Phuket, Thailand, 83110"
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Marriott's Mai Khao Beach - Phuket",
+    "category": "Tour_Hotel_NuocNgoai_Phuket",
+    "emotion": "chấp nhận",
+    "user_question": "Tôi muốn biết thêm về thông tin sức khỏe và y tế của sản phẩm này",
+    "concierge_answer": "Marriott's Mai Khao Beach - Phuket có các tiện nghi liên quan đến sức khỏe và y tế như: Khử trùng thường xuyên, Nhân viên được đào tạo về Quy trình Y tế, Có kiểm tra nhiệt độ"
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Beary Best! Chinatown",
+    "category": "Tour_Hotel_NuocNgoai_Singapore",
+    "emotion": "Bực bội",
+    "user_question": "Tôi muốn biết lịch khởi hành của Beary Best! Chinatown",
+    "concierge_answer": "Lịch khởi hành của Beary Best! Chinatown không được cung cấp trong thông tin sản phẩm."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Beary Best! Chinatown",
+    "category": "Tour_Hotel_NuocNgoai_Singapore",
+    "emotion": "Bực bội",
+    "user_question": "Được rồi, vậy lịch trình chi tiết của Beary Best! Chinatown như thế nào?",
+    "concierge_answer": "Lịch trình chi tiết của Beary Best! Chinatown không được cung cấp trong thông tin sản phẩm."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Gold Coast Resort Phú Quốc",
+    "category": "Tour_Hotel_TrongNuoc_PhuQuoc",
+    "emotion": "Giận dữ",
+    "user_question": "Tôi thực sự muốn đi du lịch nhưng tôi không thể tìm thấy thông tin về những đồ bị cấm mang theo trong chuyến đi của tôi. Sao lại như vậy?",
+    "concierge_answer": "Tôi xin lỗi vì sự bất tiện này. Bạn vui lòng cung cấp cho tôi tên của gói du lịch mà bạn đã đặt để tôi có thể kiểm tra thông tin về đồ bị cấm mang theo trong chuyến đi của bạn."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Gold Coast Resort Phú Quốc",
+    "category": "Tour_Hotel_TrongNuoc_PhuQuoc",
+    "emotion": "Chán nản",
+    "user_question": "Tôi đã đặt gói du lịch Gold Coast Resort Phú Quốc. Tôi muốn biết tôi không được phép mang theo những gì trong chuyến đi này.",
+    "concierge_answer": "Cảm ơn bạn đã cung cấp thông tin. Theo thông tin tôi có được, những đồ bị cấm mang theo trong chuyến đi của bạn bao gồm: vũ khí, chất nổ, chất gây cháy, chất độc hại, vật liệu dễ cháy nổ, động vật sống, thực phẩm tươi sống, đồ uống có cồn, thuốc lá, thuốc phiện và các chất gây nghiện khác."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Ngoc Huyen 2 Hotel Tuy Hoa",
+    "category": "Tour_Hotel_TrongNuoc_PhuYen",
+    "emotion": "Vui vẻ",
+    "user_question": "Chào bạn, cho mình hỏi Ngoc Huyen 2 Hotel Tuy Hoa có loại chỗ ở nào vậy?",
+    "concierge_answer": "Chào bạn, Ngoc Huyen 2 Hotel Tuy Hoa có các loại chỗ ở sau:\\\\n- Phòng 2 giường đơn\\\\n- Phòng giường đôi\\\\n- Phòng gia đình"
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Ngoc Huyen 2 Hotel Tuy Hoa",
+    "category": "Tour_Hotel_TrongNuoc_PhuYen",
+    "emotion": "Vui vẻ",
+    "user_question": "Mình muốn đặt phòng cho 2 người lớn và 1 trẻ em, bạn vui lòng tư vấn giúp mình loại phòng phù hợp nhé?",
+    "concierge_answer": "Vâng, phòng gia đình sẽ phù hợp với nhu cầu của bạn. Phòng này có diện tích rộng rãi, đầy đủ tiện nghi và có thể chứa tối đa 4 người."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "",
+    "category": "khach-san\\Pattaya",
+    "emotion": "Buồn",
+    "user_question": "Tôi rất buồn khi không biết thông tin về thời tiết ở nơi tôi sắp đến du lịch.",
+    "concierge_answer": "Tôi rất tiếc vì điều đó. Bạn có thể cho tôi biết bạn sẽ đến đâu không? Tôi sẽ kiểm tra thông tin thời tiết cho bạn."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "",
+    "category": "khach-san\\Pattaya",
+    "emotion": "Buồn",
+    "user_question": "Tôi sắp đến Pattaya, Thái Lan.",
+    "concierge_answer": "Cảm ơn bạn đã cung cấp thông tin. Dự báo thời tiết ở Pattaya trong những ngày tới là nắng, với nhiệt độ trung bình từ 25 đến 30 độ C. Tuy nhiên, bạn nên chuẩn bị thêm áo mưa hoặc ô vì có khả năng có mưa rào vào buổi chiều."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Ubud Batik Villa",
+    "category": "Tour_Hotel_NuocNgoai_Bali",
+    "emotion": "Hạnh phúc",
+    "user_question": "Chào bạn, tôi muốn tìm hiểu thông tin về Ubud Batik Villa, bạn có thể cung cấp cho tôi thông tin về lịch trình điểm đến và thông tin về sức khỏe và y tế tại đó không?",
+    "concierge_answer": "Chào bạn, rất vui được hỗ trợ bạn. Ubud Batik Villa là một nơi nghỉ dưỡng tuyệt vời tại Bali, Indonesia. Về lịch trình điểm đến, bạn có thể tham quan nhiều địa điểm nổi tiếng như Rừng Khỉ Ubud, Cung điện Ubud, Chợ Ubud, Đền Tirta Empul, Ruộng bậc thang Tegalalang, v.v. Về thông tin sức khỏe và y tế, Bali nói chung và Ubud Batik Villa nói riêng đều có hệ thống y tế hiện đại và chất lượng. Bạn có thể yên tâm về vấn đề này."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Ubud Batik Villa",
+    "category": "Tour_Hotel_NuocNgoai_Bali",
+    "emotion": "Chấp nhận",
+    "user_question": "Tuyệt vời! Vậy tôi có cần phải tiêm phòng gì trước khi đến Bali không?",
+    "concierge_answer": "Bạn không cần phải tiêm phòng bắt buộc nào trước khi đến Bali. Tuy nhiên, để đảm bảo sức khỏe, bạn nên tiêm phòng các loại vắc-xin sau: viêm gan A, viêm gan B, thương hàn, sốt rét, uốn ván, bạch hầu và ho gà."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "APA Hotel TKP Tokyo Nishikasai",
+    "category": "Tour_Hotel_NuocNgoai_Tokyo",
+    "emotion": "Kiên nhẫn",
+    "user_question": "Tôi muốn tìm hiểu thêm về phương tiện di chuyển khi đặt phòng tại APA Hotel TKP Tokyo Nishikasai.",
+    "concierge_answer": "Cảm ơn bạn đã quan tâm đến APA Hotel TKP Tokyo Nishikasai. Về phương tiện di chuyển, khách sạn này nằm gần ga Nishi-Kasai, thuận tiện cho việc đi lại bằng tàu điện ngầm. Ngoài ra, khách sạn còn cung cấp dịch vụ đưa đón sân bay với một khoản phụ phí."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "APA Hotel TKP Tokyo Nishikasai",
+    "category": "Tour_Hotel_NuocNgoai_Tokyo",
+    "emotion": "Kiên nhẫn",
+    "user_question": "Tôi muốn biết thêm thông tin về phụ phí dịch vụ đưa đón sân bay của khách sạn.",
+    "concierge_answer": "Dịch vụ đưa đón sân bay của APA Hotel TKP Tokyo Nishikasai có mức giá là 1.000 yên cho một chiều và 2.000 yên cho khứ hồi. Dịch vụ này hoạt động 24/24 và có thể được đặt trước tại quầy lễ tân của khách sạn."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Nhật Bản: Tokyo - Núi Phú Sĩ - Disneyland - Vịnh Odaiba - Kyoto - Kobe - Osaka | Thưởng thức trái cây",
+    "category": "Tour_NuocNgoai_TourChauA",
+    "emotion": "Bình thường",
+    "user_question": "Tôi có thể biết thời gian được tự do tham quan tại Nhật Bản: Tokyo - Núi Phú Sĩ - Disneyland - Vịnh Odaiba - Kyoto - Kobe - Osaka | Thưởng thức trái cây không?",
+    "concierge_answer": "Thời gian tự do tham quan tại Nhật Bản: Tokyo - Núi Phú Sĩ - Disneyland - Vịnh Odaiba - Kyoto - Kobe - Osaka | Thưởng thức trái cây là bao nhiêu?"
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Nhật Bản: Tokyo - Núi Phú Sĩ - Disneyland - Vịnh Odaiba - Kyoto - Kobe - Osaka | Thưởng thức trái cây",
+    "category": "Tour_NuocNgoai_TourChauA",
+    "emotion": "Xúc động",
+    "user_question": "Tôi thật sự không biết, tôi mới chỉ tìm hiểu về tour này thôi. Bạn có thể cho tôi biết không?",
+    "concierge_answer": "Thông tin về thời gian tự do tham quan tại Nhật Bản: Tokyo - Núi Phú Sĩ - Disneyland - Vịnh Odaiba - Kyoto - Kobe - Osaka | Thưởng thức trái cây không được cung cấp trong mô tả sản phẩm du lịch."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Vé máy bay đi TOKYO Siêu KM từ TP HCM (All Nippon Airways)",
+    "category": "ve-may-bay",
+    "emotion": "Từ chối",
+    "user_question": "Tôi muốn hủy chuyến đi Tokyo của mình, tôi có được hoàn lại tiền không?",
+    "concierge_answer": "Rất tiếc, chính sách hủy tour và hoàn tiền của chúng tôi không cho phép hoàn lại tiền cho các chuyến bay đã đặt."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Vé máy bay đi TOKYO Siêu KM từ TP HCM (All Nippon Airways)",
+    "category": "ve-may-bay",
+    "emotion": "Cảm thấy may mắn",
+    "user_question": "Tôi muốn biết những đồ vật bị cấm khi mang lên máy bay.",
+    "concierge_answer": "Theo quy định của hãng hàng không All Nippon Airways, các đồ vật bị cấm khi mang lên máy bay bao gồm: chất nổ, chất dễ cháy, chất độc hại, vũ khí, vật sắc nhọn, động vật sống và các loại hàng hóa khác theo quy định của pháp luật Việt Nam và Nhật Bản."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "THE GANTARI UBUD HOTEL & VILLA",
+    "category": "Tour_Hotel_NuocNgoai_Bali",
+    "emotion": "Ngạc nhiên",
+    "user_question": "Ồ! Tôi ngạc nhiên khi thấy THE GANTARI UBUD HOTEL & VILLA có giá phòng đắt quá!",
+    "concierge_answer": "Cảm ơn bạn đã quan tâm đến THE GANTARI UBUD HOTEL & VILLA. Đúng là giá phòng của khách sạn này khá cao, nhưng bạn có thể yên tâm rằng bạn sẽ nhận được những dịch vụ và tiện nghi tương xứng với số tiền bạn bỏ ra."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "THE GANTARI UBUD HOTEL & VILLA",
+    "category": "Tour_Hotel_NuocNgoai_Bali",
+    "emotion": "Buồn",
+    "user_question": "Tôi buồn vì THE GANTARI UBUD HOTEL & VILLA không phù hợp với mọi lứa tuổi. Tôi muốn tìm một khách sạn phù hợp với cả gia đình tôi, bao gồm cả trẻ em và người lớn tuổi.",
+    "concierge_answer": "Tôi hiểu nỗi buồn của bạn. THE GANTARI UBUD HOTEL & VILLA có thể không phù hợp với trẻ em và người lớn tuổi vì một số lý do, chẳng hạn như hồ bơi không có khu vực dành cho trẻ em và phòng tắm không có bồn tắm. Tuy nhiên, bạn có thể cân nhắc một số khách sạn khác phù hợp với mọi lứa tuổi."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Suka Sari Cottages",
+    "category": "Tour_Hotel_NuocNgoai_Bali",
+    "emotion": "Cảm thấy may mắn",
+    "user_question": "Tôi muốn biết thêm về các loại đồ bị cấm và loại chỗ ở của Suka Sari Cottages",
+    "concierge_answer": "Tôi rất vui khi được giải đáp thắc mắc của bạn về các loại đồ bị cấm và loại chỗ ở của Suka Sari Cottages."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Suka Sari Cottages",
+    "category": "Tour_Hotel_NuocNgoai_Bali",
+    "emotion": "Xúc động",
+    "user_question": "Ồ, tôi rất vui khi biết rằng Suka Sari Cottages không cấm mang theo đồ ăn và đồ uống bên ngoài vào.",
+    "concierge_answer": "Tôi cũng vậy. Suka Sari Cottages rất thân thiện và chào đón khách hàng. Họ muốn bạn có một kỳ nghỉ thoải mái và dễ chịu nhất có thể."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Việt An Hotel",
+    "category": "Tour_Hotel_TrongNuoc_HaLong",
+    "emotion": "Bình thường",
+    "user_question": "Tôi muốn tìm hiểu thêm về thời gian di chuyển của Việt An Hotel, bạn có thể cho tôi biết không?",
+    "concierge_answer": "Xin chào, cảm ơn bạn đã quan tâm đến Việt An Hotel. Về thời gian di chuyển, khách sạn này cách Bến du thuyền Vịnh Hạ Long khoảng 6,26 km."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Việt An Hotel",
+    "category": "Tour_Hotel_TrongNuoc_HaLong",
+    "emotion": "Bình thường",
+    "user_question": "Tôi thắc mắc về chính sách hành lý của Việt An Hotel, bạn có thể giải đáp giúp tôi không?",
+    "concierge_answer": "Chắc chắn rồi. Chính sách hành lý của Việt An Hotel như sau: Mỗi khách được phép mang tối đa 20kg hành lý ký gửi và 7kg hành lý xách tay."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Diamond Hotel Ninh Binh",
+    "category": "Tour_Hotel_TrongNuoc_NinhBinh",
+    "emotion": "May mắn",
+    "user_question": "Mình thấy giá phòng ở Diamond Hotel Ninh Bình khá ổn, bạn nghĩ sao?",
+    "concierge_answer": "Tôi rất vui khi bạn cảm thấy giá phòng tại Diamond Hotel Ninh Bình phù hợp. Khách sạn này được đánh giá cao về mức giá phải chăng và hợp lý so với các tiện nghi và dịch vụ mà họ cung cấp."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Diamond Hotel Ninh Binh",
+    "category": "Tour_Hotel_TrongNuoc_NinhBinh",
+    "emotion": "Bực bội",
+    "user_question": "Mình đang băn khoăn không biết nên chọn loại phòng nào. Bạn có thể tư vấn giúp mình không?",
+    "concierge_answer": "Tôi rất tiếc vì không thể cung cấp thông tin chi tiết về các loại phòng tại Diamond Hotel Ninh Bình. Tuy nhiên, tôi có thể gợi ý bạn liên hệ trực tiếp với khách sạn để được tư vấn và đặt phòng phù hợp với nhu cầu của bạn."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Du lịch Tết Dương lịch Hà Nội - Sapa - Chinh Phục Fansipan 4N3Đ từ Sài Gòn 2021",
+    "category": "tour-trong-nuoc",
+    "emotion": "Vui vẻ",
+    "user_question": "Cho mình hỏi tour này có bao gồm ăn uống không?",
+    "concierge_answer": "Vâng, tour có bao gồm ăn uống. Trong đó có 3 bữa sáng tại khách sạn và 7 bữa chính tiêu chuẩn 120.000 đồng/bữa."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Du lịch Tết Dương lịch Hà Nội - Sapa - Chinh Phục Fansipan 4N3Đ từ Sài Gòn 2021",
+    "category": "tour-trong-nuoc",
+    "emotion": "Vui vẻ",
+    "user_question": "Hướng dẫn viên trong tour này như thế nào?",
+    "concierge_answer": "Hướng dẫn viên trong tour là người Việt Nam, vui vẻ, nhiệt tình và có kinh nghiệm."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Kim Hoa Resort",
+    "category": "Tour_Hotel_TrongNuoc_PhuQuoc",
+    "emotion": "Dũng cảm",
+    "user_question": "Giá tour Kim Hoa Resort bao nhiêu thế?",
+    "concierge_answer": "Giá tour Kim Hoa Resort dao động từ 1.000.000đ đến 2.000.000đ tùy vào thời điểm và hạng phòng bạn chọn."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Kim Hoa Resort",
+    "category": "Tour_Hotel_TrongNuoc_PhuQuoc",
+    "emotion": "Dũng cảm",
+    "user_question": "Thời gian tự do tham quan trong tour là bao lâu?",
+    "concierge_answer": "Thời gian tự do tham quan trong tour Kim Hoa Resort là 1 ngày."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "",
+    "category": "khach-san\\Phuket",
+    "emotion": "Chán nản",
+    "user_question": "Tôi thật sự chán nản với lịch trình du lịch, bạn có thể giúp tôi tìm hiểu lịch trình của Phuket Marriott Resort and Spa, Merlin Beach không?",
+    "concierge_answer": "Tôi rất tiếc khi nghe bạn cảm thấy chán nản. Tôi có thể giúp bạn tìm hiểu lịch trình của Phuket Marriott Resort and Spa, Merlin Beach. Bạn muốn biết thông tin gì về lịch trình của khách sạn này?"
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "",
+    "category": "khach-san\\Phuket",
+    "emotion": "Chán nản",
+    "user_question": "Tôi muốn biết thông tin về các hoạt động có thể tham gia tại khách sạn.",
+    "concierge_answer": "Phuket Marriott Resort and Spa, Merlin Beach cung cấp nhiều hoạt động hấp dẫn cho du khách. Bạn có thể tham gia các hoạt động sau tại khách sạn này:"
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Chetuphon Gate",
+    "category": "khach-san\\Bangkok",
+    "emotion": "Mất lòng tin",
+    "user_question": "Tôi không tin vào những lời giới thiệu của bạn về khách sạn này nữa rồi.",
+    "concierge_answer": "Tôi hiểu rằng bạn đang cảm thấy mất lòng tin. Tôi xin lỗi nếu tôi đã làm bạn thất vọng. Tôi chỉ muốn cung cấp cho bạn những thông tin tốt nhất có thể."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Chetuphon Gate",
+    "category": "khach-san\\Bangkok",
+    "emotion": "Từ chối",
+    "user_question": "Tôi không muốn nghe bất cứ điều gì khác về khách sạn này nữa. Chỉ cần cho tôi biết điện áp và ổ cắm ở đó là gì.",
+    "concierge_answer": "Tôi hiểu rằng bạn không muốn nghe thêm về khách sạn này nữa. Điện áp ở khách sạn Chetuphon Gate là 220V và ổ cắm là loại A."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Gemma Hotel & Apartment",
+    "category": "Tour_Hotel_TrongNuoc_DaNang",
+    "emotion": "bực bội",
+    "user_question": "Điểm đến trong tour Gemma Hotel & Apartment này là ở đâu?",
+    "concierge_answer": "Gemma Hotel & Apartment tọa lạc tại khu vực An Hải Đông, thành phố Đà Nẵng."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Gemma Hotel & Apartment",
+    "category": "Tour_Hotel_TrongNuoc_DaNang",
+    "emotion": "bực bội",
+    "user_question": "Thế loại hình du lịch của tour này là gì?",
+    "concierge_answer": "Gemma Hotel & Apartment là loại hình du lịch nghỉ dưỡng, phù hợp với những du khách muốn tìm kiếm một nơi nghỉ ngơi thoải mái, thư giãn."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Du Lịch Campuchia: Hành Hương Vườn Chùa Putkiri",
+    "category": "tour-nuoc-ngoai",
+    "emotion": "Giận dữ",
+    "user_question": "Tôi muốn đi du lịch Campuchia: Hành Hương Vườn Chùa Putkiri, nhưng tôi không tìm thấy thông tin về điện áp và ổ cắm ở đó.",
+    "concierge_answer": "Tôi rất tiếc, thông tin về điện áp và ổ cắm ở Campuchia không có trong thông tin tour mà tôi có."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Du Lịch Campuchia: Hành Hương Vườn Chùa Putkiri",
+    "category": "tour-nuoc-ngoai",
+    "emotion": "Giận dữ",
+    "user_question": "Vậy thì tôi làm sao biết được thông tin đó?",
+    "concierge_answer": "Bạn có thể liên hệ với đại sứ quán hoặc lãnh sự quán Campuchia tại Việt Nam để biết thêm thông tin về điện áp và ổ cắm ở đó."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Pool Villa Chiangmai",
+    "category": "Tour_Hotel_NuocNgoai_ChiangMai",
+    "emotion": "Hạnh phúc",
+    "user_question": "Tôi muốn biết các hoạt động giải trí và mua sắm của Pool Villa Chiangmai",
+    "concierge_answer": "Pool Villa Chiangmai cung cấp nhiều hoạt động giải trí và mua sắm như bàn bi-da, dịch vụ cho thuê xe đạp, quầy lễ tân 24 giờ, bãi đậu xe miễn phí, wifi miễn phí."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Pool Villa Chiangmai",
+    "category": "Tour_Hotel_NuocNgoai_ChiangMai",
+    "emotion": "Yên tâm",
+    "user_question": "Phụ phí sản phẩm du lịch là gì?",
+    "concierge_answer": "Pool Villa Chiangmai không tính thêm phụ phí sản phẩm du lịch."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Đông Bắc: Hà Giang - Lũng Cú - Đồng Văn - Mã Pí Lèng - Mèo Vạc - Cao Bằng - Thác Bản Giốc - Hồ Ba Bể | Bay Vietnam Airlines",
+    "category": "Tour_TrongNuoc_TourMienBac",
+    "emotion": "Ngạc nhiên",
+    "user_question": "Cái gì đây? Đông Bắc: Hà Giang - Lũng Cú - Đồng Văn - Mã Pí Lèng - Mèo Vạc - Cao Bằng - Thác Bản Giốc - Hồ Ba Bể | Bay Vietnam Airlines?",
+    "concierge_answer": "Đây là tour du lịch 6 ngày 5 đêm đến các địa danh nổi tiếng của vùng Đông Bắc Việt Nam như Hà Giang, Đồng Văn, Cao Bằng, Thác Bản Giốc và Hồ Ba Bể. Tour này khởi hành từ Hà Nội và sử dụng hãng hàng không Vietnam Airlines."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Đông Bắc: Hà Giang - Lũng Cú - Đồng Văn - Mã Pí Lèng - Mèo Vạc - Cao Bằng - Thác Bản Giốc - Hồ Ba Bể | Bay Vietnam Airlines",
+    "category": "Tour_TrongNuoc_TourMienBac",
+    "emotion": "Sợ hãi",
+    "user_question": "Trời ơi! Điện áp và ổ cắm ở những nơi này là bao nhiêu?",
+    "concierge_answer": "Điện áp ở các địa điểm trong tour du lịch này là 220V, tần số 50Hz. Ổ cắm điện phổ biến nhất là loại ổ cắm tròn 2 chấu hoặc 3 chấu. Tuy nhiên, bạn nên mang theo bộ chuyển đổi ổ cắm đa năng để có thể sử dụng các thiết bị điện của mình ở bất kỳ nơi nào."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Hotel de l'Opera Hanoi - Mgallery",
+    "category": "Tour_Hotel_TrongNuoc_HaNoi",
+    "emotion": "Yên tâm",
+    "user_question": "Tôi muốn biết thời gian di chuyển từ ga Hà Nội đến khách sạn Hotel de l'Opera Hanoi - Mgallery.",
+    "concierge_answer": "Xin chào bạn, cảm ơn bạn đã liên hệ với chúng tôi. Để biết thông tin chính xác về thời gian di chuyển từ ga Hà Nội đến khách sạn Hotel de l'Opera Hanoi - Mgallery, bạn vui lòng cung cấp cho chúng tôi ngày giờ cụ thể mà bạn muốn di chuyển."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Hotel de l'Opera Hanoi - Mgallery",
+    "category": "Tour_Hotel_TrongNuoc_HaNoi",
+    "emotion": "Yên tâm",
+    "user_question": "Tôi muốn đi vào ngày 15 tháng 3 năm 2023, chuyến tàu khởi hành lúc 9 giờ sáng.",
+    "concierge_answer": "Cảm ơn bạn đã cung cấp thông tin. Từ ga Hà Nội đến khách sạn Hotel de l'Opera Hanoi - Mgallery mất khoảng 30 phút di chuyển bằng taxi hoặc Grab. Bạn có thể dễ dàng bắt taxi hoặc Grab ngay tại ga Hà Nội."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Golden Forest Villa (Rừng Vàng House)",
+    "category": "homestay-biet-thu\\Hội An",
+    "emotion": "Ngạc nhiên",
+    "user_question": "Tôi muốn hỏi về hình thức thanh toán khi đặt phòng Golden Forest Villa (Rừng Vàng House) Resort?",
+    "concierge_answer": "Golden Forest Villa (Rừng Vàng House) Resort hỗ trợ nhiều hình thức thanh toán như: Thanh toán trực tuyến, thanh toán qua ngân hàng, thanh toán bằng tiền mặt."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Golden Forest Villa (Rừng Vàng House)",
+    "category": "homestay-biet-thu\\Hội An",
+    "emotion": "Bực bội",
+    "user_question": "Tôi muốn tìm hiểu thêm về số lượng người tham gia tối đa của Golden Forest Villa (Rừng Vàng House) Resort?",
+    "concierge_answer": "Golden Forest Villa (Rừng Vàng House) Resort có thể phục vụ tối đa 18 người."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Swasana Spa @ Khách sạn Impiana KLCC | Kuala Lumpur, Malaysia",
+    "category": "ve-vui-choi/Sức khỏe - Làm đẹp - Ẩm thực",
+    "emotion": "Hào hứng",
+    "user_question": "Tôi muốn tìm hiểu thêm về Swasana Spa @ Khách sạn Impiana KLCC.",
+    "concierge_answer": "Tôi rất vui khi được giúp bạn tìm hiểu về Swasana Spa @ Khách sạn Impiana KLCC. Có điều gì cụ thể tôi có thể giúp bạn không?"
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Swasana Spa @ Khách sạn Impiana KLCC | Kuala Lumpur, Malaysia",
+    "category": "ve-vui-choi/Sức khỏe - Làm đẹp - Ẩm thực",
+    "emotion": "Tò mò",
+    "user_question": "Tôi muốn biết thêm về các gói dịch vụ mà spa này cung cấp.",
+    "concierge_answer": "Swasana Spa cung cấp nhiều gói dịch vụ khác nhau, bao gồm tắm Swasana, massage Swasana, điều trị Swasana và vé máy bay trải nghiệm kỳ nghỉ tuyệt vời. Bạn có muốn biết thêm về bất kỳ gói dịch vụ cụ thể nào không?"
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Trung Quốc:Thành Đô - Đô Giang Yển - Cửu Trại Câu Thiên đường hạ giới",
+    "category": "Tour_NuocNgoai_TourChauA",
+    "emotion": "vui vẻ",
+    "user_question": "Tôi muốn biết các hoạt động giải trí và mua sắm khi tham gia tour Trung Quốc:Thành Đô - Đô Giang Yển - Cửu Trại Câu Thiên đường hạ giới",
+    "concierge_answer": "Chào bạn, rất vui được hỗ trợ bạn. Tour Trung Quốc:Thành Đô - Đô Giang Yển - Cửu Trại Câu Thiên đường hạ giới có rất nhiều hoạt động giải trí và mua sắm hấp dẫn. Bạn có thể tham quan phố đi bộ Xuân Hy - khu phố thương mại sầm uất, phố cổ Cẩm Lý, cửa hàng ngọc, ion âm và cửa hàng dao. Ngoài ra, bạn có thể mua sắm các đặc sản địa phương như thịt bò, đồ thủ công mỹ nghệ, trà, thuốc bắc..."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Trung Quốc:Thành Đô - Đô Giang Yển - Cửu Trại Câu Thiên đường hạ giới",
+    "category": "Tour_NuocNgoai_TourChauA",
+    "emotion": "háo hức",
+    "user_question": "Vậy chương trình giảm giá cho tour này như thế nào?",
+    "concierge_answer": "Hiện tại, chúng tôi đang có chương trình giảm giá 10% cho tour Trung Quốc:Thành Đô - Đô Giang Yển - Cửu Trại Câu Thiên đường hạ giới. Giá tour chỉ còn 18.441.000đ/khách. Chương trình giảm giá áp dụng đến hết ngày 31/03/2023."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Tour Malaysia 4N3Đ: HCM - Kuala Lumpur - Malacca - Singapore",
+    "category": "du-lich/Tour Nước Ngoài Cao Cấp - Trải Nghiệm Thế Giới, Khám Phá Bản Thân",
+    "emotion": "Bực bội",
+    "user_question": "Tôi muốn biết chương trình giảm giá của tour du lịch Malaysia 4N3Đ: HCM - Kuala Lumpur - Malacca - Singapore!",
+    "concierge_answer": "Xin lỗi, tôi không có thông tin về chương trình giảm giá của tour du lịch Malaysia 4N3Đ: HCM - Kuala Lumpur - Malacca - Singapore!"
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Tour Malaysia 4N3Đ: HCM - Kuala Lumpur - Malacca - Singapore",
+    "category": "du-lich/Tour Nước Ngoài Cao Cấp - Trải Nghiệm Thế Giới, Khám Phá Bản Thân",
+    "emotion": "Mất kiên nhẫn",
+    "user_question": "Vậy thì cho tôi biết thông tin về điện áp và ổ cắm của tour du lịch Malaysia 4N3Đ: HCM - Kuala Lumpur - Malacca - Singapore!",
+    "concierge_answer": "Xin lỗi, tôi không có thông tin về điện áp và ổ cắm của tour du lịch Malaysia 4N3Đ: HCM - Kuala Lumpur - Malacca - Singapore!"
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Motel Thuyen & Bien",
+    "category": "Tour_Hotel_TrongNuoc_QuangNgai",
+    "emotion": "Lo lắng",
+    "user_question": "Tôi muốn biết lịch khởi hành của Motel Thuyen & Bien",
+    "concierge_answer": "Motel Thuyen & Bien không phải là sản phẩm du lịch cung cấp thông tin về lịch khởi hành. Bạn có muốn tìm hiểu về sản phẩm du lịch khác không?"
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Motel Thuyen & Bien",
+    "category": "Tour_Hotel_TrongNuoc_QuangNgai",
+    "emotion": "Lo lắng",
+    "user_question": "Tôi có thể mua quà lưu niệm ở đâu gần Motel Thuyen & Bien?",
+    "concierge_answer": "Rất tiếc, tôi không có thông tin về quà lưu niệm gần Motel Thuyen & Bien. Bạn có muốn tìm hiểu về sản phẩm du lịch khác không?"
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Hanoi Boutique Hotel & Spa",
+    "category": "Tour_Hotel_TrongNuoc_HaNoi",
+    "emotion": "Yên tâm",
+    "user_question": "Tôi có thể mua những quà lưu niệm nào tại Hanoi Boutique Hotel & Spa?",
+    "concierge_answer": "Hanoi Boutique Hotel & Spa cung cấp nhiều loại quà lưu niệm đặc sắc như đồ thủ công mỹ nghệ, tranh thêu, đồ gốm sứ, đồ sơn mài, vải lanh và các sản phẩm thổ cẩm."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Hanoi Boutique Hotel & Spa",
+    "category": "Tour_Hotel_TrongNuoc_HaNoi",
+    "emotion": "Cảm thấy may mắn",
+    "user_question": "Tôi cảm thấy may mắn khi đặt phòng tại Hanoi Boutique Hotel & Spa, vậy có phát sinh thêm phụ phí không?",
+    "concierge_answer": "Thật tuyệt khi bạn cảm thấy may mắn khi đặt phòng tại Hanoi Boutique Hotel & Spa. Theo chính sách của khách sạn, sẽ không phát sinh thêm bất kỳ khoản phụ phí nào trong thời gian lưu trú của bạn."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "China Southern Airlines cập nhật bảng giá Tp. HCM - Seoul/Osaka/Tokyo",
+    "category": "ve-may-bay",
+    "emotion": "Bình thường",
+    "user_question": "Tôi muốn biết lịch khởi hành của sản phẩm du lịch này là khi nào?",
+    "concierge_answer": "Lịch khởi hành của sản phẩm du lịch China Southern Airlines cập nhật bảng giá Tp. HCM - Seoul/Osaka/Tokyo là từ nay đến hết ngày 07/07/2017."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "China Southern Airlines cập nhật bảng giá Tp. HCM - Seoul/Osaka/Tokyo",
+    "category": "ve-may-bay",
+    "emotion": "Chấp nhận",
+    "user_question": "Tôi muốn mua quà lưu niệm khi đi du lịch Nhật Bản và Hàn Quốc, bạn có thể gợi ý cho tôi một số món quà lưu niệm được không?",
+    "concierge_answer": "Một số món quà lưu niệm phổ biến ở Nhật Bản và Hàn Quốc mà bạn có thể mua là: \\\\n- Nhật Bản: Búp bê Kokeshi, Quạt giấy, Đồ gốm sứ, Trà xanh, Đồ ăn vặt Nhật Bản\\\\n- Hàn Quốc: Mặt nạ giấy, Mỹ phẩm Hàn Quốc, Nhân sâm, Đồ hanbok, Đồ ăn vặt Hàn Quốc"
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Miền Trung: Ninh Thuận - An Yên Giữa Chốn Thiên Đường Hạ Giới (Trải Nghiệm Hạng Thương Gia, Amanoi Resort - Đẳng Cấp Thượng Lưu)",
+    "category": "Tour_TrongNuoc_TourMienTrung",
+    "emotion": "Lo lắng",
+    "user_question": "Tôi muốn biết tour Miền Trung: Ninh Thuận - An Yên Giữa Chốn Thiên Đường Hạ Giới này có hoạt động gì phù hợp cho trẻ em không?",
+    "concierge_answer": "Cảm ơn bạn đã quan tâm đến tour Miền Trung: Ninh Thuận - An Yên Giữa Chốn Thiên Đường Hạ Giới. Đối với hoạt động phù hợp cho trẻ em, tại Amanoi Resort có các hoạt động sau:\\\\n* Trẻ em có thể tham gia vào các lớp học vẽ với họa sỹ, lớp học làm bánh, lớp học nấu ăn và các hoạt động thể thao ngoài trời như bơi lội, chèo thuyền kayak, lướt ván buồm. \\\\n* Các bậc phụ huynh có thể đăng ký dịch vụ trông trẻ để có thời gian riêng tư."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Miền Trung: Ninh Thuận - An Yên Giữa Chốn Thiên Đường Hạ Giới (Trải Nghiệm Hạng Thương Gia, Amanoi Resort - Đẳng Cấp Thượng Lưu)",
+    "category": "Tour_TrongNuoc_TourMienTrung",
+    "emotion": "Cam chịu",
+    "user_question": "Vậy ngôn ngữ chính thức của tour này là gì?",
+    "concierge_answer": "Ngôn ngữ chính thức của tour là tiếng Việt. Tuy nhiên, hướng dẫn viên của chúng tôi cũng có thể giao tiếp bằng tiếng Anh để phục vụ du khách nước ngoài."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Venetian Poseidon Pool Hotel",
+    "category": "khach-san\\Pattaya",
+    "emotion": "Bực bội",
+    "user_question": "Nói cho tôi biết về các đồ bị cấm và thông tin về sức khỏe và y tế của Venetian Poseidon Pool Hotel.",
+    "concierge_answer": "Rất tiếc, tôi không có thông tin về các đồ bị cấm và thông tin về sức khỏe và y tế của Venetian Poseidon Pool Hotel. Tôi chỉ có thể cung cấp thông tin chung về khách sạn này."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Venetian Poseidon Pool Hotel",
+    "category": "khach-san\\Pattaya",
+    "emotion": "Bực bội",
+    "user_question": "Ông không có thông tin gì cả sao? Ông là chatbot siêu thông minh mà?",
+    "concierge_answer": "Tôi chỉ có thể cung cấp thông tin về khách sạn mà tôi có dữ liệu. Tôi không có dữ liệu về các đồ bị cấm và thông tin về sức khỏe và y tế của Venetian Poseidon Pool Hotel."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "The Regency Hotel Kuala Lumpur",
+    "category": "tour-nuoc-ngoai/khach-san-kuala-lumpur",
+    "emotion": "Tò mò",
+    "user_question": "Cho mình biết hình thức thanh toán của The Regency Hotel Kuala Lumpur là gì?",
+    "concierge_answer": "The Regency Hotel Kuala Lumpur hiện hỗ trợ thanh toán bằng tiền mặt, thẻ tín dụng hoặc thẻ ghi nợ."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "The Regency Hotel Kuala Lumpur",
+    "category": "tour-nuoc-ngoai/khach-san-kuala-lumpur",
+    "emotion": "Háo hức",
+    "user_question": "Tôi muốn biết các hoạt động giải trí và mua sắm gần The Regency Hotel Kuala Lumpur.",
+    "concierge_answer": "Gần The Regency Hotel Kuala Lumpur có rất nhiều hoạt động giải trí và mua sắm hấp dẫn như: Chợ đêm Chow Kit, Trung tâm Thương mại SOGO, Trung tâm Thương mại Sunway Putra Mall, Trung tâm Thương mại Thế giới Putra, Trung tâm mua sắm Suria KLCC, Quảng trường Merdeka, Khu Dự trữ Rừng Bukit Nanas, Toà nhà Sultan Abdul Samad, Nhà thờ Hồi giáo Jamek, Nhà thờ St. John's, Công viên KLCC, Phòng trưng bày thành phố Kuala Lumpur, Phòng triển lãm Nghệ thuật Quốc gia."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Tour Tham Quan Đảo Moreton: Lặn Biển Ngắm Tàu Đắm, Lái Ca Nô & Trượt Cát (Từ Brisbane/ Gold Coast)",
+    "category": "ve-vui-choi/Tour và trải nghiệm",
+    "emotion": "lo lắng",
+    "user_question": "Tôi muốn biết thêm thông tin về các biện pháp phòng ngừa sức khỏe và y tế được áp dụng trong tour du lịch tham quan đảo Moreton.",
+    "concierge_answer": "Chắc chắn rồi! Để đảm bảo sức khỏe và sự an toàn của du khách, nhà cung cấp tour đã triển khai một số biện pháp phòng ngừa như sau:\\\\n- Tất cả du khách phải đeo khẩu trang trong suốt chuyến đi.\\\\n- Xe buýt và thuyền được vệ sinh và khử trùng thường xuyên.\\\\n- Du khách sẽ được cung cấp nước rửa tay khô để sử dụng trong suốt chuyến đi."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Tour Tham Quan Đảo Moreton: Lặn Biển Ngắm Tàu Đắm, Lái Ca Nô & Trượt Cát (Từ Brisbane/ Gold Coast)",
+    "category": "ve-vui-choi/Tour và trải nghiệm",
+    "emotion": "lo lắng",
+    "user_question": "Tôi có cần phải mang theo bất kỳ loại thuốc nào không?",
+    "concierge_answer": "Không bắt buộc, nhưng bạn nên mang theo bất kỳ loại thuốc nào mà bạn thường dùng. Ngoài ra, bạn cũng nên mang theo thuốc chống côn trùng, kem chống nắng và mũ để bảo vệ bản thân khỏi thời tiết."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Danakha Villa Ubud",
+    "category": "khach-san\\Bali",
+    "emotion": "Sợ hãi",
+    "user_question": "Tôi muốn tìm hiểu về mức độ an toàn của Danakha Villa Ubud Resort. Tôi lo lắng về an ninh ở đó.",
+    "concierge_answer": "Tôi hiểu mối lo ngại của bạn. Danakha Villa Ubud Resort có hệ thống an ninh nghiêm ngặt, bao gồm camera giám sát 24/7, nhân viên bảo vệ túc trực và hệ thống báo cháy hiện đại. Bạn có thể yên tâm về sự an toàn của mình khi lưu trú tại đây."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Danakha Villa Ubud",
+    "category": "khach-san\\Bali",
+    "emotion": "Ngạc nhiên",
+    "user_question": "Tôi rất ngạc nhiên. Tôi không ngờ Danakha Villa Ubud Resort lại có mức độ an toàn cao như vậy. Vậy dịch vụ bao gồm những gì?",
+    "concierge_answer": "Dịch vụ tại Danakha Villa Ubud Resort rất đa dạng và chu đáo, bao gồm bữa sáng miễn phí, truy cập Wi-Fi miễn phí, dịch vụ dọn phòng hàng ngày, hồ bơi ngoài trời, phòng tập thể dục và dịch vụ đưa đón sân bay (có tính phí)."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Trung Quốc: Côn Minh - Đại Lý - Shangrila - Lệ Giang - Thạch Lâm - Côn Minh",
+    "category": "Tour_NuocNgoai_TourChauA",
+    "emotion": "Chì chiết",
+    "user_question": "Tôi muốn biết điện áp và ổ cắm ở Trung Quốc như thế nào?",
+    "concierge_answer": "Điện áp ở Trung Quốc là 220V, tần số 50Hz. Ổ cắm ở Trung Quốc thường là loại phích cắm ba chấu dẹt, giống như ổ cắm ở Việt Nam."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Trung Quốc: Côn Minh - Đại Lý - Shangrila - Lệ Giang - Thạch Lâm - Côn Minh",
+    "category": "Tour_NuocNgoai_TourChauA",
+    "emotion": "Chì chiết",
+    "user_question": "Ở Trung Quốc có những hoạt động giải trí nào?",
+    "concierge_answer": "Trung Quốc có rất nhiều hoạt động giải trí, bao gồm: - Tham quan các điểm du lịch nổi tiếng như Vạn Lý Trường Thành, Tử Cấm Thành, Cố cung Bắc Kinh, Binh Mã Dũng, Tây Hồ, Cửu Trại Câu, Hoàng Sơn, Tam Hiệp,... - Trải nghiệm các hoạt động văn hóa truyền thống như xem biểu diễn Kinh kịch, múa rối nước, nghe nhạc cụ dân tộc,... - Thưởng thức ẩm thực Trung Quốc với những món ăn đặc sắc như vịt quay Bắc Kinh, sủi cảo, mì kéo sợi, lẩu,... - Mua sắm tại các trung tâm thương mại lớn, chợ đêm, phố đi bộ,..."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Đài Loan: Cao Hùng - Đài Nam - Trải nghiệm hái trái cây theo mùa - Phố cổ An Bình - Đài Trung - Đài Bắc - Long Sơn Tự",
+    "category": "Tour_NuocNgoai_TourChauA",
+    "emotion": "hứng thú",
+    "user_question": "Tôi muốn biết các hoạt động giải trí và mua sắm có thể tham gia trong tour này.",
+    "concierge_answer": "Các hoạt động giải trí và mua sắm có thể tham gia trong tour Đài Loan: Cao Hùng - Đài Nam - Trải nghiệm hái trái cây theo mùa - Phố cổ An Bình - Đài Trung - Đài Bắc - Long Sơn Tự bao gồm:\\\\n\\\\n- Trải nghiệm hái và thưởng thức trái cây theo mùa tại các nông trại địa phương.\\\\n- Tham quan các địa điểm văn hóa và lịch sử như Phật Quang Sơn Tự, Văn Võ Miếu, Đài tưởng niệm Tưởng Giới Thạch.\\\\n- Khám phá các khu phố cổ như Phố cổ An Bình, Khu nhà cổ Bopiliao, Khu phố cổ Đại Đạo Trình.\\\\n- Mua sắm tại các cửa hàng đặc sản như Cửa hàng đặc sản linh chi, Cửa hàng trà Ô long, Cửa hàng đặc sản bánh dứa, Cửa hàng Tỳ Hưu, Trung tâm mỹ phẩm vòng từ tính."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Đài Loan: Cao Hùng - Đài Nam - Trải nghiệm hái trái cây theo mùa - Phố cổ An Bình - Đài Trung - Đài Bắc - Long Sơn Tự",
+    "category": "Tour_NuocNgoai_TourChauA",
+    "emotion": "hứng thú",
+    "user_question": "Tôi muốn biết giá tour này là bao nhiêu.",
+    "concierge_answer": "Giá tour Đài Loan: Cao Hùng - Đài Nam - Trải nghiệm hái trái cây theo mùa - Phố cổ An Bình - Đài Trung - Đài Bắc - Long Sơn Tự là 11.990.000 VNĐ/khách."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Aqueen Prestige Hotel Lavender",
+    "category": "Tour_Hotel_NuocNgoai_Singapore",
+    "emotion": "bực bội",
+    "user_question": "Tôi không thể tin là chương trình giảm giá đã kết thúc!",
+    "concierge_answer": "Tôi hiểu sự thất vọng của bạn. Chúng tôi luôn cố gắng cung cấp các chương trình giảm giá và khuyến mãi tốt nhất cho khách hàng của mình, nhưng đôi khi chúng tôi phải kết thúc chúng do nhiều yếu tố."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Aqueen Prestige Hotel Lavender",
+    "category": "Tour_Hotel_NuocNgoai_Singapore",
+    "emotion": "bực bội",
+    "user_question": "Tôi đã lên kế hoạch cho chuyến đi của mình dựa trên chương trình giảm giá này.",
+    "concierge_answer": "Tôi rất tiếc khi nghe điều đó. Chúng tôi muốn đảm bảo rằng bạn có trải nghiệm tốt nhất có thể, vì vậy chúng tôi sẽ cố gắng hết sức để tìm một chương trình giảm giá hoặc khuyến mãi khác có thể phù hợp với bạn."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Khách sạn Sailing Phú Quốc",
+    "category": "khach-san\\Phú Quốc",
+    "emotion": "lo lắng",
+    "user_question": "Tôi đang sắp xếp lịch trình cho chuyến đi sắp tới của gia đình mình đến Phú Quốc, nhưng tôi không biết nên chọn hoạt động nào phù hợp cho con tôi. Các bạn có thể gợi ý cho tôi một số hoạt động không?",
+    "concierge_answer": "Tôi rất vui khi được giúp đỡ bạn. Có rất nhiều hoạt động phù hợp cho trẻ em ở Phú Quốc. Bạn có thể tham khảo một số gợi ý sau:"
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Khách sạn Sailing Phú Quốc",
+    "category": "khach-san\\Phú Quốc",
+    "emotion": "háo hức",
+    "user_question": "Nghe có vẻ thú vị đấy. Nhưng tôi muốn biết thêm chi tiết về các hoạt động này. Bạn có thể cung cấp cho tôi thông tin chi tiết hơn không?",
+    "concierge_answer": "Tất nhiên rồi. Bạn muốn tìm hiểu thêm về hoạt động nào?"
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Khách sạn Cozy Nha Trang",
+    "category": "tour-trong-nuoc/khach-san-nha-trang",
+    "emotion": "Nhận lời",
+    "user_question": "Tôi muốn biết thời tiết ở Khách sạn Cozy Nha Trang trong tuần tới.",
+    "concierge_answer": "Thời tiết ở Khách sạn Cozy Nha Trang trong tuần tới dự kiến sẽ có nắng và nóng, với nhiệt độ cao nhất vào khoảng 32 độ C và nhiệt độ thấp nhất vào khoảng 25 độ C. Độ ẩm trung bình vào khoảng 70%."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Khách sạn Cozy Nha Trang",
+    "category": "tour-trong-nuoc/khach-san-nha-trang",
+    "emotion": "Sợ hãi",
+    "user_question": "Tôi lo lắng về mức độ an toàn của Khách sạn Cozy Nha Trang. Tôi có nên lo lắng không?",
+    "concierge_answer": "Khách sạn Cozy Nha Trang được đánh giá là một khách sạn an toàn với nhiều biện pháp đảm bảo an ninh cho khách hàng. Khách sạn có hệ thống camera giám sát 24/7, đội ngũ bảo vệ chuyên nghiệp và các biện pháp phòng chống cháy nổ nghiêm ngặt. Bạn có thể yên tâm về mức độ an toàn khi lưu trú tại khách sạn này."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Acozyposhtel",
+    "category": "Tour_Hotel_NuocNgoai_Bangkok",
+    "emotion": "Giận dữ",
+    "user_question": "Tôi không thể tin được giá phòng của Acozyposhtel lại cao đến thế!",
+    "concierge_answer": "Tôi hiểu rằng giá phòng tại Acozyposhtel có thể cao hơn so với mong đợi của bạn. Tuy nhiên, giá phòng này là phù hợp với chất lượng dịch vụ và tiện nghi mà nơi nghỉ cung cấp."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Acozyposhtel",
+    "category": "Tour_Hotel_NuocNgoai_Bangkok",
+    "emotion": "Mất lòng tin",
+    "user_question": "Chất lượng dịch vụ và tiện nghi thì có gì đặc biệt?",
+    "concierge_answer": "Acozyposhtel cung cấp nhiều tiện nghi và dịch vụ chất lượng, bao gồm: máy lạnh, phòng gia đình, phòng không hút thuốc, phòng giải trí, khu vực hút thuốc, không khói thuốc, sân thượng/sân hiên, bàn làm việc, máy sấy tóc, két an toàn trong phòng, minibar, tủ lạnh, phòng tắm vòi sen, TV, máy ATM/Ngân hàng, thẩm mỹ viện, cửa hàng thực phẩm, hiệu làm tóc, giặt ủi, cửa hàng, siêu thị, dịch vụ concierge/hỗ trợ khách, EARLY_CHECK_IN, dịch vụ nhận phòng cấp tốc, dịch vụ trả phòng cấp tốc, dịch vụ phòng (có giới hạn thời gian), dịch vụ lưu trữ/bảo quản hành lý, bữa tối với thực đơn gọi món, khu ẩm thực, quầy phục vụ đồ ăn nhẹ, đồ ăn nhẹ, thực đơn ăn kiêng, cà phê/trà tại sảnh, nhận phòng sớm, két an toàn, WiFi tại khu vực chung, dù (ô) che nắng, dịch vụ cho thuê xe đạp, Wifi (miễn phí), xe đạp địa hình."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Vé máy bay Tết Cần Thơ đi Hà Nội giá rẻ",
+    "category": "ve-may-bay",
+    "emotion": "Giận dữ",
+    "user_question": "Tôi không thể tin được rằng thời gian tự do tham quan của chuyến đi này lại ngắn như vậy!",
+    "concierge_answer": "Tôi hiểu sự thất vọng của bạn. Thời gian tự do tham quan của chuyến đi này là 2 giờ 10 phút."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Vé máy bay Tết Cần Thơ đi Hà Nội giá rẻ",
+    "category": "ve-may-bay",
+    "emotion": "Ngạc nhiên",
+    "user_question": "Tôi đang rất ngạc nhiên về thông tin điện áp và ổ cắm của chuyến đi này. Bạn có thể cung cấp cho tôi thêm thông tin chi tiết không?",
+    "concierge_answer": "Tôi xin lỗi, thông tin về điện áp và ổ cắm của chuyến đi này hiện không có sẵn."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Du lịch Lễ 2/9 Tour Du lịch Đà Lạt - Nhà Thờ Don Bosco từ Sài Gòn 2023",
+    "category": "tour-trong-nuoc",
+    "emotion": "Sợ hãi",
+    "user_question": "Em nghe nói tour du lịch Đà Lạt có nhiều đồ bị cấm mang theo, em muốn hỏi đồ bị cấm là những gì?",
+    "concierge_answer": "Xin chào bạn, cảm ơn bạn đã quan tâm đến tour du lịch Đà Lạt. Đúng là có một số đồ bị cấm mang theo khi đi tour, bao gồm: các loại vũ khí, chất nổ, chất gây cháy, chất độc hại, các loại động vật, thực vật quý hiếm, tiền giả, các loại ma túy và chất kích thích, các loại hàng hóa nhập lậu, các loại hàng hóa vi phạm bản quyền, các loại hàng hóa không rõ nguồn gốc xuất xứ."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Du lịch Lễ 2/9 Tour Du lịch Đà Lạt - Nhà Thờ Don Bosco từ Sài Gòn 2023",
+    "category": "tour-trong-nuoc",
+    "emotion": "Ngạc nhiên",
+    "user_question": "Trời ơi, nhiều đồ bị cấm quá vậy, vậy em có được mang theo đồ ăn không?",
+    "concierge_answer": "Bạn có thể mang theo đồ ăn, nhưng phải đảm bảo rằng đồ ăn không có mùi quá nồng hoặc dễ gây hư hỏng. Bạn cũng không nên mang theo quá nhiều đồ ăn, vì như vậy sẽ gây cồng kềnh và bất tiện khi di chuyển."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "The Loft Room Nimman",
+    "category": "Tour_Hotel_NuocNgoai_ChiangMai",
+    "emotion": "Thắc mắc",
+    "user_question": "Cho mình hỏi The Loft Room Nimman có hoạt động nào phù hợp cho trẻ em không?",
+    "concierge_answer": "Khách sạn The Loft Room Nimman không cung cấp thông tin về hoạt động phù hợp cho trẻ em. Bạn có muốn tìm hiểu về các dịch vụ khác của khách sạn không?"
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "The Loft Room Nimman",
+    "category": "Tour_Hotel_NuocNgoai_ChiangMai",
+    "emotion": "Muốn biết thông tin",
+    "user_question": "Mình muốn biết thời gian di chuyển từ sân bay đến The Loft Room Nimman là bao lâu?",
+    "concierge_answer": "Thời gian di chuyển từ sân bay Chiang Mai (CNX) đến The Loft Room Nimman khoảng 3,38 km."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Khách sạn Nalicas",
+    "category": "tour-trong-nuoc/khach-san-nha-trang",
+    "emotion": "Hạnh phúc",
+    "user_question": "Chào bạn! Cho mình hỏi tên của tour du lịch này là gì?",
+    "concierge_answer": "Chào bạn! Tên tour du lịch này là Khách sạn Nalicas, một khách sạn 4 sao tọa lạc tại Bãi biển Đường Trần Phú, Nha Trang."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Khách sạn Nalicas",
+    "category": "tour-trong-nuoc/khach-san-nha-trang",
+    "emotion": "Hạnh phúc",
+    "user_question": "Nghe hấp dẫn quá! Vậy tại khách sạn này có những hoạt động giải trí nào?",
+    "concierge_answer": "Khách sạn Nalicas cung cấp nhiều hoạt động giải trí cho du khách, bao gồm hồ bơi ngoài trời, sân thượng, truy cập Internet không dây miễn phí, TV ở khu vực chung và dịch vụ hỗ trợ tour/vé du lịch."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Vé máy bay du ngoạn tới Seoul giá từ 170USD",
+    "category": "ve-may-bay",
+    "emotion": "Ngạc nhiên",
+    "user_question": "Giá vé máy bay đi Seoul có phù hợp với người già và trẻ em không?",
+    "concierge_answer": "Giá vé máy bay đi Seoul phù hợp với mọi lứa tuổi, kể cả người già và trẻ em."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Vé máy bay du ngoạn tới Seoul giá từ 170USD",
+    "category": "ve-may-bay",
+    "emotion": "Cam chịu",
+    "user_question": "Vé máy bay đi Seoul có thể mua làm quà lưu niệm không?",
+    "concierge_answer": "Vé máy bay đi Seoul không phải là quà lưu niệm phù hợp."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Tower Club at lebua",
+    "category": "Tour_Hotel_NuocNgoai_Bangkok",
+    "emotion": "Buồn",
+    "user_question": "Tôi rất thất vọng khi biết rằng Tower Club at lebua không còn mở cửa. Tôi đã rất mong được ở đó vào tháng tới.",
+    "concierge_answer": "Tôi rất xin lỗi vì điều này. Tôi hiểu rằng bạn đang rất mong đợi chuyến đi của mình. Tôi có thể giúp bạn tìm một khách sạn khác trong khu vực không?"
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Tower Club at lebua",
+    "category": "Tour_Hotel_NuocNgoai_Bangkok",
+    "emotion": "Bực bội",
+    "user_question": "Không, tôi không muốn ở một khách sạn khác. Tôi muốn ở Tower Club at lebua.",
+    "concierge_answer": "Tôi hiểu sự thất vọng của bạn. Thật không may, khách sạn đã đóng cửa và không có kế hoạch mở cửa trở lại."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Du lịch Đông Bắc mùa Hè Tây Bắc - Mộc Châu - Sơn La - Điện Biên từ Sài Gòn 2020",
+    "category": "tour-trong-nuoc",
+    "emotion": "Chấp nhận",
+    "user_question": "Xin chào, tôi muốn tìm hiểu thêm về phương tiện di chuyển và hướng dẫn viên trong tour du lịch Đông Bắc mùa Hè Tây Bắc - Mộc Châu - Sơn La - Điện Biên từ Sài Gòn 2020.",
+    "concierge_answer": "Chào bạn, cảm ơn bạn đã quan tâm đến tour du lịch Đông Bắc mùa Hè Tây Bắc - Mộc Châu - Sơn La - Điện Biên từ Sài Gòn 2020 của chúng tôi. Về phương tiện di chuyển, chúng tôi sẽ sử dụng xe du lịch đời mới, máy bay và tàu hỏa để đưa đón đoàn trong suốt hành trình. Đội ngũ hướng dẫn viên của chúng tôi đều là những người giàu kinh nghiệm, am hiểu sâu sắc về văn hóa, lịch sử và phong tục tập quán của các địa điểm tham quan. Họ sẽ đồng hành cùng đoàn trong suốt chuyến đi và sẵn sàng giải đáp mọi thắc mắc của bạn."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Du lịch Đông Bắc mùa Hè Tây Bắc - Mộc Châu - Sơn La - Điện Biên từ Sài Gòn 2020",
+    "category": "tour-trong-nuoc",
+    "emotion": "Ngạc nhiên",
+    "user_question": "Tôi rất ấn tượng với đội ngũ hướng dẫn viên của bạn. Họ thực sự rất chuyên nghiệp và am hiểu. Tuy nhiên, tôi muốn biết thêm về loại xe du lịch mà bạn sẽ sử dụng trong tour này.",
+    "concierge_answer": "Chúng tôi sử dụng xe du lịch đời mới, có máy lạnh, ghế ngồi thoải mái và hệ thống âm thanh hiện đại. Xe sẽ được vệ sinh sạch sẽ trước mỗi chuyến đi để đảm bảo an toàn và sức khỏe cho du khách."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Chillhouse Lembongan Homestay",
+    "category": "Tour_Hotel_NuocNgoai_Bali",
+    "emotion": "Giận dữ",
+    "user_question": "Tôi muốn biết đồ bị cấm và mức độ an toàn khi lưu trú tại Chillhouse Lembongan Homestay.",
+    "concierge_answer": "Tôi hiểu sự quan tâm của anh/chị về đồ bị cấm và mức độ an toàn tại Chillhouse Lembongan Homestay. Anh/chị vui lòng cho biết anh/chị muốn tìm hiểu thông tin cụ thể về đồ bị cấm hay mức độ an toàn?"
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Chillhouse Lembongan Homestay",
+    "category": "Tour_Hotel_NuocNgoai_Bali",
+    "emotion": "Giận dữ",
+    "user_question": "Tôi muốn biết đồ bị cấm khi lưu trú tại Chillhouse Lembongan Homestay.",
+    "concierge_answer": "Tôi xin lỗi vì sự bất tiện này. Chillhouse Lembongan Homestay không cung cấp thông tin về đồ bị cấm khi lưu trú. Tuy nhiên, anh/chị có thể liên hệ trực tiếp với Chillhouse Lembongan Homestay để biết thêm thông tin chi tiết."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Ai Cập: Cairo | Alexandria | Siwa | Sahara | Aswan | Luxor",
+    "category": "tour-nuoc-ngoai/tour-du-lich-ai-cap",
+    "emotion": "hạnh phúc",
+    "user_question": "Tôi thấy chương trình tour du lịch Ai Cập: Cairo | Alexandria | Siwa | Sahara | Aswan | Luxor này rất thú vị, nhưng tôi vẫn còn băn khoăn về mức độ an toàn của chuyến đi.",
+    "concierge_answer": "Tôi rất vui vì bạn quan tâm đến chuyến đi Ai Cập: Cairo | Alexandria | Siwa | Sahara | Aswan | Luxor này. Về vấn đề an toàn, bạn có thể hoàn toàn yên tâm. Ai Cập là một quốc gia có nền văn hóa lâu đời và hiếu khách. Người dân Ai Cập rất thân thiện và luôn chào đón du khách. Ngoài ra, chính phủ Ai Cập cũng rất chú trọng đến vấn đề an ninh, vì vậy bạn có thể yên tâm rằng chuyến đi của bạn sẽ diễn ra an toàn và suôn sẻ."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Ai Cập: Cairo | Alexandria | Siwa | Sahara | Aswan | Luxor",
+    "category": "tour-nuoc-ngoai/tour-du-lich-ai-cap",
+    "emotion": "dũng cảm",
+    "user_question": "Vậy hình thức thanh toán của chuyến đi này như thế nào?",
+    "concierge_answer": "Chúng tôi cung cấp nhiều hình thức thanh toán khác nhau để thuận tiện cho bạn. Bạn có thể thanh toán bằng tiền mặt, chuyển khoản ngân hàng hoặc thẻ tín dụng. Khi bạn đặt tour, chúng tôi sẽ cung cấp cho bạn thông tin chi tiết về các hình thức thanh toán."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "",
+    "category": "khach-san\\Nha Trang",
+    "emotion": "Chán nản",
+    "user_question": "Tôi muốn biết số lượng người tham gia và phụ phí khi tham quan Khách sạn & Trung tâm Hội nghị BIDV.",
+    "concierge_answer": "Tôi hiểu rằng bạn đang muốn biết thông tin về số lượng người tham gia và phụ phí khi tham quan Khách sạn & Trung tâm Hội nghị BIDV. Vui lòng cho tôi biết ngày cụ thể bạn muốn tham quan để tôi có thể kiểm tra thông tin chính xác cho bạn."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "",
+    "category": "khach-san\\Nha Trang",
+    "emotion": "Chì chiết",
+    "user_question": "Tôi muốn đi vào ngày 11 tháng 10 năm 2023, có 2 người lớn và 1 trẻ em 12 tuổi.",
+    "concierge_answer": "Cảm ơn bạn đã cung cấp thông tin. Vào ngày 11 tháng 10 năm 2023, số lượng người tham gia tối đa cho một phòng tại Khách sạn & Trung tâm Hội nghị BIDV là 2 người lớn và 2 trẻ em hoặc 3 người lớn. Phụ phí cho trẻ em từ 6 đến 11 tuổi là 100.000 đồng/đêm, trẻ em từ 12 tuổi trở lên được tính như người lớn."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Hotel IL GRANDE Umeda",
+    "category": "Tour_Hotel_NuocNgoai_Osaka",
+    "emotion": "Vui vẻ",
+    "user_question": "Chào bạn, mình muốn biết thêm về thời gian di chuyển từ khách sạn Hotel IL GRANDE Umeda đến Okochi Sanso Garden và Yoshida Shrine.",
+    "concierge_answer": "Chào bạn, mình rất vui được giúp bạn. Thời gian di chuyển từ khách sạn Hotel IL GRANDE Umeda đến Okochi Sanso Garden là khoảng 38,41 km và đến Yoshida Shrine là khoảng 44,26 km."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Hotel IL GRANDE Umeda",
+    "category": "Tour_Hotel_NuocNgoai_Osaka",
+    "emotion": "Hạnh phúc",
+    "user_question": "Tuyệt quá! Vậy thì mình có thể tham gia những hoạt động nào phù hợp cho trẻ em tại khách sạn Hotel IL GRANDE Umeda?",
+    "concierge_answer": "Rất vui khi bạn hỏi. Khách sạn Hotel IL GRANDE Umeda có nhiều hoạt động phù hợp cho trẻ em, bao gồm: hồ bơi dành cho trẻ em, khu vui chơi và câu lạc bộ trẻ em."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "La Paloma Villa Nha Trang",
+    "category": "tour-trong-nuoc/khach-san-nha-trang",
+    "emotion": "Giận dữ",
+    "user_question": "Tôi muốn biết các hoạt động giải trí và mua sắm gần La Paloma Villa Nha Trang!",
+    "concierge_answer": "Rất tiếc, tôi không có thông tin về các hoạt động giải trí và mua sắm gần La Paloma Villa Nha Trang. Bạn có muốn hỏi thông tin khác không?"
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "La Paloma Villa Nha Trang",
+    "category": "tour-trong-nuoc/khach-san-nha-trang",
+    "emotion": "Mất kiên nhẫn",
+    "user_question": "Yêu cầu của tôi quá khó hiểu sao? Tôi muốn biết các hoạt động giải trí và mua sắm gần La Paloma Villa Nha Trang!",
+    "concierge_answer": "Tôi hiểu rồi. La Paloma Villa Nha Trang tọa lạc tại trung tâm thành phố Nha Trang, nơi có nhiều hoạt động giải trí và mua sắm hấp dẫn. Bạn có thể tham khảo một số địa điểm sau:"
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Chuyến tham quan Quần đảo Đôi Sapi và Manukan + Dù kéo trong ngày kèm Bữa trưa & Đưa đón Khách sạn | Sabah, Malaysia",
+    "category": "ve-vui-choi/Tour và trải nghiệm",
+    "emotion": "Giận dữ",
+    "user_question": "Tôi muốn biết hình thức thanh toán khi mua tour du lịch này?",
+    "concierge_answer": "Hiện tại, chúng tôi chỉ chấp nhận thanh toán trực tuyến bằng thẻ tín dụng hoặc thẻ ghi nợ."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Chuyến tham quan Quần đảo Đôi Sapi và Manukan + Dù kéo trong ngày kèm Bữa trưa & Đưa đón Khách sạn | Sabah, Malaysia",
+    "category": "ve-vui-choi/Tour và trải nghiệm",
+    "emotion": "Bực bội",
+    "user_question": "Sao lại không có hình thức thanh toán nào khác? Tôi không có thẻ tín dụng hay thẻ ghi nợ.",
+    "concierge_answer": "Chúng tôi hiểu sự bất tiện này. Chúng tôi đang cố gắng mở rộng các hình thức thanh toán để đáp ứng nhu cầu của khách hàng. Trong thời gian chờ đợi, bạn có thể sử dụng thẻ tín dụng hoặc thẻ ghi nợ của bạn bè hoặc người thân để thanh toán."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Vé Phà Taronga Zoo & Harbor Hopper 24Hr & 48Hr | Sydney",
+    "category": "ve-vui-choi/Tour và trải nghiệm",
+    "emotion": "Buồn",
+    "user_question": "Tôi muốn biết chính sách hoàn tiền của tour Vé Phà Taronga Zoo & Harbor Hopper 24Hr & 48Hr | Sydney là gì?",
+    "concierge_answer": "Tôi rất tiếc, thông tin về chính sách hoàn tiền của tour Vé Phà Taronga Zoo & Harbor Hopper 24Hr & 48Hr | Sydney hiện không có trên hệ thống. Tôi không thể cung cấp thông tin này cho bạn."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Vé Phà Taronga Zoo & Harbor Hopper 24Hr & 48Hr | Sydney",
+    "category": "ve-vui-choi/Tour và trải nghiệm",
+    "emotion": "Vui vẻ",
+    "user_question": "Tôi rất buồn vì không biết chính sách hoàn tiền của tour. Vậy tôi có thể mua quà lưu niệm gì ở Sở Thú Taronga?",
+    "concierge_answer": "Sở Thú Taronga có một loạt các quà lưu niệm để bạn lựa chọn, bao gồm áo phông, mũ, cốc, đồ chơi nhồi bông và nhiều mặt hàng khác. Bạn cũng có thể mua các món quà lưu niệm độc đáo hơn như đồ trang sức làm từ xương động vật, tranh vẽ động vật hoặc sách về động vật."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Wink Hostel @ Downtown (SG Clean)",
+    "category": "tour-nuoc-ngoai/khach-san-singapore",
+    "emotion": "Yên tâm",
+    "user_question": "Xin chào, tôi muốn hỏi về phụ phí và điều kiện hủy tour của Wink Hostel @ Downtown (SG Clean).",
+    "concierge_answer": "Chào bạn, cảm ơn bạn đã quan tâm đến Wink Hostel @ Downtown (SG Clean). Về phụ phí và điều kiện hủy tour, bạn có thể tham khảo thông tin sau:"
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Wink Hostel @ Downtown (SG Clean)",
+    "category": "tour-nuoc-ngoai/khach-san-singapore",
+    "emotion": "Yên tâm",
+    "user_question": "Tôi muốn biết cụ thể hơn về chính sách hoàn tiền của tour.",
+    "concierge_answer": "Chính sách hoàn tiền của Wink Hostel @ Downtown (SG Clean) như sau:\\\\n- Nếu bạn hủy tour trước 30 ngày so với ngày khởi hành, bạn sẽ được hoàn lại 100% tiền phòng.\\\\n- Nếu bạn hủy tour trong vòng 15 đến 29 ngày trước ngày khởi hành, bạn sẽ được hoàn lại 50% tiền phòng.\\\\n- Nếu bạn hủy tour trong vòng 14 ngày trước ngày khởi hành, bạn sẽ không được hoàn lại tiền phòng."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "PR Patong Residence",
+    "category": "khach-san\\Phuket",
+    "emotion": "Chấp nhận",
+    "user_question": "Cho mình hỏi điều kiện hủy tour và chính sách hoàn tiền của tour PR Patong Residence được không?",
+    "concierge_answer": "Xin chào bạn, cảm ơn bạn đã quan tâm đến tour PR Patong Residence. Về chính sách hủy tour và hoàn tiền, bạn có thể tham khảo thông tin sau:"
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "PR Patong Residence",
+    "category": "khach-san\\Phuket",
+    "emotion": "Chấp nhận",
+    "user_question": "Cám ơn bạn, mình cũng muốn biết thêm về dịch vụ bao gồm trong tour, cụ thể là bữa ăn, hướng dẫn viên và bảo hiểm du lịch như thế nào?",
+    "concierge_answer": "Dịch vụ bao gồm trong tour PR Patong Residence như sau:"
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "GIC Hotel",
+    "category": "Tour_Hotel_TrongNuoc_TPHCM",
+    "emotion": "Sợ hãi",
+    "user_question": "Tôi đang muốn tham quan GIC Hotel. Tôi sợ rằng sẽ không có thời gian tự do để tham quan.",
+    "concierge_answer": "Xin chào bạn, cảm ơn bạn đã quan tâm đến GIC Hotel. Về thời gian tự do tham quan, bạn có thể yên tâm vì chúng tôi luôn dành thời gian để du khách có thể thoải mái khám phá các địa điểm du lịch hấp dẫn tại Thành phố Hồ Chí Minh."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "GIC Hotel",
+    "category": "Tour_Hotel_TrongNuoc_TPHCM",
+    "emotion": "Dũng cảm",
+    "user_question": "Tôi muốn mua một số quà lưu niệm về cho bạn bè và gia đình. Tôi có thể mua những món quà lưu niệm nào tại GIC Hotel?",
+    "concierge_answer": "Chúng tôi rất vui khi bạn muốn mua quà lưu niệm tại GIC Hotel. Chúng tôi có rất nhiều loại quà lưu niệm khác nhau để bạn lựa chọn, chẳng hạn như áo phông, móc khóa, đồ thủ công mỹ nghệ..."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Du lịch Miền Trung - Phong Nha 5 ngày khuyến mãi Vietnam Airlines 2018",
+    "category": "tour-trong-nuoc",
+    "emotion": "tò mò",
+    "user_question": "Tôi muốn biết tour du lịch Miền Trung - Phong Nha 5 ngày khuyến mãi Vietnam Airlines 2018 có những dịch vụ gì?",
+    "concierge_answer": "Dịch vụ bao gồm của tour du lịch Miền Trung - Phong Nha 5 ngày khuyến mãi Vietnam Airlines 2018 bao gồm:\\\\n- Vé máy bay khứ hồi TP.HCM – ĐÀ NẴNG– TP.HCM (Vietnam Airlines)\\\\n- Xe du lịch đời mới máy lạnh đưa đón suốt chuyến.\\\\n- Khách sạn tiêu chuẩn đầy đủ tiện nghi 2 khách người lớn/ phòng.\\\\n- Ăn uống theo chương trình: Ăn phụ: 4 bữa buffet sáng tại khách sạn\\\\nĂn chính: 10 bữa chính tiêu chuẩn 90.000 đồng/bữa.\\\\n- Vé tham quan theo chương trình.\\\\n- Hướng dẫn viên tiếng Việt vui vẻ nhiệt tình suốt chuyến đi.\\\\n- Bảo hiểm với mức bồi thường tối đa 30.000.000 đồng/trường hợp.\\\\n- Quà tặng: nón du lịch Việt, nước, khăn lạnh."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Du lịch Miền Trung - Phong Nha 5 ngày khuyến mãi Vietnam Airlines 2018",
+    "category": "tour-trong-nuoc",
+    "emotion": "tò mò",
+    "user_question": "Vậy tour du lịch này không bao gồm những gì?",
+    "concierge_answer": "Dịch vụ không bao gồm của tour du lịch Miền Trung - Phong Nha 5 ngày khuyến mãi Vietnam Airlines 2018 bao gồm:\\\\n- Bia hay nước ngọt trong các bữa ăn.\\\\n- Tham quan ngoài chương trình.\\\\n- Chi phí cá nhân: điện thoại, giặt ủi…\\\\n- Vé cáp treo đi Bà Nà …\\\\n- Thuế VAT.\\\\n- Chi phí bãi biển: dù, võng, tắm nước ngọt,…"
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Khách sạn & Spa The Queen 2",
+    "category": "khach-san\\Hà Nội",
+    "emotion": "Chấp nhận",
+    "user_question": "Tôi muốn hủy tour du lịch đến Khách sạn & Spa The Queen 2, tôi có được hoàn tiền không?",
+    "concierge_answer": "Chào bạn, rất tiếc vì bạn muốn hủy tour du lịch đến Khách sạn & Spa The Queen 2. Về chính sách hoàn tiền, bạn có thể tham khảo thông tin sau:"
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Khách sạn & Spa The Queen 2",
+    "category": "khach-san\\Hà Nội",
+    "emotion": "Chấp nhận",
+    "user_question": "Tôi muốn biết thêm thông tin về lịch trình điểm đến của tour du lịch.",
+    "concierge_answer": "Lịch trình điểm đến của tour du lịch đến Khách sạn & Spa The Queen 2 như sau:"
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Nha Trang - Biển Nhũ Tiên - I Resort - Vinwonders",
+    "category": "Tour_TrongNuoc_TourMienTrung",
+    "emotion": "bực bội",
+    "user_question": "Nói rõ hơn về lịch trình ngày 1 đi",
+    "concierge_answer": "Ngày 1 của hành trình Nha Trang - Biển Nhũ Tiên - I Resort - Vinwonders sẽ bắt đầu bằng chuyến bay từ TP.HCM đến Nha Trang. Sau khi đến sân bay Cam Ranh, xe và hướng dẫn viên sẽ đón đoàn và đưa đi tham quan Tháp Bà Ponagar, Làng Yến Mai Sinh. Buổi tối, du khách có thể tự do khám phá phố biển Nha Trang hoặc tham gia chương trình biểu diễn nghệ thuật."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Nha Trang - Biển Nhũ Tiên - I Resort - Vinwonders",
+    "category": "Tour_TrongNuoc_TourMienTrung",
+    "emotion": "bực bội",
+    "user_question": "Ngày 2 có những hoạt động gì?",
+    "concierge_answer": "Ngày 2 của hành trình, du khách sẽ tham quan Biển Nhũ Tiên, một bãi biển hoang sơ và thơ mộng. Buổi chiều, du khách có thể lựa chọn tham quan Vinwonders Nha Trang hoặc trải nghiệm hành trình ăn tối với tiệc cocktail và ngắm mặt trời lặn trên du thuyền Emperor Nha Trang."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Lot 163 Suites at Kuala Lumpur City Centre",
+    "category": "khach-san\\Kuala Lumpur",
+    "emotion": "Sợ hãi",
+    "user_question": "Tôi đang rất sợ hãi, tôi nghe nói rằng tình hình dịch bệnh đang rất phức tạp. Vậy tình hình dịch bệnh gần Lot 163 Suites at Kuala Lumpur City Centre như thế nào?",
+    "concierge_answer": "Tôi hiểu nỗi lo lắng của bạn. Theo thông tin tôi có được, tình hình dịch bệnh gần Lot 163 Suites at Kuala Lumpur City Centre hiện đang được kiểm soát tốt. Tuy nhiên, để đảm bảo an toàn, bạn nên thường xuyên cập nhật thông tin từ các nguồn chính thống và tuân thủ các biện pháp phòng ngừa dịch bệnh."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Lot 163 Suites at Kuala Lumpur City Centre",
+    "category": "khach-san\\Kuala Lumpur",
+    "emotion": "Mất lòng tin",
+    "user_question": "Tôi nghe nói rằng dịch vụ y tế ở Malaysia không tốt. Nếu tôi chẳng may bị ốm thì sao?",
+    "concierge_answer": "Tôi hiểu mối lo ngại của bạn. Tuy nhiên, theo thông tin tôi có được, dịch vụ y tế ở Malaysia nói chung là tốt và có thể đáp ứng nhu cầu của du khách nước ngoài. Nếu bạn có bất kỳ vấn đề sức khỏe nào trong thời gian lưu trú tại Lot 163 Suites at Kuala Lumpur City Centre, bạn có thể liên hệ với lễ tân khách sạn để được hỗ trợ."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Du lịch Đà Lạt View - Thiền Viện Trúc Lâm - QUÊ Garden - Kim Ngân Hills Resort từ Tp.HCM",
+    "category": "tour-trong-nuoc",
+    "emotion": "Vui vẻ",
+    "user_question": "Chào bạn. Mình muốn tìm hiểu về tour Du lịch Đà Lạt View - Thiền Viện Trúc Lâm - QUÊ Garden - Kim Ngân Hills Resort từ Tp.HCM.",
+    "concierge_answer": "Chào bạn, cảm ơn bạn đã liên hệ với chúng tôi. Bạn muốn biết thông tin gì về tour du lịch này?"
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Du lịch Đà Lạt View - Thiền Viện Trúc Lâm - QUÊ Garden - Kim Ngân Hills Resort từ Tp.HCM",
+    "category": "tour-trong-nuoc",
+    "emotion": "Vui vẻ",
+    "user_question": "Giá tour bao nhiêu bạn ơi?",
+    "concierge_answer": "Giá tour tùy thuộc vào thời gian khởi hành và số lượng người tham gia. Bạn có thể cung cấp cho tôi thông tin này để tôi báo giá chính xác cho bạn."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Du lịch Tết nguyên đán 2018 Nha Trang - Đảo Bình Hưng giá tiết kiệm",
+    "category": "tour-trong-nuoc",
+    "emotion": "Bình thường",
+    "user_question": "Tôi muốn biết yêu cầu về hồ sơ và giấy tờ cần thiết để đặt tour du lịch Tết nguyên đán 2018 Nha Trang - Đảo Bình Hưng giá tiết kiệm này.",
+    "concierge_answer": "Để đặt tour du lịch Tết nguyên đán 2018 Nha Trang - Đảo Bình Hưng giá tiết kiệm, bạn cần cung cấp các giấy tờ sau:\\\\n- CMND/CCCD/Hộ chiếu photo.\\\\n- Giấy khai sinh photo (đối với trẻ em).\\\\n- Ảnh thẻ 4x6 (2 tấm).\\\\n- Sổ hộ khẩu photo (đối với khách hàng là trẻ em đi cùng bố mẹ)."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Du lịch Tết nguyên đán 2018 Nha Trang - Đảo Bình Hưng giá tiết kiệm",
+    "category": "tour-trong-nuoc",
+    "emotion": "Bình thường",
+    "user_question": "Tôi muốn biết hoạt động phù hợp cho trẻ em trong tour du lịch Tết nguyên đán 2018 Nha Trang - Đảo Bình Hưng giá tiết kiệm là gì?",
+    "concierge_answer": "Trong tour du lịch Tết nguyên đán 2018 Nha Trang - Đảo Bình Hưng giá tiết kiệm, có một số hoạt động phù hợp cho trẻ em như:\\\\n- Tham quan Tháp Bà Ponagar.\\\\n- Chùa Long Sơn.\\\\n- Nhà thờ đá.\\\\n- Vinpearl Land.\\\\n- Đảo Bình Hưng.\\\\n- Vườn nho ông Ba Mọi."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Parc 3 Premier Suites Kuala Lumpur",
+    "category": "Tour_Hotel_NuocNgoai_KualaLumpur",
+    "emotion": "Chấp nhận",
+    "user_question": "Tôi muốn tìm hiểu về loại chỗ ở và loại hình du lịch của sản phẩm du lịch Parc 3 Premier Suites Kuala Lumpur.",
+    "concierge_answer": "Parc 3 Premier Suites Kuala Lumpur là khách sạn 4 sao nằm tại Kuala Lumpur, Malaysia. Khách sạn cung cấp nhiều loại phòng khác nhau, từ phòng tiêu chuẩn đến phòng suite. Khách sạn cũng có nhiều tiện nghi, bao gồm hồ bơi, phòng tập thể dục, nhà hàng và quán bar."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Parc 3 Premier Suites Kuala Lumpur",
+    "category": "Tour_Hotel_NuocNgoai_KualaLumpur",
+    "emotion": "Chấp nhận",
+    "user_question": "Khách sạn có những loại phòng nào?",
+    "concierge_answer": "Khách sạn có các loại phòng sau: phòng tiêu chuẩn, phòng superior, phòng deluxe, phòng executive và phòng suite."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Centro One Patong",
+    "category": "Tour_Hotel_NuocNgoai_Phuket",
+    "emotion": "Sợ hãi",
+    "user_question": "Tôi đang rất sợ không biết chính sách hoàn tiền của Centro One Patong như thế nào?",
+    "concierge_answer": "Bạn đừng lo lắng, tôi sẽ giải đáp thắc mắc của bạn. Chính sách hoàn tiền của Centro One Patong được quy định rõ ràng và luôn đảm bảo quyền lợi của khách hàng. Bạn có thể hoàn tiền 100% nếu hủy phòng trước 14 ngày so với ngày nhận phòng. Nếu hủy phòng trong vòng 7-14 ngày trước ngày nhận phòng, bạn sẽ được hoàn lại 50% tiền phòng. Trong trường hợp hủy phòng muộn hơn, bạn sẽ không được hoàn lại tiền."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Centro One Patong",
+    "category": "Tour_Hotel_NuocNgoai_Phuket",
+    "emotion": "Ngạc nhiên",
+    "user_question": "Tôi thực sự ngạc nhiên vì chính sách hoàn tiền của Centro One Patong lại tốt như vậy.",
+    "concierge_answer": "Tôi rất vui vì bạn hài lòng với chính sách hoàn tiền của Centro One Patong. Chúng tôi luôn cố gắng mang đến cho khách hàng những dịch vụ tốt nhất và chính sách hoàn tiền này là một minh chứng cho điều đó."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Perolas Villas Resort Powered by ASTON",
+    "category": "Tour_Hotel_TrongNuoc_PhanThiet",
+    "emotion": "Hào hứng",
+    "user_question": "Xin chào! Tôi muốn biết nơi này giao tiếp bằng ngôn ngữ chính thức nào?",
+    "concierge_answer": "Xin chào bạn! Perolas Villas Resort Powered by ASTON giao tiếp bằng tiếng Anh và tiếng Việt."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Perolas Villas Resort Powered by ASTON",
+    "category": "Tour_Hotel_TrongNuoc_PhanThiet",
+    "emotion": "Hài lòng",
+    "user_question": "Cảm ơn bạn! Vậy loại chỗ ở tại đây là gì?",
+    "concierge_answer": "Perolas Villas Resort Powered by ASTON cung cấp nhiều loại chỗ ở, bao gồm biệt thự, phòng suite và phòng tiêu chuẩn."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Thanh Nhung Hotel Danang",
+    "category": "tour-trong-nuoc/khach-san-da-nang",
+    "emotion": "Vui vẻ",
+    "user_question": "Chào bạn, mình thấy có 1 khách sạn là Thanh Nhung Hotel Danang khá phù hợp với lịch trình của mình, bạn có thể cho mình biết dịch vụ của khách sạn có gồm bữa ăn sáng không?",
+    "concierge_answer": "Chào bạn, cảm ơn bạn đã quan tâm đến Thanh Nhung Hotel Danang. Vâng, dịch vụ của khách sạn có bao gồm bữa sáng miễn phí cho khách lưu trú."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Thanh Nhung Hotel Danang",
+    "category": "tour-trong-nuoc/khach-san-da-nang",
+    "emotion": "Bình thường",
+    "user_question": "Thế còn hướng dẫn viên thì sao, khách sạn có cung cấp dịch vụ hướng dẫn viên không?",
+    "concierge_answer": "Rất tiếc, khách sạn không cung cấp dịch vụ hướng dẫn viên. Tuy nhiên, bạn có thể đặt dịch vụ hướng dẫn viên riêng bên ngoài nếu cần."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Sun World Fansipan Legend tại Sapa",
+    "category": "Điểm Tham Quan/Sa Pa",
+    "emotion": "Yên tâm",
+    "user_question": "Tôi có thể đưa trẻ em đi tham quan được không?",
+    "concierge_answer": "Hoạt động tại Sun World Fansipan Legend rất phù hợp cho trẻ em, bạn có thể mua vé tàu hỏa leo núi Đỗ Quyên ngắm cảnh thiên nhiên, thay vì leo bộ đến đỉnh Fansipan; chụp hình tại các điểm du lịch nổi tiếng hay cùng nhau dùng bữa tại nhà hàng Hải Cảng,..."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Sun World Fansipan Legend tại Sapa",
+    "category": "Điểm Tham Quan/Sa Pa",
+    "emotion": "Dũng cảm",
+    "user_question": "Nếu tôi đi cùng với trẻ nhỏ, có những loại chỗ ở nào phù hợp?",
+    "concierge_answer": "Rất tiếc, tôi không có thông tin về loại chỗ ở nào phù hợp cho trẻ nhỏ tại Sun World Fansipan Legend."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Roseland Sweet Hotel & Spa",
+    "category": "Tour_Hotel_TrongNuoc_TPHCM",
+    "emotion": "mất lòng tin",
+    "user_question": "Tôi thấy trên mạng có nhiều bình luận tiêu cực về khách sạn này. Tôi không biết là có đúng không?",
+    "concierge_answer": "Tôi hiểu rằng bạn đang lo lắng về mức độ an toàn của Roseland Sweet Hotel & Spa. Tôi muốn đảm bảo với bạn rằng khách sạn này đã được đánh giá cao về mức độ an toàn và chất lượng dịch vụ. Khách sạn có đội ngũ nhân viên chuyên nghiệp, luôn sẵn sàng hỗ trợ khách hàng 24/7. Ngoài ra, khách sạn còn có hệ thống an ninh nghiêm ngặt, đảm bảo an toàn cho khách hàng trong suốt thời gian lưu trú."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Roseland Sweet Hotel & Spa",
+    "category": "Tour_Hotel_TrongNuoc_TPHCM",
+    "emotion": "vui vẻ",
+    "user_question": "Tôi thấy lịch khởi hành của tour không phù hợp với tôi. Tôi muốn biết là có thể thay đổi lịch khởi hành được không?",
+    "concierge_answer": "Tôi rất tiếc vì lịch khởi hành của tour không phù hợp với bạn. Tuy nhiên, bạn có thể liên hệ với bộ phận chăm sóc khách hàng của chúng tôi để xem xét khả năng thay đổi lịch khởi hành. Chúng tôi sẽ cố gắng hết sức để đáp ứng nhu cầu của bạn."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Oops! An Error Occurred",
+    "category": "tour-nuoc-ngoai",
+    "emotion": "May mắn",
+    "user_question": "Bạn ơi, thời gian thanh toán cho tour du lịch Đài Loan là như thế nào?",
+    "concierge_answer": "Cảm ơn bạn đã quan tâm đến tour du lịch Đài Loan của chúng tôi. Thời gian thanh toán cho tour này như sau:"
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Oops! An Error Occurred",
+    "category": "tour-nuoc-ngoai",
+    "emotion": "Ngạc nhiên",
+    "user_question": "Ồ, vậy hình thức thanh toán cho tour du lịch Đài Loan là gì vậy?",
+    "concierge_answer": "Rất vui khi được bạn hỏi về hình thức thanh toán cho tour du lịch Đài Loan. Chúng tôi hiện hỗ trợ các hình thức thanh toán sau:"
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "BUKIT SUITES VILLA 1",
+    "category": "Tour_Hotel_NuocNgoai_Bali",
+    "emotion": "từ chối",
+    "user_question": "Tôi không thích đi tour, tôi muốn đặt vé máy bay sang Bali tự đi.",
+    "concierge_answer": "Rất tiếc, chúng tôi không cung cấp dịch vụ đặt vé máy bay. Bạn có thể thử liên hệ với các hãng hàng không hoặc các trang web đặt vé máy bay trực tuyến."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "BUKIT SUITES VILLA 1",
+    "category": "Tour_Hotel_NuocNgoai_Bali",
+    "emotion": "trung lập",
+    "user_question": "Tôi muốn đi nghỉ dưỡng ở Bali, bạn có thể giới thiệu cho tôi một số villa không?",
+    "concierge_answer": "Chúng tôi có rất nhiều lựa chọn villa ở Bali. Bạn có thể tham khảo một số villa sau: Villa The Edge, Villa Kubu, Villa Kayu Manis, Villa Seminyak, Villa The Mulia."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Holi Beach Hotel & Apartments",
+    "category": "Tour_Hotel_TrongNuoc_NhaTrang",
+    "emotion": "Bình thường",
+    "user_question": "Nói cho tôi biết thời tiết ở Nha Trang vào tháng 8 như thế nào?",
+    "concierge_answer": "Nha Trang có khí hậu nhiệt đới gió mùa, tháng 8 là tháng mùa hè nên thời tiết ở đây thường nóng ẩm, nhiệt độ trung bình khoảng 27-30 độ C. Tuy nhiên, Nha Trang cũng thường xuyên có mưa nên bạn nhớ mang theo ô hoặc áo mưa khi đi du lịch vào thời điểm này nhé!"
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Holi Beach Hotel & Apartments",
+    "category": "Tour_Hotel_TrongNuoc_NhaTrang",
+    "emotion": "Bình thường",
+    "user_question": "Vậy ngôn ngữ chính thức để giao tiếp tại Holi Beach Hotel & Apartments là gì?",
+    "concierge_answer": "Ngôn ngữ chính thức để giao tiếp tại Holi Beach Hotel & Apartments là tiếng Việt. Tuy nhiên, nhân viên ở đây cũng có thể giao tiếp bằng tiếng Anh và một số ngôn ngữ khác."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Samantan Hotel at Nimman",
+    "category": "Tour_Hotel_NuocNgoai_ChiangMai",
+    "emotion": "hạnh phúc",
+    "user_question": "Tôi đang rất hạnh phúc khi được biết đến Samantan Hotel at Nimman. Tôi có thể biết thêm thông tin về các biện pháp phòng ngừa dịch bệnh của khách sạn không?",
+    "concierge_answer": "Thật tuyệt vời khi bạn cảm thấy hạnh phúc về Samantan Hotel at Nimman. Về các biện pháp phòng ngừa dịch bệnh, khách sạn có thực hiện nhiều biện pháp để đảm bảo an toàn cho khách hàng, bao gồm vệ sinh thường xuyên, kiểm tra nhiệt độ và tuân thủ các quy định của chính quyền địa phương."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Samantan Hotel at Nimman",
+    "category": "Tour_Hotel_NuocNgoai_ChiangMai",
+    "emotion": "may mắn",
+    "user_question": "Tôi cảm thấy may mắn khi biết rằng Samantan Hotel at Nimman có nhiều biện pháp phòng ngừa dịch bệnh như vậy. Tôi muốn biết thêm về các loại phòng của khách sạn.",
+    "concierge_answer": "Thật tuyệt khi bạn cảm thấy may mắn về các biện pháp phòng ngừa dịch bệnh của Samantan Hotel at Nimman. Khách sạn có nhiều loại phòng khác nhau để đáp ứng nhu cầu của khách hàng, bao gồm phòng đơn, phòng đôi, phòng gia đình và phòng suite. Mỗi phòng đều được trang bị đầy đủ tiện nghi hiện đại và được thiết kế theo phong cách trang nhã."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "The Seen House",
+    "category": "khach-san\\Đà Lạt",
+    "emotion": "Ngạc nhiên",
+    "user_question": "Ồ! The Seen House có những hoạt động giải trí nào?",
+    "concierge_answer": "The Seen House cung cấp cho bạn các hoạt động giải trí như: cho thuê xe máy, xe đạp, đưa đón khách sân bay."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "The Seen House",
+    "category": "khach-san\\Đà Lạt",
+    "emotion": "Cam chịu",
+    "user_question": "Tôi muốn biết thêm về các nhà hàng gần The Seen House.",
+    "concierge_answer": "Gần The Seen House có các nhà hàng như: Cà phê Chồn & Xe Cổ, Đào Nguyên Quán, The Deer - Coffee and Bistro."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Đà Nẵng - Huế - Đầm Lập An - La Vang - Động Phong Nha & Thiên Đường - KDL Bà Nà - Cầu Vàng -Sơn Trà - Hội An - Đà Nẵng (Khách sạn 4* trọn tour)",
+    "category": "Tour_TrongNuoc_TourMienTrung",
+    "emotion": "Cam chịu",
+    "user_question": "Tôi muốn biết ngày 3 của tour Đà Nẵng - Huế - Đầm Lập An - La Vang - Động Phong Nha & Thiên Đường - KDL Bà Nà - Cầu Vàng -Sơn Trà - Hội An - Đà Nẵng (Khách sạn 4* trọn tour)",
+    "concierge_answer": "Ngày 3 của tour Đà Nẵng - Huế - Đầm Lập An - La Vang - Động Phong Nha & Thiên Đường - KDL Bà Nà - Cầu Vàng -Sơn Trà - Hội An - Đà Nẵng (Khách sạn 4* trọn tour), đoàn sẽ khởi hành về Quảng Bình, trên đường đi dừng tham quan Thành cổ Quảng Trị, Thánh địa La Vang, Nghỉ chân, tham quan Lucky Pearl, Bán đảo Sơn Trà và viếng Chùa Linh Ứng."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Đà Nẵng - Huế - Đầm Lập An - La Vang - Động Phong Nha & Thiên Đường - KDL Bà Nà - Cầu Vàng -Sơn Trà - Hội An - Đà Nẵng (Khách sạn 4* trọn tour)",
+    "category": "Tour_TrongNuoc_TourMienTrung",
+    "emotion": "Cam chịu",
+    "user_question": "Tôi muốn biết giá của tour Đà Nẵng - Huế - Đầm Lập An - La Vang - Động Phong Nha & Thiên Đường - KDL Bà Nà - Cầu Vàng -Sơn Trà - Hội An - Đà Nẵng (Khách sạn 4* trọn tour) là bao nhiêu?",
+    "concierge_answer": "Giá của tour Đà Nẵng - Huế - Đầm Lập An - La Vang - Động Phong Nha & Thiên Đường - KDL Bà Nà - Cầu Vàng -Sơn Trà - Hội An - Đà Nẵng (Khách sạn 4* trọn tour) là 6,990,000₫/ khách."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Vé máy bay đi Vinh giá tốt từ Tp.HCM",
+    "category": "ve-may-bay",
+    "emotion": "Yên tâm",
+    "user_question": "Tôi muốn biết thêm thông tin về chuyến bay khởi hành từ Sài Gòn đi Vinh.",
+    "concierge_answer": "Lịch khởi hành cho chuyến bay từ Sài Gòn đi Vinh là 10:50 và đến Vinh vào 12:35."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Vé máy bay đi Vinh giá tốt từ Tp.HCM",
+    "category": "ve-may-bay",
+    "emotion": "Sợ hãi",
+    "user_question": "Tôi có thể tham quan những địa điểm nào ở Vinh?",
+    "concierge_answer": "Rất tiếc, tôi không có thông tin về các địa điểm tham quan ở Vinh."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Siêu Sale 🔥 Nhật Bản: Tokyo - Núi Phú Sĩ - Oshino Hakkai - Nagano - Obara - Công viên Hamamatsu - Vịnh Odaiba - Narita ( 3 đêm khách sạn) | Ngắm hoa anh đào mùa thu | Thu bên nhau",
+    "category": "Tour_NuocNgoai_TourChauA",
+    "emotion": "Hạnh phúc",
+    "user_question": "Chào bạn, mình muốn biết sản phẩm du lịch Siêu Sale Nhật Bản: Tokyo - Núi Phú Sĩ - Oshino Hakkai - Nagano - Obara - Công viên Hamamatsu - Vịnh Odaiba - Narita ( 3 đêm khách sạn) | Ngắm hoa anh đào mùa thu | Thu bên nhau sử dụng phương tiện di chuyển nào?",
+    "concierge_answer": "Xin chào bạn, sản phẩm du lịch Siêu Sale Nhật Bản: Tokyo - Núi Phú Sĩ - Oshino Hakkai - Nagano - Obara - Công viên Hamamatsu - Vịnh Odaiba - Narita ( 3 đêm khách sạn) | Ngắm hoa anh đào mùa thu | Thu bên nhau sử dụng phương tiện di chuyển là máy bay và xe du lịch."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Siêu Sale 🔥 Nhật Bản: Tokyo - Núi Phú Sĩ - Oshino Hakkai - Nagano - Obara - Công viên Hamamatsu - Vịnh Odaiba - Narita ( 3 đêm khách sạn) | Ngắm hoa anh đào mùa thu | Thu bên nhau",
+    "category": "Tour_NuocNgoai_TourChauA",
+    "emotion": "Hạnh phúc",
+    "user_question": "Điểm tham quan đầu tiên của lịch trình là ở đâu?",
+    "concierge_answer": "Điểm tham quan đầu tiên của lịch trình là Núi Phú Sĩ, biểu tượng của đất nước mặt trời mọc, được công nhận là di sản văn hóa thế giới."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Villa Sanpakoi",
+    "category": "Tour_Hotel_NuocNgoai_ChiangMai",
+    "emotion": "vui vẻ",
+    "user_question": "Xin chào, tôi muốn biết thêm thông tin về Villa Sanpakoi ở Chiang Mai, Thái Lan.",
+    "concierge_answer": "Chào bạn, cảm ơn bạn đã quan tâm đến Villa Sanpakoi. Bạn muốn biết thông tin gì về khách sạn này?"
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Villa Sanpakoi",
+    "category": "Tour_Hotel_NuocNgoai_ChiangMai",
+    "emotion": "vui vẻ",
+    "user_question": "Tôi muốn biết khách sạn này có những tiện nghi và dịch vụ gì?",
+    "concierge_answer": "Villa Sanpakoi cung cấp nhiều tiện nghi và dịch vụ tuyệt vời cho du khách, bao gồm hồ bơi ngoài trời, nhà hàng phục vụ bữa sáng, WiFi miễn phí, dịch vụ giặt ủi và dịch vụ lưu trữ hành lý."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "The Canda Villas & Living Lembongan",
+    "category": "Tour_Hotel_NuocNgoai_Bali",
+    "emotion": "Yên tâm",
+    "user_question": "Giá cả cho một đêm tại The Canda Villas & Living Lembongan là bao nhiêu?",
+    "concierge_answer": "Giá phòng mỗi đêm tại The Canda Villas & Living Lembongan từ 521.961 VND."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "The Canda Villas & Living Lembongan",
+    "category": "Tour_Hotel_NuocNgoai_Bali",
+    "emotion": "Ngạc nhiên",
+    "user_question": "Ồ, rẻ thế cơ à. Vậy đồ đạc cá nhân có được mang vào không?",
+    "concierge_answer": "Theo thông tin tôi có, The Canda Villas & Living Lembongan có cho phép mang đồ đạc cá nhân vào."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "",
+    "category": "khach-san\\Đà Lạt",
+    "emotion": "Buồn",
+    "user_question": "Mình thấy thời tiết Đà Lạt dạo này mưa nhiều quá, mình đặt tour Villa Tina Hoa Hồng mà giờ lo quá không biết đi được không?",
+    "concierge_answer": "Bạn đừng lo lắng quá, thời tiết Đà Lạt dù có mưa nhưng vẫn rất đẹp, bạn có thể tận hưởng một không khí se lạnh, lãng mạn bên người thân và bạn bè."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "",
+    "category": "khach-san\\Đà Lạt",
+    "emotion": "Ngạc nhiên",
+    "user_question": "Vậy nếu thời tiết xấu quá thì mình có thể hủy tour không?",
+    "concierge_answer": "Theo chính sách của Villa Tina Hoa Hồng, bạn có thể hủy tour miễn phí trước 7 ngày khởi hành. Sau thời gian này, bạn sẽ phải chịu phí hủy tour là 50% tổng giá trị tour."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Tay Hai Hotel",
+    "category": "Tour_Hotel_TrongNuoc_DaNang",
+    "emotion": "Yên tâm",
+    "user_question": "Tôi muốn biết thông tin về các hoạt động giải trí và mua sắm của khách sạn Tay Hai Hotel.",
+    "concierge_answer": "Tay Hai Hotel có cung cấp các hoạt động giải trí và mua sắm như thế nào ạ?"
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Tay Hai Hotel",
+    "category": "Tour_Hotel_TrongNuoc_DaNang",
+    "emotion": "Mất lòng tin",
+    "user_question": "Khách sạn có cung cấp dịch vụ đưa đón sân bay không?",
+    "concierge_answer": "Xin lỗi, khách sạn Tay Hai Hotel không cung cấp dịch vụ đưa đón sân bay."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Galaxy Hotel",
+    "category": "Tour_Hotel_TrongNuoc_TPHCM",
+    "emotion": "Hạnh phúc",
+    "user_question": "Chào bạn, mình muốn hỏi thông tin về những hoạt động phù hợp cho trẻ em khi đến Galaxy Hotel.",
+    "concierge_answer": "Chào bạn, cảm ơn bạn đã quan tâm đến Galaxy Hotel. Khách sạn chúng tôi có rất nhiều hoạt động phù hợp cho trẻ em, chẳng hạn như câu lạc bộ trẻ em với nhiều trò chơi và hoạt động thú vị, hồ bơi riêng cho trẻ em và khu vui chơi ngoài trời."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Galaxy Hotel",
+    "category": "Tour_Hotel_TrongNuoc_TPHCM",
+    "emotion": "Xúc động",
+    "user_question": "Galaxy Hotel có thời gian tự do tham quan là bao lâu?",
+    "concierge_answer": "Galaxy Hotel không có thời gian tự do tham quan cụ thể, bạn có thể tự do tham quan bất cứ lúc nào trong thời gian lưu trú tại khách sạn."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "La Seine City Resort, Chiang Mai",
+    "category": "Tour_Hotel_NuocNgoai_ChiangMai",
+    "emotion": "tò mò",
+    "user_question": "Xin chào, tôi muốn biết thêm thông tin về tour La Seine City Resort, Chiang Mai. Tour này có bao gồm bữa ăn không?",
+    "concierge_answer": "Chào bạn, cảm ơn bạn đã quan tâm đến tour La Seine City Resort, Chiang Mai. Về câu hỏi của bạn, tour này có bao gồm bữa ăn sáng hàng ngày tại khách sạn."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "La Seine City Resort, Chiang Mai",
+    "category": "Tour_Hotel_NuocNgoai_ChiangMai",
+    "emotion": "hài lòng",
+    "user_question": "Ngoài bữa sáng, tour còn bao gồm những bữa ăn nào khác không?",
+    "concierge_answer": "Không, tour chỉ bao gồm bữa sáng tại khách sạn. Các bữa ăn khác, bạn có thể tự túc hoặc sử dụng dịch vụ ăn uống tại khách sạn với chi phí riêng."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Foodtourgraphy: Tour Nhiếp Ảnh Khu Chợ Ẩm Thực Lau Pa Sat Hawker | Singapore",
+    "category": "ve-vui-choi/Tour và trải nghiệm",
+    "emotion": "Không chấp nhận",
+    "user_question": "Tôi muốn biết độ tuổi phù hợp cho tour du lịch này là bao nhiêu?",
+    "concierge_answer": "Tour ẩm thực nhiếp ảnh này không giới hạn độ tuổi, phù hợp cho mọi lứa tuổi."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Foodtourgraphy: Tour Nhiếp Ảnh Khu Chợ Ẩm Thực Lau Pa Sat Hawker | Singapore",
+    "category": "ve-vui-choi/Tour và trải nghiệm",
+    "emotion": "Sợ hãi",
+    "user_question": "Tôi sợ rằng tour du lịch này quá mạo hiểm và nguy hiểm cho gia đình tôi, đặc biệt là con nhỏ của tôi.",
+    "concierge_answer": "Tour này không có hoạt động mạo hiểm hay nguy hiểm nào. Đây là tour đi bộ nhẹ nhàng và an toàn, phù hợp cho cả gia đình."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Bed@Town Hostel",
+    "category": "Tour_Hotel_NuocNgoai_Bangkok",
+    "emotion": "Bình thường",
+    "user_question": "Cho mình hỏi số lượng người tham gia tối đa tại Bed@Town Hostel là bao nhiêu ạ?",
+    "concierge_answer": "Bed@Town Hostel không giới hạn số lượng người tham gia."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Bed@Town Hostel",
+    "category": "Tour_Hotel_NuocNgoai_Bangkok",
+    "emotion": "Bình thường",
+    "user_question": "Thời tiết tại Bed@Town Hostel vào tháng 8 như thế nào?",
+    "concierge_answer": "Tháng 8 tại Bed@Town Hostel có nhiệt độ trung bình từ 25 đến 35 độ C, độ ẩm cao và có thể có mưa."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "December",
+    "category": "Tour_Hotel_TrongNuoc_NhaTrang",
+    "emotion": "Mất lòng tin",
+    "user_question": "Tôi có hứng thú với tour December, nhưng tôi không thấy thông tin gì về dịch vụ bao gồm. Tôi có được biết thêm thông tin về bữa ăn, hướng dẫn viên và bảo hiểm du lịch không?",
+    "concierge_answer": "Tôi rất tiếc vì đã không cung cấp đầy đủ thông tin về dịch vụ bao gồm trong tour December. Dịch vụ bao gồm bữa sáng hàng ngày, hướng dẫn viên tiếng Anh và bảo hiểm du lịch cơ bản."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "December",
+    "category": "Tour_Hotel_TrongNuoc_NhaTrang",
+    "emotion": "Vui vẻ",
+    "user_question": "Ồ, vậy thì tốt quá! Tôi rất vui khi biết rằng tour này có bao gồm bữa sáng, hướng dẫn viên và bảo hiểm du lịch. Điều đó giúp tôi yên tâm hơn rất nhiều.",
+    "concierge_answer": "Tôi rất vui vì bạn hài lòng với dịch vụ bao gồm của tour December. Chúng tôi luôn cố gắng cung cấp cho khách hàng những dịch vụ tốt nhất để đảm bảo họ có một chuyến đi thoải mái và đáng nhớ."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Seoul Garden Hotel",
+    "category": "Tour_Hotel_NuocNgoai_Seoul",
+    "emotion": "lo lắng",
+    "user_question": "Tôi muốn biết chính sách về hành lý của Seoul Garden Hotel.",
+    "concierge_answer": "Seoul Garden Hotel cho phép mỗi khách hàng mang theo 20 kg hành lý ký gửi và 7 kg hành lý xách tay."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Seoul Garden Hotel",
+    "category": "Tour_Hotel_NuocNgoai_Seoul",
+    "emotion": "lo lắng",
+    "user_question": "Tôi có thể mang thêm hành lý không?",
+    "concierge_answer": "Có, bạn có thể mang thêm hành lý nhưng sẽ phải trả thêm phí."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Khu nghỉ dưỡng Ocean Dunes Phan Thiết",
+    "category": "tour-trong-nuoc/khach-san-phan-thiet",
+    "emotion": "Yên tâm",
+    "user_question": "Tôi muốn biết thêm thông tin về thời gian tự do tham quan và phương tiện di chuyển của Khu nghỉ dưỡng Ocean Dunes Phan Thiết.",
+    "concierge_answer": "Xin chào! Cảm ơn bạn đã quan tâm đến Khu nghỉ dưỡng Ocean Dunes Phan Thiết. Về thời gian tự do tham quan, bạn có thể tự do tham quan các địa điểm du lịch nổi tiếng tại Phan Thiết như Tháp Chàm Poshanư, Công viên Circus Land, Hòn Rơm, Bàu Trắng - Bàu Sen và Hải đăng Kê Gà. Về phương tiện di chuyển, bạn có thể lựa chọn đi tàu, xe khách hoặc ô tô cá nhân. Nếu bạn đi tàu, bạn có thể bắt các chuyến tàu SPT1, SPT2, SPT3, SPT4 từ ga Sài Gòn đến ga Phan Thiết. Nếu bạn đi xe khách, bạn có thể lựa chọn các hãng xe như G5 Car, Phương Trang hoặc Sinh Cafe. Nếu bạn đi ô tô cá nhân, bạn có thể đi qua cao tốc Dầu Giây - Phan Thiết."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Khu nghỉ dưỡng Ocean Dunes Phan Thiết",
+    "category": "tour-trong-nuoc/khach-san-phan-thiet",
+    "emotion": "Bình thường",
+    "user_question": "Tôi có thể đi tàu từ Hà Nội đến Phan Thiết không?",
+    "concierge_answer": "Rất tiếc, bạn không thể đi tàu từ Hà Nội đến Phan Thiết. Bạn chỉ có thể đi tàu từ ga Sài Gòn đến ga Phan Thiết."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Hà Nội - Hạ Long - Yên Tử - Ninh Bình - Bái Đính - Tràng An (Khách sạn 4 sao)",
+    "category": "Tour_TrongNuoc_TourMienBac",
+    "emotion": "Chấp nhận",
+    "user_question": "Tôi muốn biết thông tin về hướng dẫn viên trong tour Hà Nội - Hạ Long - Yên Tử - Ninh Bình - Bái Đính - Tràng An (Khách sạn 4 sao) này.",
+    "concierge_answer": "Hướng dẫn viên trong tour này là những người giàu kinh nghiệm, am hiểu sâu sắc về văn hóa, lịch sử và địa lý của các điểm đến. Họ sẽ đồng hành cùng du khách trong suốt hành trình, cung cấp thông tin chi tiết về các địa điểm tham quan, giải đáp mọi thắc mắc của du khách và đảm bảo sự an toàn, thoải mái cho du khách."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Hà Nội - Hạ Long - Yên Tử - Ninh Bình - Bái Đính - Tràng An (Khách sạn 4 sao)",
+    "category": "Tour_TrongNuoc_TourMienBac",
+    "emotion": "Bực bội",
+    "user_question": "Tôi thấy giá tour này khá cao. Vậy trong tour có những dịch vụ gì được bao gồm vậy?",
+    "concierge_answer": "Giá tour bao gồm các dịch vụ sau:\\\\n- Vé máy bay khứ hồi Hà Nội - Hạ Long - Ninh Bình - Tp.HCM.\\\\n- Xe du lịch đời mới phục vụ suốt hành trình.\\\\n- Khách sạn 4 sao tiêu chuẩn quốc tế (2 người/phòng).\\\\n- Các bữa ăn theo chương trình (3 bữa chính/ngày).\\\\n- Vé tham quan các điểm du lịch theo chương trình.\\\\n- Bảo hiểm du lịch trọn gói."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Indonesia - Bali: Đền suối thiêng Tampak Siring và Sống lưng khủng long Kelingking",
+    "category": "Tour_NuocNgoai_TourChauA",
+    "emotion": "Cam chịu",
+    "user_question": "Tôi muốn biết thời tiết tại Bali vào tháng 4 là như thế nào?",
+    "concierge_answer": "Thời tiết tại Bali vào tháng 4 thường ấm áp và khô ráo, với nhiệt độ trung bình từ 24 đến 32 độ C. Tuy nhiên, cũng có thể có những cơn mưa bất chợt, vì vậy bạn nên chuẩn bị áo mưa hoặc ô."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Indonesia - Bali: Đền suối thiêng Tampak Siring và Sống lưng khủng long Kelingking",
+    "category": "Tour_NuocNgoai_TourChauA",
+    "emotion": "Không chấp nhận",
+    "user_question": "Tôi không muốn mang theo áo mưa hoặc ô. Tôi muốn biết có cách nào để tránh mưa không?",
+    "concierge_answer": "Có một số cách để tránh mưa khi đi du lịch đến Bali vào tháng 4. Bạn có thể kiểm tra dự báo thời tiết trước khi đi và tránh những ngày có khả năng mưa cao. Bạn cũng có thể mang theo một chiếc áo khoác chống nước hoặc một chiếc ô nhỏ để phòng trường hợp trời mưa."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Vipol Mui Ne Hotel & Spa",
+    "category": "Tour_Hotel_TrongNuoc_PhanThiet",
+    "emotion": "Chán nản",
+    "user_question": "Tôi muốn biết phương tiện di chuyển đến Vipol Mui Ne Hotel & Spa",
+    "concierge_answer": "Xin lỗi, tôi không có thông tin về phương tiện di chuyển đến Vipol Mui Ne Hotel & Spa. Tôi chỉ có thể cung cấp thông tin về khách sạn này."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Vipol Mui Ne Hotel & Spa",
+    "category": "Tour_Hotel_TrongNuoc_PhanThiet",
+    "emotion": "Chì chiết",
+    "user_question": "Vậy khách sạn này có chương trình giảm giá nào không?",
+    "concierge_answer": "Vipol Mui Ne Hotel & Spa hiện đang có chương trình giảm giá 15% cho khách đặt phòng trực tuyến. Chương trình này áp dụng đến hết ngày 31 tháng 12 năm 2023."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Du lịch mùa Thu Tour Nhật Bản - Tokyo - Fuji - Nagoya - Osaka từ Sài Gòn 2023",
+    "category": "tour-nuoc-ngoai",
+    "emotion": "Lo lắng",
+    "user_question": "Tôi quan tâm đến tour du lịch Nhật Bản mùa thu 2023, liệu thời tiết tại Nhật Bản vào thời điểm đó có thuận lợi cho việc tham quan không?",
+    "concierge_answer": "Thời tiết tại Nhật Bản vào mùa thu thường rất dễ chịu, với nhiệt độ trung bình từ 15 đến 25 độ C. Đây là thời điểm lý tưởng để tham quan đất nước này vì thời tiết không quá nóng cũng không quá lạnh, rất thích hợp cho các hoạt động ngoài trời. Tuy nhiên, bạn cũng nên chuẩn bị một số quần áo ấm vì nhiệt độ có thể xuống thấp vào ban đêm."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Du lịch mùa Thu Tour Nhật Bản - Tokyo - Fuji - Nagoya - Osaka từ Sài Gòn 2023",
+    "category": "tour-nuoc-ngoai",
+    "emotion": "Dũng cảm",
+    "user_question": "Tour có những địa điểm tham quan nào?",
+    "concierge_answer": "Tour du lịch Nhật Bản mùa thu 2023 sẽ đưa bạn đến những địa điểm nổi tiếng nhất của đất nước này, bao gồm: Tokyo, núi Phú Sỹ, Nagoya, Osaka và Kyoto. Bạn sẽ được tham quan các ngôi chùa cổ kính, đền thờ linh thiêng, những khu vườn xinh đẹp và những tòa nhà chọc trời hiện đại. Ngoài ra, bạn còn có cơ hội trải nghiệm văn hóa Nhật Bản thông qua các hoạt động như mặc trang phục truyền thống, thưởng thức trà đạo và tắm suối nước nóng."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Desa Di Bali Villas",
+    "category": "Tour_Hotel_NuocNgoai_Bali",
+    "emotion": "Buồn",
+    "user_question": "Mình muốn hỏi về Desa Di Bali Villas, thời gian nào thì có phòng trống?",
+    "concierge_answer": "Rất tiếc, hiện tại Desa Di Bali Villas không còn phòng trống. Bạn muốn tìm kiếm thêm các khách sạn khác không?"
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Desa Di Bali Villas",
+    "category": "Tour_Hotel_NuocNgoai_Bali",
+    "emotion": "Nhận lời",
+    "user_question": "Vậy có khách sạn nào gần đó có phòng trống không?",
+    "concierge_answer": "Có, gần Desa Di Bali Villas có một số khách sạn khác còn phòng trống, bạn muốn tôi liệt kê ra không?"
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Khách Sạn Sài Gòn Kim Liên Vinh",
+    "category": "khach-san\\Thành Phố Vinh, Nghệ An",
+    "emotion": "Lo lắng",
+    "user_question": "Tôi muốn biết thêm thông tin về lịch trình khởi hành và loại chỗ ở của sản phẩm du lịch Khách Sạn Sài Gòn Kim Liên Vinh.",
+    "concierge_answer": "Cảm ơn bạn đã quan tâm đến sản phẩm du lịch Khách Sạn Sài Gòn Kim Liên Vinh. Vui lòng cho tôi biết bạn muốn biết thông tin cụ thể về lịch trình khởi hành hay loại chỗ ở?"
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Khách Sạn Sài Gòn Kim Liên Vinh",
+    "category": "khach-san\\Thành Phố Vinh, Nghệ An",
+    "emotion": "Lo lắng",
+    "user_question": "Tôi muốn biết lịch khởi hành của chuyến đi.",
+    "concierge_answer": "Lịch khởi hành của chuyến đi Khách Sạn Sài Gòn Kim Liên Vinh thường bắt đầu từ 12:00 và kết thúc trước 12:00 ngày hôm sau. Tuy nhiên, lịch khởi hành có thể thay đổi tùy thuộc vào tình trạng phòng trống và các yếu tố khác. Vui lòng liên hệ với chúng tôi để biết thêm thông tin chi tiết."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Vivian's House - Vinhomes Ocean Park Hà Nội",
+    "category": "Tour_Hotel_TrongNuoc_HaNoi",
+    "emotion": "Vui vẻ",
+    "user_question": "Vivian's House - Vinhomes Ocean Park Hà Nội có quà lưu niệm gì đặc biệt không?",
+    "concierge_answer": "Vivian's House - Vinhomes Ocean Park Hà Nội không cung cấp thông tin về quà lưu niệm. Bạn có muốn hỏi thông tin khác không?"
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Vivian's House - Vinhomes Ocean Park Hà Nội",
+    "category": "Tour_Hotel_TrongNuoc_HaNoi",
+    "emotion": "Cam chịu",
+    "user_question": "Vivian's House - Vinhomes Ocean Park Hà Nội có hỗ trợ giao tiếp bằng tiếng Anh không?",
+    "concierge_answer": "Vivian's House - Vinhomes Ocean Park Hà Nội có hỗ trợ giao tiếp bằng tiếng Anh. Nhân viên tại đây có thể giao tiếp thành thạo bằng tiếng Anh để phục vụ du khách nước ngoài."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Ngoc Chau Hotel Phu Quoc",
+    "category": "Tour_Hotel_TrongNuoc_PhuQuoc",
+    "emotion": "Bình thường",
+    "user_question": "Tôi muốn biết thêm thông tin về các giấy tờ cần thiết khi đặt tour Ngoc Chau Hotel Phu Quoc?",
+    "concierge_answer": "Xin chào bạn, cảm ơn bạn đã quan tâm đến tour Ngoc Chau Hotel Phu Quoc. Để đặt tour này, bạn cần cung cấp các giấy tờ sau:"
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Ngoc Chau Hotel Phu Quoc",
+    "category": "Tour_Hotel_TrongNuoc_PhuQuoc",
+    "emotion": "Từ chối",
+    "user_question": "Tôi không muốn cung cấp quá nhiều giấy tờ, vậy tôi có thể đặt tour mà không cần hộ chiếu được không?",
+    "concierge_answer": "Rất tiếc, hộ chiếu là giấy tờ bắt buộc phải có khi đặt tour du lịch nước ngoài. Nếu bạn không cung cấp hộ chiếu, chúng tôi sẽ không thể tiến hành đặt tour cho bạn."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "The Orchid Hotel and Spa Kalim Bay",
+    "category": "Tour_Hotel_NuocNgoai_Phuket",
+    "emotion": "Sợ hãi",
+    "user_question": "Tôi đã đặt phòng The Orchid Hotel and Spa Kalim Bay tại Thái Lan, nhưng tôi lo ngại về thời tiết ở đó. Tôi không muốn đến nơi và phát hiện ra rằng trời mưa suốt.",
+    "concierge_answer": "Tôi hiểu sự lo lắng của bạn. Thời tiết ở Thái Lan có thể thay đổi, nhưng nhìn chung, thời tiết ở Phuket vào thời điểm bạn đi là mùa khô, với lượng mưa ít và nhiều nắng. Tuy nhiên, vẫn có khả năng có mưa rào vào buổi chiều hoặc tối."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "The Orchid Hotel and Spa Kalim Bay",
+    "category": "Tour_Hotel_NuocNgoai_Phuket",
+    "emotion": "Mất lòng tin",
+    "user_question": "Vậy còn thời gian di chuyển từ sân bay đến khách sạn thì sao? Tôi lo rằng sẽ mất nhiều thời gian để đến khách sạn và tôi sẽ mệt mỏi khi đến nơi.",
+    "concierge_answer": "Thời gian di chuyển từ sân bay quốc tế Phuket đến The Orchid Hotel and Spa Kalim Bay mất khoảng 45 phút đến 1 giờ, tùy thuộc vào tình hình giao thông. Khách sạn cách sân bay khoảng 30 km."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Đài Loan: Cao Hùng - Đài Nam - Trải nghiệm hái trái cây theo mùa - Phố cổ An Bình - Đài Trung - Đài Bắc - Long Sơn Tự",
+    "category": "Tour_NuocNgoai_TourChauA",
+    "emotion": "vui vẻ",
+    "user_question": "Tôi muốn biết mức độ an toàn của tour Đài Loan: Cao Hùng - Đài Nam - Trải nghiệm hái trái cây theo mùa - Phố cổ An Bình - Đài Trung - Đài Bắc - Long Sơn Tự này thế nào?",
+    "concierge_answer": "Cảm ơn bạn đã quan tâm đến tour Đài Loan: Cao Hùng - Đài Nam - Trải nghiệm hái trái cây theo mùa - Phố cổ An Bình - Đài Trung - Đài Bắc - Long Sơn Tự của chúng tôi. Về mức độ an toàn, bạn có thể hoàn toàn yên tâm vì chúng tôi luôn đặt sự an toàn của khách hàng lên hàng đầu. Chúng tôi luôn lựa chọn những hãng hàng không uy tín, các phương tiện di chuyển hiện đại, có bảo hiểm đầy đủ và đội ngũ hướng dẫn viên chuyên nghiệp, giàu kinh nghiệm."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Đài Loan: Cao Hùng - Đài Nam - Trải nghiệm hái trái cây theo mùa - Phố cổ An Bình - Đài Trung - Đài Bắc - Long Sơn Tự",
+    "category": "Tour_NuocNgoai_TourChauA",
+    "emotion": "vui vẻ",
+    "user_question": "Khách sạn trong tour này là loại nào?",
+    "concierge_answer": "Các khách sạn trong tour Đài Loan: Cao Hùng - Đài Nam - Trải nghiệm hái trái cây theo mùa - Phố cổ An Bình - Đài Trung - Đài Bắc - Long Sơn Tự đều là khách sạn 3 sao, đạt tiêu chuẩn quốc tế, có vị trí thuận tiện, gần các điểm tham quan và có đầy đủ tiện nghi hiện đại để phục vụ du khách."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Khách sạn Marilyn Nha Trang",
+    "category": "tour-trong-nuoc/khach-san-nha-trang",
+    "emotion": "Mất lòng tin",
+    "user_question": "Tôi không thấy tin tưởng chút nào về mức độ an toàn của dịch vụ này.",
+    "concierge_answer": "Tôi hiểu cảm giác của bạn. Chúng tôi luôn cố gắng hết sức để đảm bảo sự an toàn cho khách hàng của mình. Bạn có thể cho tôi biết cụ thể điều gì khiến bạn mất lòng tin không?"
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Khách sạn Marilyn Nha Trang",
+    "category": "tour-trong-nuoc/khach-san-nha-trang",
+    "emotion": "Mất lòng tin",
+    "user_question": "Tôi đã từng đọc một số đánh giá không tốt về dịch vụ của các bạn.",
+    "concierge_answer": "Tôi rất tiếc khi nghe điều đó. Chúng tôi luôn cố gắng cải thiện dịch vụ của mình để mang đến cho khách hàng những trải nghiệm tốt nhất. Bạn có thể cho tôi biết cụ thể những đánh giá không tốt mà bạn đã đọc là gì không?"
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "OYO 724 Hotel Madras",
+    "category": "tour-nuoc-ngoai/khach-san-kuala-lumpur",
+    "emotion": "Bực bội",
+    "user_question": "Sao tôi không thấy thông tin về hồ sơ và giấy tờ cần chuẩn bị cho chuyến đi thế?",
+    "concierge_answer": "Thông tin về hồ sơ và giấy tờ cần thiết cho chuyến đi của bạn sẽ được cung cấp trong email xác nhận đặt phòng. Nếu bạn chưa nhận được email này, vui lòng liên hệ với bộ phận chăm sóc khách hàng của chúng tôi để được hỗ trợ."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "OYO 724 Hotel Madras",
+    "category": "tour-nuoc-ngoai/khach-san-kuala-lumpur",
+    "emotion": "Buồn",
+    "user_question": "Sao lại như vậy chứ, tôi đã đọc thông tin trên website và không thấy có thông tin này.",
+    "concierge_answer": "Chúng tôi rất xin lỗi vì sự bất tiện này. Thông tin về hồ sơ và giấy tờ cần thiết cho chuyến đi thường được cung cấp trong email xác nhận đặt phòng để đảm bảo tính bảo mật và chính xác của thông tin. Nếu bạn vẫn chưa nhận được email này, vui lòng liên hệ với bộ phận chăm sóc khách hàng của chúng tôi để được hỗ trợ."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Maple Leaf Hotel & Apartment",
+    "category": "Tour_Hotel_TrongNuoc_NhaTrang",
+    "emotion": "Bực bội",
+    "user_question": "Sao bên bạn không nói rõ hơn về các dịch vụ đi kèm? Tôi muốn biết chi tiết hơn về bữa ăn, hướng dẫn viên, bảo hiểm du lịch và thời gian tự do tham quan.",
+    "concierge_answer": "Chúng tôi cung cấp bữa sáng miễn phí hàng ngày, hướng dẫn viên thông thạo tiếng Anh và bảo hiểm du lịch toàn diện. Thời gian tự do tham quan tùy thuộc vào lịch trình của bạn."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Maple Leaf Hotel & Apartment",
+    "category": "Tour_Hotel_TrongNuoc_NhaTrang",
+    "emotion": "Mất kiên nhẫn",
+    "user_question": "Thế còn bữa trưa và bữa tối thì sao? Chúng có được bao gồm không?",
+    "concierge_answer": "Bữa trưa và bữa tối không được bao gồm trong giá phòng. Tuy nhiên, chúng tôi có nhà hàng phục vụ nhiều món ăn địa phương và quốc tế với giá cả phải chăng."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Truong Thinh Hotel Phu Nhuan",
+    "category": "Tour_Hotel_TrongNuoc_TPHCM",
+    "emotion": "Ngạc nhiên",
+    "user_question": "Hotel này có chương trình giảm giá nào vậy?",
+    "concierge_answer": "Hiện tại khách sạn Truong Thinh Hotel Phu Nhuan đang có chương trình giảm giá 20% cho tất cả các loại phòng. Chương trình này áp dụng đến hết ngày 31/12/2023."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Truong Thinh Hotel Phu Nhuan",
+    "category": "Tour_Hotel_TrongNuoc_TPHCM",
+    "emotion": "Bình thường",
+    "user_question": "Chương trình giảm giá này có áp dụng cho tất cả các ngày trong tuần không?",
+    "concierge_answer": "Có, chương trình giảm giá này áp dụng cho tất cả các ngày trong tuần, kể cả cuối tuần và ngày lễ."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "The Chilli Patong Beach Hotel",
+    "category": "Tour_Hotel_NuocNgoai_Phuket",
+    "emotion": "Lo lắng",
+    "user_question": "Tôi đang muốn đặt lịch trình tour du lịch ở Phuket, Thái Lan, bạn có thể gợi ý cho tôi lịch trình cụ thể được không?",
+    "concierge_answer": "Lịch trình chi tiết cho chuyến du lịch tại The Chilli Patong Beach Hotel, Phuket, Thái Lan như sau:\\\\n\\\\n**Ngày 1:**\\\\n* Đến Sân bay Quốc tế Phuket (HKT) và di chuyển đến The Chilli Patong Beach Hotel.\\\\n* Nhận phòng và để hành lý.\\\\n* Khám phá Bãi biển Patong và Phố Bangla.\\\\n* Ăn tối tại một nhà hàng địa phương.\\\\n\\\\n**Ngày 2:**\\\\n* Tham quan Đền Chalong và tượng Phật lớn.\\\\n* Ghé thăm Công viên Quốc gia Sirinat.\\\\n* Đi thuyền đến Đảo Phi Phi.\\\\n* Lặn biển hoặc bơi lội tại Vịnh Maya.\\\\n\\\\n**Ngày 3:**\\\\n* Tham quan Vịnh Phang Nga và hang động James Bond.\\\\n* Đi thuyền đến Đảo Khao Phing Kan.\\\\n* Khám phá hang động Tham Lod.\\\\n* Trở về khách sạn và nghỉ ngơi.\\\\n\\\\n**Ngày 4:**\\\\n* Trả phòng khách sạn và di chuyển đến Sân bay Quốc tế Phuket (HKT).\\\\n* Kết thúc chuyến đi."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "The Chilli Patong Beach Hotel",
+    "category": "Tour_Hotel_NuocNgoai_Phuket",
+    "emotion": "Dũng cảm",
+    "user_question": "Tôi có thể đặt tour du lịch này qua bạn được không?",
+    "concierge_answer": "Vâng, bạn có thể đặt tour du lịch này qua chúng tôi. Vui lòng cung cấp thông tin cá nhân và ngày khởi hành mong muốn của bạn."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Đặt vé máy bay đi Hải Phòng giá rẻ",
+    "category": "ve-may-bay",
+    "emotion": "Bực bội",
+    "user_question": "Tôi muốn biết thêm thông tin về loại chỗ ở khi đặt vé máy bay đi Hải Phòng.",
+    "concierge_answer": "Xin lỗi, tôi không có thông tin về loại chỗ ở khi đặt vé máy bay đi Hải Phòng. Bạn có muốn biết thêm thông tin về điều gì khác không?"
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Đặt vé máy bay đi Hải Phòng giá rẻ",
+    "category": "ve-may-bay",
+    "emotion": "Chì chiết",
+    "user_question": "Tôi muốn biết thêm thông tin về các dịch vụ y tế và chăm sóc sức khỏe khi đi du lịch đến Hải Phòng.",
+    "concierge_answer": "Tôi không có thông tin về các dịch vụ y tế và chăm sóc sức khỏe khi đi du lịch đến Hải Phòng. Bạn có thể tìm kiếm thông tin này trên các trang web du lịch hoặc liên hệ với các cơ sở y tế tại Hải Phòng."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Xe đưa đón sân bay quốc tế Song Lưu Thành Đô (CTU)",
+    "category": "ve-vui-choi/Xe đưa đón - Xe tự lái - Vé tàu xe",
+    "emotion": "Hạnh phúc",
+    "user_question": "Xin chào, tôi muốn tìm hiểu thêm về dịch vụ đưa đón sân bay quốc tế Song Lưu Thành Đô (CTU).",
+    "concierge_answer": "Rất vui được hỗ trợ bạn! Dịch vụ đưa đón sân bay quốc tế Song Lưu Thành Đô (CTU) cung cấp nhiều lựa chọn xe thoải mái và tiện lợi, đảm bảo đưa bạn đến khách sạn hoặc địa điểm mong muốn một cách an toàn và nhanh chóng."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Xe đưa đón sân bay quốc tế Song Lưu Thành Đô (CTU)",
+    "category": "ve-vui-choi/Xe đưa đón - Xe tự lái - Vé tàu xe",
+    "emotion": "Kiên nhẫn",
+    "user_question": "Tôi muốn biết thêm về các loại xe có sẵn và giá cả của chúng.",
+    "concierge_answer": "Dịch vụ đưa đón sân bay quốc tế Song Lưu Thành Đô (CTU) cung cấp nhiều loại xe khác nhau để đáp ứng nhu cầu của bạn. Bạn có thể lựa chọn xe phổ thông 5 chỗ, xe thoải mái 5 chỗ, xe sang trọng 5 chỗ hoặc xe thương gia 7 chỗ. Giá cả của mỗi loại xe sẽ khác nhau tùy thuộc vào loại xe và khoảng cách di chuyển."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Thana Wisut Hotel (SHA Plus+)",
+    "category": "khach-san\\Bangkok",
+    "emotion": "hạnh phúc",
+    "user_question": "Chào chatbot, mình muốn tìm hiểu về hình thức thanh toán và giá cả của Thana Wisut Hotel (SHA Plus+) có thể không?",
+    "concierge_answer": "Chào bạn, mình rất vui khi được hỗ trợ bạn. Thana Wisut Hotel (SHA Plus+) hiện đang có các hình thức thanh toán nào vậy bạn?"
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Thana Wisut Hotel (SHA Plus+)",
+    "category": "khach-san\\Bangkok",
+    "emotion": "hạnh phúc",
+    "user_question": "Mình chưa biết nữa, bạn có thể liệt kê ra cho mình biết không?",
+    "concierge_answer": "Được bạn nhé. Thana Wisut Hotel (SHA Plus+) hiện đang hỗ trợ các hình thức thanh toán sau: \\\\n- Thanh toán trực tuyến qua thẻ tín dụng/thẻ ghi nợ quốc tế.\\\\n- Thanh toán trực tiếp tại khách sạn bằng tiền mặt hoặc thẻ tín dụng/thẻ ghi nợ quốc tế."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Khách Sạn Hà Nội Genial",
+    "category": "khach-san\\Hà Nội",
+    "emotion": "Không chấp nhận",
+    "user_question": "Bạn có thể cho mình biết loại hình du lịch của Khách Sạn Hà Nội Genial là gì không?",
+    "concierge_answer": "Khách Sạn Hà Nội Genial là khách sạn, bạn có muốn biết thêm thông tin gì không?"
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Khách Sạn Hà Nội Genial",
+    "category": "khach-san\\Hà Nội",
+    "emotion": "Không chấp nhận",
+    "user_question": "Vậy số lượng người tham gia tối đa của Khách Sạn Hà Nội Genial là bao nhiêu?",
+    "concierge_answer": "Khách Sạn Hà Nội Genial là khách sạn, không có quy định về số lượng người tham gia."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Singapore: Khám phá khu phố Kampong Glam và Haji Lane (1 ngày tự do) - Tặng vé tham quan khu vui chơi Jewel tại sân bay Changi*",
+    "category": "Tour_NuocNgoai_TourChauA",
+    "emotion": "Tò mò",
+    "user_question": "Cho mình hỏi giá vé tour Singapore: Khám phá khu phố Kampong Glam và Haji Lane (1 ngày tự do) - Tặng vé tham quan khu vui chơi Jewel tại sân bay Changi*",
+    "concierge_answer": "Giá vé tour Singapore: Khám phá khu phố Kampong Glam và Haji Lane (1 ngày tự do) - Tặng vé tham quan khu vui chơi Jewel tại sân bay Changi* hiện tại là 10,990,000₫/ khách."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Singapore: Khám phá khu phố Kampong Glam và Haji Lane (1 ngày tự do) - Tặng vé tham quan khu vui chơi Jewel tại sân bay Changi*",
+    "category": "Tour_NuocNgoai_TourChauA",
+    "emotion": "Hoài nghi",
+    "user_question": "Giá này đã bao gồm tất cả các chi phí chưa?",
+    "concierge_answer": "Giá vé tour đã bao gồm vé máy bay khứ hồi, khách sạn 3 sao, các bữa ăn theo chương trình, vé tham quan các điểm du lịch theo chương trình, hướng dẫn viên tiếng Việt suốt tuyến và bảo hiểm du lịch."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Kim Ngân Hotel (Backpckers Home)",
+    "category": "tour-trong-nuoc/khach-san-da-lat",
+    "emotion": "Mất kiên nhẫn",
+    "user_question": "Nói nhanh đi, cho tôi biết giá tour Kim Ngân Hotel (Backpckers Home) đi.",
+    "concierge_answer": "Tôi rất xin lỗi vì đã để anh/chị phải chờ đợi. Anh/chị vui lòng cung cấp cho tôi ngày nhận phòng và ngày trả phòng để tôi có thể kiểm tra giá phòng cho anh/chị."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Kim Ngân Hotel (Backpckers Home)",
+    "category": "tour-trong-nuoc/khach-san-da-lat",
+    "emotion": "Chấp nhận",
+    "user_question": "Ngày 04 tháng 10 đến ngày 05 tháng 10, 2 người lớn, 1 phòng.",
+    "concierge_answer": "Cảm ơn anh/chị đã cung cấp thông tin. Vui lòng đợi trong giây lát, tôi đang kiểm tra giá phòng cho anh/chị."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Sam Hotel and Apartment",
+    "category": "Tour_Hotel_TrongNuoc_TPHCM",
+    "emotion": "Kiên nhẫn",
+    "user_question": "Tôi muốn biết thông tin về điện áp và ổ cắm của Sam Hotel and Apartment.",
+    "concierge_answer": "Điện áp tại Sam Hotel and Apartment là 220V và ổ cắm là loại ổ cắm tròn 2 chấu."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Sam Hotel and Apartment",
+    "category": "Tour_Hotel_TrongNuoc_TPHCM",
+    "emotion": "Kiên nhẫn",
+    "user_question": "Tôi muốn biết hình thức thanh toán nào được chấp nhận tại Sam Hotel and Apartment?",
+    "concierge_answer": "Sam Hotel and Apartment chấp nhận các hình thức thanh toán sau: tiền mặt, thẻ tín dụng và thẻ ghi nợ."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Du lịch Phú Quốc ngắm Bãi Sao, nàng thơ của đảo ngọc",
+    "category": "CamNangDuLich",
+    "emotion": "Cam chịu",
+    "user_question": "Chào bạn, tôi muốn biết thêm thông tin về phụ phí của tour du lịch Phú Quốc ngắm Bãi Sao.",
+    "concierge_answer": "Chào bạn, cảm ơn bạn đã quan tâm đến tour du lịch Phú Quốc ngắm Bãi Sao của chúng tôi. Về phụ phí, tour của chúng tôi bao gồm các chi phí cơ bản như vé máy bay khứ hồi, phòng khách sạn, ăn uống và vé tham quan các điểm đến theo lịch trình. Tuy nhiên, có một số chi phí phát sinh mà bạn cần lưu ý như sau:"
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Du lịch Phú Quốc ngắm Bãi Sao, nàng thơ của đảo ngọc",
+    "category": "CamNangDuLich",
+    "emotion": "Cam chịu",
+    "user_question": "Vậy cụ thể thì những chi phí phát sinh đó là gì?",
+    "concierge_answer": "Các chi phí phát sinh có thể bao gồm:"
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Prima Inn",
+    "category": "Tour_Hotel_NuocNgoai_Bali",
+    "emotion": "Mất lòng tin",
+    "user_question": "Tôi muốn tìm hiểu các hoạt động giải trí và mua sắm của Prima Inn.",
+    "concierge_answer": "Prima Inn có một số hoạt động giải trí và mua sắm thú vị để du khách tận hưởng. Bạn có muốn biết thêm thông tin về hoạt động cụ thể nào không?"
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Prima Inn",
+    "category": "Tour_Hotel_NuocNgoai_Bali",
+    "emotion": "Yên tâm",
+    "user_question": "Tôi muốn biết xem Prima Inn có phù hợp cho mọi lứa tuổi không.",
+    "concierge_answer": "Prima Inn phù hợp với mọi lứa tuổi. Khách sạn có các phòng nghỉ thoải mái, tiện nghi hiện đại và nhiều hoạt động giải trí phù hợp cho cả người lớn và trẻ em."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Siam Rama 9 Hotel",
+    "category": "Tour_Hotel_NuocNgoai_Bangkok",
+    "emotion": "Dũng cảm",
+    "user_question": "Tôi muốn biết về dịch vụ của Siam Rama 9 Hotel bao gồm những gì?",
+    "concierge_answer": "Siam Rama 9 Hotel cung cấp nhiều dịch vụ đa dạng cho du khách bao gồm truyền hình cáp, bàn làm việc, máy sấy tóc, tủ lạnh, phòng tắm vòi sen, TV, máy lạnh, phòng không hút thuốc, khu vực hút thuốc, bãi đậu xe, thang máy và Wifi (miễn phí)."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Siam Rama 9 Hotel",
+    "category": "Tour_Hotel_NuocNgoai_Bangkok",
+    "emotion": "Dũng cảm",
+    "user_question": "Ngoài những dịch vụ cơ bản đó thì Siam Rama 9 Hotel còn có các dịch vụ nào khác không?",
+    "concierge_answer": "Siam Rama 9 Hotel còn cung cấp một số dịch vụ khác như dịch vụ đưa đón sân bay, dịch vụ giặt là, dịch vụ phòng 24 giờ, dịch vụ giữ trẻ và dịch vụ cho thuê xe đạp."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Úc: Melbourne - Dandenong -  Yarra Valley -  Sydney - Blue Mountain",
+    "category": "Tour_NuocNgoai_TourChauA",
+    "emotion": "Nhận lời",
+    "user_question": "Tôi muốn biết thông tin về chương trình giảm giá của Tour Úc: Melbourne - Dandenong - Yarra Valley - Sydney - Blue Mountain",
+    "concierge_answer": "Hiện tại đang có chương trình giảm giá 1% cho tour Úc: Melbourne - Dandenong - Yarra Valley - Sydney - Blue Mountain. Giá tour sau khi giảm là 50,990,000₫/ khách."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Úc: Melbourne - Dandenong -  Yarra Valley -  Sydney - Blue Mountain",
+    "category": "Tour_NuocNgoai_TourChauA",
+    "emotion": "Nhận lời",
+    "user_question": "Tour này có những hoạt động nào?",
+    "concierge_answer": "Tour Úc: Melbourne - Dandenong - Yarra Valley - Sydney - Blue Mountain có những hoạt động chính sau:\\\\n\\\\n- Tham quan các địa danh nổi tiếng của Melbourne như: Khu Phố Tàu, Kho bạc, Toà Thị Chính, Toà Nhà Quốc Hội, nhà thờ Thánh Patrick, Đài tưởng niệm, Vườn Thực Vật Fitzroy, Quảng trường Federation, Ga phố Flinders, sông Yarra, khu Arts Precinct.\\\\n- Tham quan các địa danh nổi tiếng của Sydney như: Nhà Hát Con Sò - Sydney Opera House, Cầu cảng Sydney - Sydney Harbour, Khu Phố Tàu, Nhà thờ Thánh Mary, Ghế ngồi của bà Macquaries.\\\\n- Tham quan vườn quốc gia Blue Mountains, Thung lũng Jamison, Orphan Rock, núi Three Sisters – Núi Ba Chị Em, Sydney Zoo.\\\\n- Tham gia hoạt động Tàu lửa hơi nước - Puffing Billy Steam Train.\\\\n- Tham quan Yarra Valley Chocolaterie & Ice Creamery, Rayners Orchard."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "ESPANA CONDO RESORT PATTAYA TLH",
+    "category": "khach-san\\Pattaya",
+    "emotion": "Không chấp nhận",
+    "user_question": "Tôi muốn biết xem ESPANA CONDO RESORT PATTAYA TLH có cấm mang theo đồ ăn bên ngoài vào không?",
+    "concierge_answer": "Tôi không có thông tin về đồ bị cấm của ESPANA CONDO RESORT PATTAYA TLH. Bạn có muốn hỏi thông tin khác không?"
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "ESPANA CONDO RESORT PATTAYA TLH",
+    "category": "khach-san\\Pattaya",
+    "emotion": "Không chấp nhận",
+    "user_question": "Tôi muốn biết lịch trình điểm đến của ESPANA CONDO RESORT PATTAYA TLH có những địa điểm nào?",
+    "concierge_answer": "Tôi không có thông tin về lịch trình điểm đến của ESPANA CONDO RESORT PATTAYA TLH. Bạn có muốn hỏi thông tin khác không?"
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Miền Tây -  Mỹ Tho - Thới Sơn - Bến Tre - Kích cầu du lịch",
+    "category": "Tour_TrongNuoc_TourTayNamBo",
+    "emotion": "Cam chịu",
+    "user_question": "Tôi muốn biết hình thức thanh toán của tour du lịch Miền Tây - Mỹ Tho - Thới Sơn - Bến Tre - Kích cầu du lịch là gì?",
+    "concierge_answer": "Cảm ơn bạn đã quan tâm đến tour du lịch Miền Tây - Mỹ Tho - Thới Sơn - Bến Tre - Kích cầu du lịch. Hình thức thanh toán của tour này là chuyển khoản ngân hàng hoặc thanh toán trực tiếp tại văn phòng công ty Vietravel."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Miền Tây -  Mỹ Tho - Thới Sơn - Bến Tre - Kích cầu du lịch",
+    "category": "Tour_TrongNuoc_TourTayNamBo",
+    "emotion": "Cam chịu",
+    "user_question": "Tôi muốn biết thời gian tự do tham quan trong tour du lịch Miền Tây - Mỹ Tho - Thới Sơn - Bến Tre - Kích cầu du lịch là bao lâu?",
+    "concierge_answer": "Rất tiếc, trong thông tin tour du lịch Miền Tây - Mỹ Tho - Thới Sơn - Bến Tre - Kích cầu du lịch không đề cập đến thời gian tự do tham quan. Bạn có muốn tôi kiểm tra thông tin này từ nguồn khác không?"
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Evergreen Place Siam by UHG (SHA Plus+)",
+    "category": "khach-san\\Bangkok",
+    "emotion": "Chì chiết",
+    "user_question": "Sao lại có phụ phí bữa sáng cho trẻ em 4 - 11 tuổi?",
+    "concierge_answer": "Phụ phí bữa sáng cho trẻ em từ 4 - 11 tuổi là 200THB."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Evergreen Place Siam by UHG (SHA Plus+)",
+    "category": "khach-san\\Bangkok",
+    "emotion": "Mất lòng tin",
+    "user_question": "Tôi không hiểu tại sao lại có phụ phí này?",
+    "concierge_answer": "Phụ phí này được áp dụng cho tất cả các khách sạn ở Thái Lan."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "",
+    "category": "khach-san\\Phuket",
+    "emotion": "Hạnh phúc",
+    "user_question": "Cho mình hỏi ở đây có bán quà lưu niệm không?",
+    "concierge_answer": "Glow Mira Karon Beach không bán quà lưu niệm."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "",
+    "category": "khach-san\\Phuket",
+    "emotion": "Từ chối",
+    "user_question": "Vậy ở gần đó có cửa hàng bán quà lưu niệm nào không?",
+    "concierge_answer": "Rất tiếc, tôi không có thông tin về các cửa hàng bán quà lưu niệm gần Glow Mira Karon Beach."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "MyHotel@Sentral 2",
+    "category": "tour-nuoc-ngoai/khach-san-kuala-lumpur",
+    "emotion": "Kiên nhẫn",
+    "user_question": "Xin chào, tôi muốn biết giá phòng của MyHotel@Sentral 2 cho 2 người lớn và 1 trẻ em trong 2 đêm.",
+    "concierge_answer": "Xin chào, cảm ơn bạn đã liên hệ với chúng tôi. Giá phòng của MyHotel@Sentral 2 cho 2 người lớn và 1 trẻ em trong 2 đêm là 1.200.000 VND."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "MyHotel@Sentral 2",
+    "category": "tour-nuoc-ngoai/khach-san-kuala-lumpur",
+    "emotion": "Chấp nhận",
+    "user_question": "Tôi muốn biết thêm thông tin về các tiện ích của khách sạn.",
+    "concierge_answer": "MyHotel@Sentral 2 có nhiều tiện ích như: hồ bơi, phòng tập thể dục, nhà hàng, quán bar, dịch vụ đưa đón sân bay, dịch vụ giặt là, dịch vụ trông trẻ, dịch vụ dọn phòng hàng ngày."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Ubud Shanti Rice Field House By Supala",
+    "category": "Tour_Hotel_NuocNgoai_Bali",
+    "emotion": "Sợ hãi",
+    "user_question": "Em sợ quá, em có thể đi xe gì đến Ubud Shanti Rice Field House By Supala?",
+    "concierge_answer": "Quý khách có thể đến Ubud Shanti Rice Field House By Supala bằng nhiều cách, bao gồm:\\\\n- Xe buýt: Có nhiều tuyến xe buýt chạy qua Ubud, bao gồm tuyến xe buýt số 5, 6 và 7. Quý khách có thể bắt xe buýt tại các điểm dừng xe buýt dọc theo đường chính của Ubud.\\\\n- Xe taxi: Có nhiều hãng taxi hoạt động tại Ubud, bao gồm Blue Bird Taxi, Grab Taxi và Go-Jek Taxi. Quý khách có thể đặt xe taxi tại các khách sạn hoặc nhà hàng ở Ubud.\\\\n- Xe máy: Nếu quý khách muốn tự lái xe, có nhiều công ty cho thuê xe máy ở Ubud. Quý khách có thể thuê xe máy tại các văn phòng cho thuê xe máy ở Ubud."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Ubud Shanti Rice Field House By Supala",
+    "category": "Tour_Hotel_NuocNgoai_Bali",
+    "emotion": "Dũng cảm",
+    "user_question": "Tôi muốn biết lịch trình chi tiết của chuyến đi này được không?",
+    "concierge_answer": "Lịch trình chi tiết của chuyến đi đến Ubud Shanti Rice Field House By Supala như sau:\\\\n- Ngày 1: Đến Ubud và nhận phòng tại Ubud Shanti Rice Field House By Supala.\\\\n- Ngày 2: Tham quan các địa điểm du lịch nổi tiếng ở Ubud, chẳng hạn như Cung điện Ubud, Đền Tanah Lot và Rừng khỉ Ubud.\\\\n- Ngày 3: Tham gia các hoạt động giải trí ở Ubud, chẳng hạn như đi bộ đường dài, chèo thuyền kayak hoặc đi xe ngựa.\\\\n- Ngày 4: Trả phòng tại Ubud Shanti Rice Field House By Supala và khởi hành."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Loft Signature Executive Suite Empire City",
+    "category": "tour-nuoc-ngoai/khach-san-kuala-lumpur",
+    "emotion": "Vui vẻ",
+    "user_question": "Chào bạn, mình muốn tìm hiểu thêm về Loft Signature Executive Suite Empire City, bạn có thể giúp mình không?",
+    "concierge_answer": "Chào bạn, mình rất vui được hỗ trợ bạn. Bạn muốn tìm hiểu thông tin gì về Loft Signature Executive Suite Empire City?"
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Loft Signature Executive Suite Empire City",
+    "category": "tour-nuoc-ngoai/khach-san-kuala-lumpur",
+    "emotion": "Yên tâm",
+    "user_question": "Mình muốn biết các hoạt động phù hợp cho trẻ em tại Loft Signature Executive Suite Empire City là gì?",
+    "concierge_answer": "Loft Signature Executive Suite Empire City không cung cấp thông tin về các hoạt động phù hợp cho trẻ em. Tuy nhiên, tại đây có một số tiện nghi cho trẻ em như cũi/nôi em bé và giường phụ."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Tour Singapore 3N2Đ: Khám Phá Đảo Quốc Sư Tử - Gardens By The Bay - Chùa Răng Phật",
+    "category": "du-lich/Tour Nước Ngoài Cao Cấp - Trải Nghiệm Thế Giới, Khám Phá Bản Thân",
+    "emotion": "Chì chiết",
+    "user_question": "Tôi muốn biết thời gian di chuyển của Tour Singapore 3N2Đ: Khám Phá Đảo Quốc Sư Tử - Gardens By The Bay - Chùa Răng Phật",
+    "concierge_answer": "Thời gian di chuyển của Tour Singapore 3N2Đ: Khám Phá Đảo Quốc Sư Tử - Gardens By The Bay - Chùa Răng Phật là bao lâu?"
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Tour Singapore 3N2Đ: Khám Phá Đảo Quốc Sư Tử - Gardens By The Bay - Chùa Răng Phật",
+    "category": "du-lich/Tour Nước Ngoài Cao Cấp - Trải Nghiệm Thế Giới, Khám Phá Bản Thân",
+    "emotion": "Chì chiết",
+    "user_question": "Thông tin về sức khỏe và y tế của Tour Singapore 3N2Đ: Khám Phá Đảo Quốc Sư Tử - Gardens By The Bay - Chùa Răng Phật như thế nào?",
+    "concierge_answer": "Thông tin về sức khỏe và y tế của Tour Singapore 3N2Đ: Khám Phá Đảo Quốc Sư Tử - Gardens By The Bay - Chùa Răng Phật như thế nào?"
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Pondok Mimpi Tulamben",
+    "category": "Tour_Hotel_NuocNgoai_Bali",
+    "emotion": "Mất lòng tin",
+    "user_question": "Tôi muốn biết thông tin về mức độ an toàn của Pondok Mimpi Tulamben.",
+    "concierge_answer": "Pondok Mimpi Tulamben là một nơi nghỉ an toàn và bảo mật. Chúng tôi có đội ngũ bảo vệ 24/7 và hệ thống camera giám sát toàn diện."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Pondok Mimpi Tulamben",
+    "category": "Tour_Hotel_NuocNgoai_Bali",
+    "emotion": "Không chấp nhận",
+    "user_question": "Tôi không tin tưởng vào lời nói của bạn. Tôi muốn biết có ai đã từng bị mất trộm hoặc tấn công tại Pondok Mimpi Tulamben không?",
+    "concierge_answer": "Chúng tôi chưa từng ghi nhận bất kỳ trường hợp mất trộm hoặc tấn công nào tại Pondok Mimpi Tulamben. Chúng tôi luôn cố gắng hết sức để đảm bảo an toàn cho khách hàng."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Aqua Octaviana Villa",
+    "category": "Tour_Hotel_NuocNgoai_Bali",
+    "emotion": "Nhận lời",
+    "user_question": "Chào bạn, mình có thể tìm hiểu về chính sách hoàn tiền khi hủy tour không?",
+    "concierge_answer": "Chào bạn, cảm ơn bạn đã quan tâm đến chính sách hoàn tiền khi hủy tour của chúng tôi. Bạn có thể vui lòng cho biết tên tour mà bạn muốn tìm hiểu không?"
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Aqua Octaviana Villa",
+    "category": "Tour_Hotel_NuocNgoai_Bali",
+    "emotion": "Ngạc nhiên",
+    "user_question": "Mình muốn biết thêm về các hoạt động giải trí và mua sắm trong tour Aqua Octaviana Villa.",
+    "concierge_answer": "Ồ, Aqua Octaviana Villa có rất nhiều hoạt động giải trí và mua sắm thú vị dành cho bạn. Bạn có thể cho biết bạn quan tâm đến hoạt động nào không?"
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "",
+    "category": "khach-san\\Hà Nội",
+    "emotion": "Mất kiên nhẫn",
+    "user_question": "Tôi có một chuyến đi đến Hà Nội vào tháng tới. Tôi muốn biết thông tin về dịch vụ và giá cả của khách sạn Bảo Sơn International Hà Nội.",
+    "concierge_answer": "Xin chào, cảm ơn bạn đã liên hệ với chúng tôi. Tôi có thể giúp bạn đặt phòng tại khách sạn Bảo Sơn International Hà Nội. Vui lòng cho tôi biết ngày đến và ngày đi của bạn."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "",
+    "category": "khach-san\\Hà Nội",
+    "emotion": "Cảm thấy may mắn",
+    "user_question": "Tôi sẽ đến vào ngày 10 tháng 11 và đi vào ngày 12 tháng 11.",
+    "concierge_answer": "Vâng, tôi đã kiểm tra và còn một số phòng trống trong khoảng thời gian đó. Giá phòng là 1.125.228 VNĐ/đêm cho phòng Superior City view, 1.329.814 VNĐ/đêm cho phòng Deluxe Garden View, 1.943.573 VNĐ/đêm cho phòng Suite 1 Bedroom và 2.045.867 VNĐ/đêm cho phòng Suite 2 Bedroom. Vui lòng cho tôi biết loại phòng bạn muốn đặt."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Hotel Olympic Malaysia Kuala Lumpur",
+    "category": "Tour_Hotel_NuocNgoai_KualaLumpur",
+    "emotion": "Bình thường",
+    "user_question": "Chatbot ơi, cho mình hỏi hình thức thanh toán của tour Hotel Olympic Malaysia Kuala Lumpur như thế nào?",
+    "concierge_answer": "Hiện tại, tour Hotel Olympic Malaysia Kuala Lumpur chỉ hỗ trợ thanh toán trực tiếp tại khách sạn."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Hotel Olympic Malaysia Kuala Lumpur",
+    "category": "Tour_Hotel_NuocNgoai_KualaLumpur",
+    "emotion": "Bực bội",
+    "user_question": "Mình muốn thanh toán bằng thẻ tín dụng thì có được không?",
+    "concierge_answer": "Rất tiếc, tour Hotel Olympic Malaysia Kuala Lumpur không hỗ trợ thanh toán bằng thẻ tín dụng."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Du lịch Hà Nội - Hạ Long - Ninh Bình - Tràng An - Sapa mùa Thu từ Sài Gòn 2023",
+    "category": "tour-trong-nuoc",
+    "emotion": "Buồn",
+    "user_question": "Tôi muốn biết thêm về chính sách hoàn tiền của tour du lịch Hà Nội - Hạ Long - Ninh Bình - Tràng An - Sapa mùa Thu từ Sài Gòn 2023.",
+    "concierge_answer": "Tôi rất tiếc, tôi không có thông tin về chính sách hoàn tiền của tour du lịch này. Tuy nhiên, tôi có thể cung cấp cho bạn thông tin về các hoạt động giải trí và mua sắm sản phẩm du lịch trong tour."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Du lịch Hà Nội - Hạ Long - Ninh Bình - Tràng An - Sapa mùa Thu từ Sài Gòn 2023",
+    "category": "tour-trong-nuoc",
+    "emotion": "Chì chiết",
+    "user_question": "Tôi muốn biết thêm về các hoạt động giải trí trong tour du lịch Hà Nội - Hạ Long - Ninh Bình - Tràng An - Sapa mùa Thu từ Sài Gòn 2023.",
+    "concierge_answer": "Tour du lịch Hà Nội - Hạ Long - Ninh Bình - Tràng An - Sapa mùa Thu từ Sài Gòn 2023 có rất nhiều hoạt động giải trí hấp dẫn như tham quan các địa điểm du lịch nổi tiếng như Vịnh Hạ Long, Tràng An, Sapa, chinh phục đỉnh Fansipan, khám phá bản Cát Cát, thưởng thức các món ăn đặc sản địa phương và mua sắm các sản phẩm du lịch độc đáo."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Anja Beach Resort & Spa",
+    "category": "Tour_Hotel_TrongNuoc_PhuQuoc",
+    "emotion": "Vui vẻ",
+    "user_question": "Tôi đang tìm kiếm một nơi để nghỉ dưỡng ở Phú Quốc. Bạn có thể giới thiệu cho tôi một số địa điểm không?",
+    "concierge_answer": "Tôi rất vui lòng được giúp bạn. Anja Beach Resort & Spa là một lựa chọn hoàn hảo cho kỳ nghỉ dưỡng của bạn tại Phú Quốc. Resort này có vị trí thuận tiện, gần biển và các điểm tham quan nổi tiếng. Anja Beach Resort & Spa còn có nhiều tiện nghi và dịch vụ cao cấp như hồ bơi, spa, nhà hàng, quầy bar, phòng tập thể dục, câu lạc bộ trẻ em..."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Anja Beach Resort & Spa",
+    "category": "Tour_Hotel_TrongNuoc_PhuQuoc",
+    "emotion": "May mắn",
+    "user_question": "Tôi muốn biết thêm thông tin về các hoạt động giải trí tại Anja Beach Resort & Spa.",
+    "concierge_answer": "Anja Beach Resort & Spa có nhiều hoạt động giải trí hấp dẫn dành cho du khách như bơi lội, tắm nắng, massage, spa, câu cá, lặn biển, chèo thuyền kayak, đạp xe, chơi tennis, bóng chuyền bãi biển, bóng bàn, bi-a, karaoke..."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Hotel Cerezo",
+    "category": "khach-san\\Tokyo",
+    "emotion": "Lo lắng",
+    "user_question": "Tôi đang muốn đi du lịch Tokyo Nhật Bản vào tháng 10 này, thời tiết ở đó như thế nào?",
+    "concierge_answer": "Thời tiết ở Tokyo vào tháng 10 thường mát mẻ và dễ chịu, với nhiệt độ trung bình dao động từ 15 đến 25 độ C. Tuy nhiên, bạn cũng nên chuẩn bị một số quần áo ấm hơn vì nhiệt độ có thể giảm xuống vào ban đêm."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Hotel Cerezo",
+    "category": "khach-san\\Tokyo",
+    "emotion": "Lo lắng",
+    "user_question": "Khách sạn Hotel Cerezo có đắt không?",
+    "concierge_answer": "Giá phòng tại khách sạn Hotel Cerezo dao động từ 50 đến 100 đô la một đêm, tùy thuộc vào loại phòng và thời điểm đặt phòng."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Khách Sạn Anh Quân",
+    "category": "khach-san\\Vũng Tàu",
+    "emotion": "Hạnh phúc",
+    "user_question": "Chào bạn, mình muốn biết thêm thông tin về phụ phí và loại hình du lịch của Khách sạn Anh Quân.",
+    "concierge_answer": "Chào bạn, mình rất vui được giải đáp thắc mắc của bạn về Khách sạn Anh Quân. Bạn muốn biết thông tin cụ thể về phụ phí và loại hình du lịch nào?"
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Khách Sạn Anh Quân",
+    "category": "khach-san\\Vũng Tàu",
+    "emotion": "Bình thường",
+    "user_question": "Bạn vui lòng cho mình biết thêm thông tin về loại hình du lịch của khách sạn này có gì?",
+    "concierge_answer": "Khách sạn Anh Quân cung cấp các loại hình du lịch sau:"
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Khách sạn Hà Vân",
+    "category": "tour-trong-nuoc/khach-san-nha-trang",
+    "emotion": "Không chấp nhận",
+    "user_question": "Tôi không muốn đi bằng máy bay đến Khách sạn Hà Vân, tôi muốn đi bằng xe khách.",
+    "concierge_answer": "Rất tiếc, chúng tôi không cung cấp dịch vụ xe khách đến Khách sạn Hà Vân. Bạn có thể lựa chọn phương tiện khác như tàu hỏa hoặc ô tô riêng."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Khách sạn Hà Vân",
+    "category": "tour-trong-nuoc/khach-san-nha-trang",
+    "emotion": "Giận dữ",
+    "user_question": "Tôi muốn biết lịch trình chi tiết của chuyến đi đến Khách sạn Hà Vân.",
+    "concierge_answer": "Lịch trình chi tiết của chuyến đi đến Khách sạn Hà Vân như sau:\\\\n- Ngày 1: Đến Khách sạn Hà Vân và nhận phòng.\\\\n- Ngày 2: Tham quan các địa điểm nổi tiếng ở Nha Trang như Tháp Trầm Hương, Chợ đêm Nha Trang, Quảng trường 2/4...\\\\n- Ngày 3: Trả phòng và khởi hành."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Làm visa đi Áo du học (3T1L)",
+    "category": "visa/visa-chau-au",
+    "emotion": "Không chấp nhận",
+    "user_question": "Tôi muốn biết mức độ an toàn của tour Làm visa đi Áo du học (3T1L) này như thế nào?",
+    "concierge_answer": "Xin lỗi, tôi không có thông tin về mức độ an toàn của tour Làm visa đi Áo du học (3T1L)."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Làm visa đi Áo du học (3T1L)",
+    "category": "visa/visa-chau-au",
+    "emotion": "Kiên nhẫn",
+    "user_question": "Vậy thông tin về tên của tour này là gì?",
+    "concierge_answer": "Tên của tour là Làm visa đi Áo du học (3T1L)."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Khách sạn Bãi Trước",
+    "category": "Tour_Hotel_TrongNuoc_BaRiaVungTau",
+    "emotion": "Dũng cảm",
+    "user_question": "Tôi muốn biết Khách sạn Bãi Trước có những hình thức thanh toán nào?",
+    "concierge_answer": "Khách sạn Bãi Trước chấp nhận các hình thức thanh toán sau:\\\\n- Tiền mặt\\\\n- Thẻ tín dụng\\\\n- Thẻ ghi nợ\\\\n- Chuyển khoản ngân hàng"
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Khách sạn Bãi Trước",
+    "category": "Tour_Hotel_TrongNuoc_BaRiaVungTau",
+    "emotion": "Dũng cảm",
+    "user_question": "Khách sạn Bãi Trước có những hoạt động giải trí nào?",
+    "concierge_answer": "Khách sạn Bãi Trước cung cấp các hoạt động giải trí sau:\\\\n- Hồ bơi ngoài trời\\\\n- Trung tâm thể dục\\\\n- Spa\\\\n- Phòng xông hơi\\\\n- Karaoke\\\\n- Bida\\\\n- Sân tennis\\\\n- Sân bóng chuyền"
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Tour du lịch Hàn Quốc: Seoul | Nami | Everland | Bay Vietnam Airlines",
+    "category": "tour-nuoc-ngoai/tour-du-lich-han-quoc",
+    "emotion": "hạnh phúc",
+    "user_question": "Phương tiện di chuyển của tour du lịch Hàn Quốc: Seoul | Nami | Everland | Bay Vietnam Airlines là gì?",
+    "concierge_answer": "Phương tiện di chuyển của tour du lịch Hàn Quốc: Seoul | Nami | Everland | Bay Vietnam Airlines bao gồm:\\\\n- Máy bay: Đoàn sẽ di chuyển bằng máy bay của hãng Vietjet Air/ Vietnam Airlines từ TP.HCM đến Seoul và ngược lại.\\\\n- Xe ô tô: Đoàn sẽ di chuyển bằng xe ô tô đời mới, máy lạnh để tham quan các địa điểm trong chương trình tour."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Tour du lịch Hàn Quốc: Seoul | Nami | Everland | Bay Vietnam Airlines",
+    "category": "tour-nuoc-ngoai/tour-du-lich-han-quoc",
+    "emotion": "hạnh phúc",
+    "user_question": "Tôi muốn biết thêm thông tin về các bữa ăn trong tour du lịch Hàn Quốc: Seoul | Nami | Everland | Bay Vietnam Airlines",
+    "concierge_answer": "Các bữa ăn trong tour du lịch Hàn Quốc: Seoul | Nami | Everland | Bay Vietnam Airlines bao gồm:\\\\n- Bữa sáng: Đoàn sẽ được phục vụ bữa sáng tại khách sạn hoặc nhà hàng địa phương.\\\\n- Bữa trưa: Đoàn sẽ được phục vụ bữa trưa tại nhà hàng địa phương hoặc nhà hàng Hàn Quốc.\\\\n- Bữa tối: Đoàn sẽ được phục vụ bữa tối tại nhà hàng địa phương hoặc nhà hàng Hàn Quốc."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Kitez Hotel & Bunkz",
+    "category": "tour-nuoc-ngoai/khach-san-kuala-lumpur",
+    "emotion": "Bình thường",
+    "user_question": "Kitez Hotel & Bunkz có tên tour nào không?",
+    "concierge_answer": "Kitez Hotel & Bunkz không phải là tên của 1 tour du lịch mà là tên của một khách sạn."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Kitez Hotel & Bunkz",
+    "category": "tour-nuoc-ngoai/khach-san-kuala-lumpur",
+    "emotion": "Bình thường",
+    "user_question": "Khách sạn này có hoạt động gì phù hợp cho trẻ em không?",
+    "concierge_answer": "Tôi rất tiếc, thông tin về các hoạt động phù hợp cho trẻ em tại Kitez Hotel & Bunkz hiện không có trên hệ thống của tôi."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Royal Ocean Hotel Đà Nẵng",
+    "category": "Tour_Hotel_TrongNuoc_DaNang",
+    "emotion": "Bình thường",
+    "user_question": "Tôi muốn biết thông tin về đồ bị cấm và phụ phí của Royal Ocean Hotel Đà Nẵng.",
+    "concierge_answer": "Xin chào, cảm ơn bạn đã liên hệ với chúng tôi. Tôi sẽ cung cấp thông tin về đồ bị cấm và phụ phí của Royal Ocean Hotel Đà Nẵng cho bạn."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Royal Ocean Hotel Đà Nẵng",
+    "category": "Tour_Hotel_TrongNuoc_DaNang",
+    "emotion": "Sợ hãi",
+    "user_question": "Tôi lo lắng về những đồ vật bị cấm mang vào khách sạn. Liệu có những đồ vật nào bị cấm không?",
+    "concierge_answer": "Tôi hiểu nỗi lo lắng của bạn. Đồ bị cấm mang vào Royal Ocean Hotel Đà Nẵng bao gồm: vũ khí, chất nổ, chất gây nghiện, chất độc hại, động vật sống, thực phẩm tươi sống, đồ uống có cồn tự mang vào."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Triyana Resort and glamping",
+    "category": "khach-san\\Bali",
+    "emotion": "Bình thường",
+    "user_question": "Chào bạn, mình muốn tìm hiểu thêm về chính sách hành lý của Triyana Resort and glamping.",
+    "concierge_answer": "Chào bạn! Rất vui được hỗ trợ bạn. Về chính sách hành lý của Triyana Resort and glamping, mỗi khách được phép mang theo 20kg hành lý ký gửi và 7kg hành lý xách tay."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Triyana Resort and glamping",
+    "category": "khach-san\\Bali",
+    "emotion": "Bình thường",
+    "user_question": "Mình có thể mang theo thêm hành lý không?",
+    "concierge_answer": "Bạn có thể mang theo thêm hành lý, nhưng sẽ phải trả thêm phí. Phí hành lý quá cước là 10 đô la cho mỗi kg."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Hotel Hillarys Akasaka",
+    "category": "Tour_Hotel_NuocNgoai_Tokyo",
+    "emotion": "Lo lắng",
+    "user_question": "Tôi thật sự lo lắng về mức độ an toàn ở Hotel Hillarys Akasaka.",
+    "concierge_answer": "Tôi hiểu nỗi lo lắng của bạn. Khách sạn Hotel Hillarys Akasaka nằm ở một khu vực an toàn của Tokyo. Khách sạn cũng có các biện pháp an ninh nghiêm ngặt để đảm bảo an toàn cho khách lưu trú."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "Hotel Hillarys Akasaka",
+    "category": "Tour_Hotel_NuocNgoai_Tokyo",
+    "emotion": "Lo lắng",
+    "user_question": "Nhưng tôi vẫn cảm thấy không yên tâm. Tôi đã đọc một số bài đánh giá không tốt về khách sạn này.",
+    "concierge_answer": "Tôi hiểu cảm giác của bạn. Tuy nhiên, hãy yên tâm rằng chúng tôi đã kiểm tra kỹ lưỡng các đánh giá đó và hầu hết đều là những đánh giá cũ. Khách sạn đã có nhiều cải thiện kể từ đó."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "The Zign Premium Villa",
+    "category": "khach-san\\Pattaya",
+    "emotion": "Chấp nhận",
+    "user_question": "Tôi có thể thanh toán bằng hình thức nào?",
+    "concierge_answer": "Quý khách có thể thanh toán bằng hình thức chuyển khoản hoặc tiền mặt."
+  },
+  {
+    "source": "huggingface:5CD-AI/travel-multi-turn-chat-gemini",
+    "title": "The Zign Premium Villa",
+    "category": "khach-san\\Pattaya",
+    "emotion": "Chấp nhận",
+    "user_question": "Giá phòng có bao gồm bữa sáng không?",
+    "concierge_answer": "Vâng, giá phòng đã bao gồm bữa sáng."
+  }
+]

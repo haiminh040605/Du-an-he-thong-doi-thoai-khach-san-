@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Haibooking — Đặt Phòng Khách Sạn &amp; Resort Cao Cấp Việt Nam</title>
+  <link rel="icon" href="/favicon.ico" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/styles.css?v=7.2" />
+</head>
+<body>
+  <!-- Smooth Scrolling Promo Marquee Bar -->
+  <div class="promo-bar">
+    <div class="marquee-wrap">
+      <div class="marquee-track">
+        <span><strong class="promo-tag">ƯU ĐÃI</strong> Giảm ngay <strong>12%</strong> cho thành viên Haibooking khi đặt phòng hôm nay</span>
+        <span class="m-dot">✦</span>
+        <span>💳 Thanh toán <strong>VietQR 24/7</strong> — Xuất ngay <strong>Hóa đơn điện tử &amp; Mã QR Check-in</strong> trong 3 giây</span>
+        <span class="m-dot">✦</span>
+        <span>🔄 <strong>Miễn phí hủy phòng 1 chạm</strong> — Hoàn tiền tự động 100%</span>
+        <span class="m-dot">✦</span>
+        <span>📞 Hotline hỗ trợ 24/7: <strong>1900 6868</strong> · Bộ sưu tập <strong>724+ Khách sạn &amp; Resort</strong> toàn quốc</span>
+        <span class="m-dot">✦</span>
+        <span><strong class="promo-tag">ƯU ĐÃI</strong> Giảm ngay <strong>12%</strong> cho thành viên Haibooking khi đặt phòng hôm nay</span>
+        <span class="m-dot">✦</span>
+        <span>💳 Thanh toán <strong>VietQR 24/7</strong> — Xuất ngay <strong>Hóa đơn điện tử &amp; Mã QR Check-in</strong> trong 3 giây</span>
+        <span class="m-dot">✦</span>
+        <span>🔄 <strong>Miễn phí hủy phòng 1 chạm</strong> — Hoàn tiền tự động 100%</span>
+        <span class="m-dot">✦</span>
+        <span>📞 Hotline hỗ trợ 24/7: <strong>1900 6868</strong> · Bộ sưu tập <strong>724+ Khách sạn &amp; Resort</strong> toàn quốc</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Top Luxury Navigation Bar (Clean Consumer OTA — Auth + Wishlist, No Dev AI Settings) -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="#" class="brand-logo" id="brandHomeLink">
+        <span class="logo-mark">HB</span>
+        <div>
+          <span class="logo-name">Haibooking</span>
+          <span class="logo-sub">Vietnam Luxury Stays</span>
+        </div>
+      </a>
+
+      <nav class="main-nav">
+        <button class="nav-tab active" data-view="explore">🏨 Khám phá khách sạn</button>
+        <button class="nav-tab" data-view="bookings">
+          🎫 Đơn đặt &amp; QR Check-in
+          <span id="bookingCountBadge" class="nav-count hidden">0</span>
+        </button>
+      </nav>
+
+      <div class="topbar-actions">
+        <button id="wishlistNavBtn" class="btn-wishlist-nav" title="Khách sạn yêu thích đã lưu">
+          ❤️ <span id="wishlistCount">0</span>
+        </button>
+
+        <!-- Guest Auth Buttons -->
+        <div id="authGuestBtns" class="auth-btns">
+          <button id="openLoginBtn" class="btn-glass">Đăng nhập</button>
+          <button id="openRegisterBtn" class="btn-gold btn-auth-reg">Đăng ký</button>
+        </div>
+
+        <!-- Logged-In User Chip -->
+        <div id="authUserMenu" class="auth-user-menu hidden">
+          <div class="user-pill">
+            <span id="userAvatarInitials" class="user-avatar-sm">HB</span>
+            <span id="userDisplayName" class="user-name-txt">Thành viên</span>
+          </div>
+          <button id="logoutBtn" class="btn-glass btn-logout-sm" title="Đăng xuất">Đăng xuất</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- =========================================================
+       VIEW 1: PRODUCTION LUXURY HOTEL WEBSITE (HAIBOOKING)
+  ========================================================== -->
+  <main id="viewExplore" class="view-section active">
+    <!-- Auto-Sliding Cinematic Hero Carousel -->
+    <section class="hero-stage" id="heroCarousel">
+      <div class="hero-slides">
+        <div class="hero-slide active" style="background-image:url('/static/images/hero-resort.jpg')" data-caption="Biệt thự biển 5 sao Phú Quốc · Quy Nhơn · Đà Nẵng"></div>
+        <div class="hero-slide" style="background-image:url('/static/images/dest-coastal.jpg')" data-caption="Kỳ nghỉ biển đảo đẳng cấp · Hồ bơi vô cực hướng đại dương"></div>
+        <div class="hero-slide" style="background-image:url('/static/images/dest-mountain.jpg')" data-caption="Nghỉ dưỡng săn mây Sa Pa · Đà Lạt · Bể bơi nước nóng"></div>
+        <div class="hero-slide" style="background-image:url('/static/images/dest-heritage.jpg')" data-caption="Di sản văn hóa Hội An · Huế · Hà Nội — Kiến trúc tinh hoa"></div>
+      </div>
+      <div class="hero-overlay"></div>
+
+      <!-- Carousel Controls -->
+      <button type="button" class="hero-arrow hero-prev" id="heroPrevBtn" aria-label="Slide trước">‹</button>
+      <button type="button" class="hero-arrow hero-next" id="heroNextBtn" aria-label="Slide tiếp">›</button>
+
+      <div class="hero-inner">
+        <div class="hero-kicker">
+          <span class="kicker-dot"></span>
+          <span id="heroSlideCaption">Biệt thự biển 5 sao Phú Quốc · Quy Nhơn · Đà Nẵng</span>
+        </div>
+        <h1>Nghỉ dưỡng tinh hoa,<br />đặt phòng chạm cảm xúc cùng <span>Haibooking</span></h1>
+        <p class="hero-desc">
+          Khám phá <strong>724+ khách sạn &amp; resort</strong> hàng đầu trên 103 tỉnh thành Việt Nam.
+          Đảm bảo giá tốt nhất, thanh toán <strong>VietQR</strong> tức thì và nhận ngay <strong>Mã QR Check-in điện tử</strong>.
+        </p>
+
+        <!-- Real OTA Floating Search Box -->
+        <form id="heroSearchForm" class="search-bar">
+          <div class="search-field search-dest">
+            <label>📍 Điểm đến hoặc tên khách sạn</label>
+            <input type="text" id="searchQuery" list="cityDatalist" placeholder="Bạn muốn đi đâu? VD: Quy Nhơn, Đà Nẵng, Phú Quốc..." />
+            <datalist id="cityDatalist"></datalist>
+          </div>
+          <div class="search-field">
+            <label>📅 Nhận phòng</label>
+            <input type="date" id="searchCheckIn" />
+          </div>
+          <div class="search-field">
+            <label>📅 Trả phòng</label>
+            <input type="date" id="searchCheckOut" />
+          </div>
+          <div class="search-field">
+            <label>⭐ Hạng sao</label>
+            <select id="searchStars">
+              <option value="">Tất cả</option>
+              <option value="5">5 Sao Sang Trọng</option>
+              <option value="4">4 Sao Cao Cấp</option>
+              <option value="3">3 Sao Tiêu Chuẩn</option>
+            </select>
+          </div>
+          <div class="search-field">
+            <label>💰 Ngân sách / đêm</label>
+            <select id="searchMaxPrice">
+              <option value="">Mọi mức giá</option>
+              <option value="1500000">Dưới 1.5 triệu</option>
+              <option value="2500000">Dưới 2.5 triệu</option>
+              <option value="4000000">Dưới 4 triệu</option>
+              <option value="6000000">Dưới 6 triệu</option>
+              <option value="10000000">Dưới 10 triệu</option>
+            </select>
+          </div>
+          <div class="search-actions">
+            <button type="submit" class="btn-gold search-btn">🔍 Tìm phòng</button>
+            <button type="button" id="heroAskAiBtn" class="btn-ai-hero search-btn-ai" title="Mở trợ lý AI Minh Anh ở góc màn hình">✨ Hỏi AI</button>
+          </div>
+        </form>
+
+        <div class="hero-bottom-row">
+          <div class="hero-metrics">
+            <div class="metric-item"><strong>724+</strong><span>Khách sạn &amp; Resort</span></div>
+            <div class="metric-divider"></div>
+            <div class="metric-item"><strong>103</strong><span>Tỉnh thành Việt Nam</span></div>
+            <div class="metric-divider"></div>
+            <div class="metric-item"><strong>4.9/5 ★</strong><span>Đánh giá hài lòng</span></div>
+            <div class="metric-divider"></div>
+            <div class="metric-item"><strong>10 giây</strong><span>Check-in bằng mã QR</span></div>
+          </div>
+
+          <div class="hero-dots" id="heroDots">
+            <button type="button" class="hero-dot active" data-slide="0" aria-label="Banner 1"></button>
+            <button type="button" class="hero-dot" data-slide="1" aria-label="Banner 2"></button>
+            <button type="button" class="hero-dot" data-slide="2" aria-label="Banner 3"></button>
+            <button type="button" class="hero-dot" data-slide="3" aria-label="Banner 4"></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust & Guarantee Bar -->
+    <section class="trust-strip">
+      <div class="container trust-grid">
+        <div class="trust-item">
+          <span class="trust-ico">🛡️</span>
+          <div>
+            <strong>Đảm bảo giá tốt nhất</strong>
+            <span>Giá trực tiếp từ khách sạn, không phí ẩn</span>
+          </div>
+        </div>
+        <div class="trust-item">
+          <span class="trust-ico">⚡</span>
+          <div>
+            <strong>Xác nhận phòng tức thì</strong>
+            <span>Có ngay mã đơn &amp; hóa đơn điện tử</span>
+          </div>
+        </div>
+        <div class="trust-item">
+          <span class="trust-ico">💳</span>
+          <div>
+            <strong>VietQR &amp; Tiền mặt linh hoạt</strong>
+            <span>Chuyển khoản 24/7 hoặc trả tại lễ tân</span>
+          </div>
+        </div>
+        <div class="trust-item">
+          <span class="trust-ico">🔄</span>
+          <div>
+            <strong>Hủy phòng trực tiếp 1 chạm</strong>
+            <span>Miễn phí hủy &amp; hoàn tiền siêu tốc</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Popular Destinations -->
+    <section class="container section-block">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">KHÁM PHÁ VIỆT NAM</span>
+          <h2>Điểm đến được yêu thích nhất</h2>
+          <p class="muted-dark">Chạm vào thành phố để lọc nhanh khách sạn &amp; resort đẹp nhất tại điểm đến đó.</p>
+        </div>
+        <button id="clearFiltersBtn" class="btn-text hidden">✕ Xóa bộ lọc hiện tại</button>
+      </div>
+      <div id="destinationsGrid" class="destinations-grid"></div>
+    </section>
+
+    <!-- Exclusive Deals Banner -->
+    <section class="container section-block deals-section">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">ƯU ĐÃI ĐỘC QUYỀN HAIBOOKING</span>
+          <h2>Gói nghỉ dưỡng tuyển chọn trong tuần</h2>
+        </div>
+      </div>
+      <div class="deals-grid">
+        <div class="deal-card deal-coastal" data-deal="coastal5">
+          <img src="/static/images/dest-coastal.jpg" alt="Nghỉ dưỡng biển 5 sao" />
+          <div class="deal-overlay">
+            <span class="deal-badge">🔥 GIẢM ĐẾN 15% · VIETQR</span>
+            <h3>Thiên đường Biển Đảo 5 Sao</h3>
+            <p>Phú Quốc · Quy Nhơn · Đà Nẵng · Nha Trang — Biệt thự hồ bơi riêng, buffet sáng miễn phí.</p>
+            <span class="deal-cta">Khám phá ngay →</span>
+          </div>
+        </div>
+        <div class="deal-card deal-mountain" data-deal="mountain">
+          <img src="/static/images/dest-mountain.jpg" alt="Săn mây Đà Lạt Sa Pa" />
+          <div class="deal-overlay">
+            <span class="deal-badge">🏔️ COMBO SĂN MÂY</span>
+            <h3>Nghỉ dưỡng Cao Nguyên &amp; Núi Rừng</h3>
+            <p>Đà Lạt · Sa Pa · Mộc Châu — Bể bơi nước nóng, view thung lũng mây thơ mộng.</p>
+            <span class="deal-cta">Xem danh sách →</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hotel Catalog -->
+    <section class="container section-block" id="catalogAnchor">
+      <div class="section-head catalog-head">
+        <div>
+          <span class="eyebrow">TUYỂN CHỌN BỞI HAIBOOKING</span>
+          <h2 id="catalogHeading">Bộ sưu tập Khách sạn &amp; Resort nổi bật</h2>
+          <p id="catalogCountText" class="muted-dark">Đang tải 724 khách sạn...</p>
+        </div>
+        <div class="catalog-controls">
+          <select id="catalogRegion" class="filter-select">
+            <option value="">Toàn quốc</option>
+            <option value="Miền Bắc">Miền Bắc</option>
+            <option value="Miền Trung">Miền Trung</option>
+            <option value="Tây Nguyên">Tây Nguyên</option>
+            <option value="Miền Nam">Miền Nam</option>
+          </select>
+          <select id="catalogSort" class="filter-select">
+            <option value="featured">Nổi bật nhất</option>
+            <option value="price_asc">Giá tăng dần</option>
+            <option value="price_desc">Giá giảm dần</option>
+            <option value="stars_desc">Hạng sao cao nhất</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Real OTA Vibe / Quick Filter Pills -->
+      <div class="vibe-bar" id="vibeBar">
+        <button class="vibe-pill active" data-vibe="all">✨ Tất cả chỗ nghỉ</button>
+        <button class="vibe-pill" data-vibe="star5">💎 5 Sao Thượng Hạng</button>
+        <button class="vibe-pill" data-vibe="beach">🏖️ Biển &amp; Resort</button>
+        <button class="vibe-pill" data-vibe="mountain">🏔️ Núi &amp; Săn mây</button>
+        <button class="vibe-pill" data-vibe="budget">🔥 Giá tốt dưới 1.5tr</button>
+        <button class="vibe-pill" data-vibe="wishlist">❤️ Đã lưu (<span id="vibeWishCount">0</span>)</button>
+      </div>
+
+      <div id="catalogGrid" class="catalog-grid"></div>
+
+      <div class="catalog-pagination">
+        <button id="prevPageBtn" class="btn-outline" disabled>← Trang trước</button>
+        <span id="pageIndicator" class="page-indicator">Trang 1</span>
+        <button id="nextPageBtn" class="btn-outline">Trang sau →</button>
+      </div>
+    </section>
+
+    <!-- Verified Guest Reviews -->
+    <section class="reviews-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">TRẢI NGHIỆM THỰC TẾ</span>
+            <h2>Khách hàng nói gì về Haibooking?</h2>
+          </div>
+        </div>
+        <div class="reviews-grid">
+          <article class="review-card">
+            <div class="review-top">
+              <div class="review-stars">★★★★★ <span>9.8/10</span></div>
+              <span class="review-verified">✓ Đã check-in bằng QR</span>
+            </div>
+            <p class="review-text">
+              "Nhờ trợ lý AI Minh Anh tìm giúp resort ở Quy Nhơn cho gia đình 4 người, chốt hạng phòng và quét mã VietQR chỉ mất 2 phút. Tới lễ tân đưa mã QR Check-in là nhận chìa khóa luôn, cực kỳ chuyên nghiệp!"
+            </p>
+            <div class="review-author">
+              <div class="review-avatar">MH</div>
+              <div>
+                <strong>Anh Minh Hoàng</strong>
+                <span>FLC Luxury Resort Quy Nhơn · TP.HCM</span>
+              </div>
+            </div>
+          </article>
+          <article class="review-card">
+            <div class="review-top">
+              <div class="review-stars">★★★★★ <span>9.6/10</span></div>
+              <span class="review-verified">✓ Đã check-in bằng QR</span>
+            </div>
+            <p class="review-text">
+              "Giao diện đặt phòng rất trực quan, giá phòng minh bạch không phụ thu ẩn. Mình thích nhất tính năng xuất hóa đơn điện tử PDF kèm mã QR ngay sau khi chuyển khoản — đi công tác cực tiện làm thanh toán."
+            </p>
+            <div class="review-author">
+              <div class="review-avatar">TL</div>
+              <div>
+                <strong>Chị Thảo Linh</strong>
+                <span>JW Marriott Phú Quốc · Hà Nội</span>
+              </div>
+            </div>
+          </article>
+          <article class="review-card">
+            <div class="review-top">
+              <div class="review-stars">★★★★★ <span>9.5/10</span></div>
+              <span class="review-verified">✓ Đã lưu trú</span>
+            </div>
+            <p class="review-text">
+              "Lần trước mình có việc đột xuất phải đổi lịch ở Đà Nẵng, bấm hủy trực tiếp trên Haibooking được xử lý ngay không phải chờ tổng đài hay gửi email rườm rà. Rất đáng tin cậy!"
+            </p>
+            <div class="review-author">
+              <div class="review-avatar">QA</div>
+              <div>
+                <strong>Anh Quốc Anh</strong>
+                <span>InterContinental Đà Nẵng · Đà Nẵng</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Haibooking -->
+    <section class="why-band">
+      <div class="container">
+        <div class="why-header">
+          <span class="eyebrow-light">CÔNG NGHỆ ĐẶT PHÒNG THẾ HỆ MỚI</span>
+          <h2>Vì sao hàng nghìn du khách chọn Haibooking?</h2>
+        </div>
+        <div class="why-grid">
+          <div class="why-card">
+            <div class="why-ico">🤖</div>
+            <h3>Trợ lý AI Concierge Thông Thái</h3>
+            <p>Hỏi gì cũng biết — từ địa chỉ, đường đi, ẩm thực địa phương đến tư vấn chọn phòng chuẩn xác từ 724 khách sạn Việt Nam.</p>
+          </div>
+          <div class="why-card">
+            <div class="why-ico">💳</div>
+            <h3>Chuyển khoản VietQR Chuẩn Xác</h3>
+            <p>Tự động điền sẵn số tài khoản, số tiền và mã đơn Haibooking, xác nhận thanh toán tức thì hoặc chọn tiền mặt linh hoạt.</p>
+          </div>
+          <div class="why-card">
+            <div class="why-ico">📲</div>
+            <h3>Hóa Đơn &amp; Mã QR Check-in</h3>
+            <p>Nhận ngay hóa đơn điện tử kèm thẻ QR Check-in sau khi chuyển khoản — xuất trình tại lễ tân nhận phòng trong 10 giây.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Real Multi-Column Luxury Footer -->
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-col footer-brand">
+          <div class="footer-logo">
+            <span class="logo-mark">HB</span>
+            <div>
+              <strong>Haibooking</strong>
+              <small>Vietnam Luxury Stays</small>
+            </div>
+          </div>
+          <p class="footer-about">
+            Nền tảng đặt phòng khách sạn &amp; khu nghỉ dưỡng cao cấp tại Việt Nam tích hợp Trợ lý AI Concierge, thanh toán VietQR tự động và công nghệ nhận phòng QR siêu tốc.
+          </p>
+          <div class="footer-contact">
+            <div>📞 Hotline 24/7: <strong>1900 6868</strong></div>
+            <div>✉️ Email: <strong>concierge@haibooking.vn</strong></div>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Điểm đến hàng đầu</h4>
+          <ul class="footer-links">
+            <li><a href="#catalogAnchor" data-footer-city="Phú Quốc">Khách sạn Phú Quốc</a></li>
+            <li><a href="#catalogAnchor" data-footer-city="Đà Nẵng">Khách sạn Đà Nẵng</a></li>
+            <li><a href="#catalogAnchor" data-footer-city="Quy Nhơn">Khách sạn Quy Nhơn</a></li>
+            <li><a href="#catalogAnchor" data-footer-city="Nha Trang">Khách sạn Nha Trang</a></li>
+            <li><a href="#catalogAnchor" data-footer-city="Đà Lạt">Khách sạn Đà Lạt</a></li>
+            <li><a href="#catalogAnchor" data-footer-city="Sa Pa">Khách sạn Sa Pa</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Dịch vụ &amp; Hỗ trợ</h4>
+          <ul class="footer-links">
+            <li><a href="#" onclick="openChatWidget(); return false;">✨ Tư vấn đặt phòng với AI</a></li>
+            <li><a href="#" onclick="switchView('bookings'); return false;">🎫 Tra cứu đơn &amp; Mã QR Check-in</a></li>
+            <li><a href="#" onclick="openChatWidget(); sendMessage('Cho mình hỏi cách thanh toán chuyển khoản VietQR và tiền mặt tại Haibooking?'); return false;">💳 Hướng dẫn thanh toán VietQR</a></li>
+            <li><a href="#" onclick="openChatWidget(); sendMessage('Chính sách hủy phòng và hoàn tiền tại Haibooking thế nào?'); return false;">🔄 Chính sách hủy phòng &amp; hoàn tiền</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Thanh toán &amp; Bảo mật</h4>
+          <div class="footer-badges">
+            <span class="pay-badge">VietQR 24/7</span>
+            <span class="pay-badge">MB Bank</span>
+            <span class="pay-badge">Tiền mặt tại KS</span>
+            <span class="pay-badge">E-Checkin QR</span>
+            <span class="pay-badge">SSL 256-bit</span>
+          </div>
+          <p class="footer-meta" id="footerDatasetSummary">724 khách sạn VN · VietQR &amp; QR Check-in 24/7</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="container footer-bottom-inner">
+          <span>© 2026 <strong>Haibooking Vietnam</strong>. Bảo lưu mọi quyền.</span>
+          <span>Thiết kế &amp; vận hành chuẩn khách sạn 5 sao Việt Nam.</span>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <!-- =========================================================
+       VIEW 2: MY BOOKINGS & QR CHECK-IN WALLET
+  ========================================================== -->
+  <section id="viewBookings" class="view-section">
+    <div class="container bookings-page">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">QUẢN LÝ ĐẶT PHÒNG HAIBOOKING</span>
+          <h2>Đơn đặt phòng &amp; Ví Mã QR Check-in</h2>
+          <p class="muted-dark">Xem lại đơn chờ thanh toán VietQR hoặc mở thẻ QR Check-in điện tử đã xác nhận.</p>
+        </div>
+        <button id="refreshBookingsBtn" class="btn-outline">🔄 Làm mới</button>
+      </div>
+      <div id="bookingsWalletGrid" class="bookings-wallet-grid"></div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       3D / 4D HOLOGRAPHIC LUXURY CORNER AI CHAT WIDGET
+  ========================================================== -->
+  <button id="floatingAiBtn" class="floating-ai-btn fab-3d" title="Chat với Minh Anh — Trợ lý AI Haibooking">
+    <span class="fab-pulse-ring"></span>
+    <span class="fab-sparkle s1">✦</span>
+    <span class="fab-sparkle s2">✧</span>
+    <span class="fab-avatar fab-orb-3d">
+      <span class="orb-ring"></span>
+      <span>MA</span>
+      <span class="fab-online"></span>
+    </span>
+    <span class="fab-text">
+      <strong>Minh Anh AI <span class="vip-gem">💎</span></strong>
+      <small>Hỏi gì cũng biết · Đặt phòng 3D</small>
+    </span>
+  </button>
+
+  <aside id="chatWidget" class="chat-widget cw-4d hidden" aria-label="Trợ lý AI Haibooking">
+    <div class="cw-holo-glow"></div>
+    <div class="cw-header cw-header-3d" id="cwHeader3d">
+      <div class="cw-sparkles" aria-hidden="true">
+        <span class="sp sp1">✦</span>
+        <span class="sp sp2">✧</span>
+        <span class="sp sp3">✦</span>
+        <span class="sp sp4">⋆</span>
+      </div>
+      <div class="cw-header-left">
+        <div class="avatar-status avatar-3d-wrap">
+          <span class="avatar-orbit"></span>
+          <span class="avatar-circle avatar-3d">MA</span>
+          <span class="online-dot"></span>
+        </div>
+        <div class="cw-title-wrap">
+          <h3 id="currentSessionTitle">Minh Anh — Haibooking AI ✨</h3>
+          <span class="cw-status"><span class="live-dot-sm"></span> Trực tuyến · Thông thái 24/7</span>
+        </div>
+      </div>
+      <div class="cw-header-actions">
+        <button type="button" id="cwVoiceToggleBtn" class="cw-icon-btn" title="Bật / Tắt giọng đọc AI">🔇</button>
+        <button type="button" id="cwToggleHistoryBtn" class="cw-icon-btn" title="Lịch sử hội thoại">📜</button>
+        <button type="button" id="newChatBtn" class="cw-icon-btn" title="Cuộc trò chuyện mới">＋</button>
+        <button type="button" id="cwExpandBtn" class="cw-icon-btn" title="Phóng to / Thu gọn">⤢</button>
+        <button type="button" id="cwCloseBtn" class="cw-icon-btn" title="Thu nhỏ khung chat">✕</button>
+      </div>
+    </div>
+
+    <div class="cw-body">
+      <!-- Slide-over History & Memory Drawer -->
+      <div id="cwHistoryDrawer" class="cw-history-drawer hidden">
+        <div class="cw-drawer-head">
+          <strong>💬 Lịch sử hội thoại</strong>
+          <button type="button" id="cwCloseHistoryBtn" class="cw-icon-btn-dark">✕</button>
+        </div>
+        <div id="sessionList" class="session-list"></div>
+        <div class="memory-panel">
+          <div class="memory-header">🧠 Ghi nhớ trong phiên</div>
+          <div id="memoryContent" class="memory-content">
+            <p class="muted">Chưa ghi nhận sở thích.</p>
+          </div>
+        </div>
+        <div class="dataset-footer" id="datasetStats">724 khách sạn VN</div>
+      </div>
+
+      <!-- Messages Stream -->
+      <div id="messagesContainer" class="messages-container cw-messages">
+        <div id="welcomeState" class="welcome-state cw-welcome">
+          <div class="welcome-orb-stage">
+            <div class="welcome-orb-3d">✨</div>
+          </div>
+          <div class="welcome-badge">Haibooking AI Concierge · 3D Luxury Edition</div>
+          <h3>Xin chào! Em là Minh Anh 👋</h3>
+          <p>
+            Em có thể <strong>tìm &amp; so sánh 724 khách sạn</strong>, chỉ đường, tư vấn ăn chơi, chốt phòng, xuất mã <strong>VietQR</strong> &amp; <strong>QR Check-in</strong>, hoặc nói chuyện bằng <strong>giọng nói 🎤</strong>!
+          </p>
+          <div class="quick-prompts cw-prompts">
+            <button class="prompt-chip chip-3d" data-prompt="Tìm giúp mình khách sạn 5 sao gần biển ở Quy Nhơn tầm 2 - 5 triệu nhé.">
+              🏖️ Tìm khách sạn 5 sao gần biển Quy Nhơn
+            </button>
+            <button class="prompt-chip chip-3d" data-prompt="Gợi ý 3 resort có Pool Villa ở Phú Quốc để mình so sánh và đặt phòng luôn.">
+              💍 Resort Pool Villa Phú Quốc (so sánh &amp; đặt)
+            </button>
+            <button class="prompt-chip chip-3d" data-prompt="Đi Đà Lạt cuối tuần nên ăn gì và đi chơi những đâu đẹp nhất?">
+              🌲 Đi Đà Lạt ăn gì, chơi đâu đẹp?
+            </button>
+            <button class="prompt-chip chip-3d" data-prompt="Xem đơn đặt phòng của tôi">
+              🎫 Tra cứu đơn đặt &amp; Mã QR Check-in
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Quick Utility Strip above Composer -->
+    <div class="cw-utility-bar">
+      <button type="button" class="cw-util-chip" data-quick-cmd="Các quy định và nội quy tại khách sạn là gì?">📜 Nội quy KS</button>
+      <button type="button" class="cw-util-chip" data-quick-cmd="Xem đơn đặt phòng của tôi">🎫 Đơn của tôi</button>
+      <button type="button" class="cw-util-chip" data-quick-cmd="So sánh các khách sạn vừa xem">⚖️ So sánh</button>
+      <button type="button" class="cw-util-chip" data-quick-cmd="Khách sạn này ở đường nào vậy?">📍 Chỉ đường</button>
+      <button type="button" class="cw-util-chip" data-quick-cmd="Thanh toán chuyển khoản hay tiền mặt?">💳 VietQR / Tiền mặt</button>
+    </div>
+
+    <div class="composer-wrap cw-composer-wrap">
+      <form id="chatForm" class="composer cw-composer cw-composer-3d">
+        <button type="button" id="voiceInputBtn" class="btn-voice-3d" title="Nói chuyện bằng giọng nói tiếng Việt">🎤</button>
+        <textarea
+          id="messageInput"
+          rows="1"
+          placeholder="Nhắn hoặc bấm 🎤 nói với Minh Anh..."
+        ></textarea>
+        <button type="submit" id="sendBtn" class="btn-send btn-send-3d">Gửi ✦</button>
+      </form>
+    </div>
+  </aside>
+
+  <!-- =========================================================
+       MODAL 1: HOTEL DETAIL & DIRECT BOOKING
+  ========================================================== -->
+  <div id="hotelModal" class="modal hidden">
+    <div class="modal-backdrop" data-close="hotelModal"></div>
+    <div class="modal-card modal-wide">
+      <button class="modal-close-float" data-close="hotelModal">✕</button>
+      <div id="hotelModalBody"></div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       MODAL 2: VIETQR TRANSFER & CHECK-IN QR PASS
+  ========================================================== -->
+  <div id="paymentModal" class="modal hidden">
+    <div class="modal-backdrop" data-close="paymentModal"></div>
+    <div class="modal-card modal-payment">
+      <div class="modal-header">
+        <h3 id="paymentModalTitle">💳 Thanh toán chuyển khoản Haibooking</h3>
+        <button class="icon-btn" data-close="paymentModal">✕</button>
+      </div>
+      <div id="paymentModalBody"></div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       MODAL 3: LOGIN & REGISTER (HAIBOOKING ACCOUNT)
+  ========================================================== -->
+  <div id="authModal" class="modal hidden">
+    <div class="modal-backdrop" data-close="authModal"></div>
+    <div class="modal-card modal-auth">
+      <div class="modal-header">
+        <h3 id="authModalTitle">👤 Tài khoản Haibooking</h3>
+        <button class="icon-btn" data-close="authModal">✕</button>
+      </div>
+
+      <div class="auth-tabs">
+        <button type="button" class="auth-tab active" id="tabLoginBtn" data-auth-tab="login">Đăng nhập</button>
+        <button type="button" class="auth-tab" id="tabRegisterBtn" data-auth-tab="register">Đăng ký thành viên</button>
+      </div>
+
+      <div id="authErrorBox" class="auth-error hidden"></div>
+
+      <!-- Login Form -->
+      <form id="loginForm" class="modal-body">
+        <label class="field">
+          <span>Email hoặc Số điện thoại</span>
+          <input type="text" id="loginAccount" placeholder="VD: minh@gmail.com hoặc 0912345678" required />
+        </label>
+        <label class="field">
+          <span>Mật khẩu</span>
+          <input type="password" id="loginPassword" placeholder="Nhập mật khẩu của bạn" required />
+        </label>
+        <button type="submit" class="btn-gold full-width">Đăng nhập vào Haibooking</button>
+        <p class="auth-switch-hint">Chưa có tài khoản? <a href="#" id="switchToRegister">Đăng ký miễn phí ngay</a></p>
+      </form>
+
+      <!-- Register Form -->
+      <form id="registerForm" class="modal-body hidden">
+        <label class="field">
+          <span>Họ và tên</span>
+          <input type="text" id="regFullName" placeholder="VD: Hồ Minh Hải" required />
+        </label>
+        <label class="field">
+          <span>Email hoặc Tên đăng nhập</span>
+          <input type="text" id="regAccount" placeholder="VD: hai@gmail.com" required />
+        </label>
+        <label class="field">
+          <span>Số điện thoại (tự điền khi đặt phòng)</span>
+          <input type="tel" id="regPhone" placeholder="VD: 0788546664" />
+        </label>
+        <label class="field">
+          <span>Mật khẩu (tối thiểu 4 ký tự)</span>
+          <input type="password" id="regPassword" placeholder="Tạo mật khẩu bảo mật" minlength="4" required />
+        </label>
+        <button type="submit" class="btn-gold full-width">✨ Tạo tài khoản thành viên</button>
+        <p class="auth-switch-hint">Đã có tài khoản? <a href="#" id="switchToLogin">Đăng nhập ngay</a></p>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast notification -->
+  <div id="toast" class="toast hidden"></div>
+
+  <script src="/static/app.js?v=6.0"></script>
+</body>
+</html>
